@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-28T22:00:48Z",
+ "updated_utc": "2026-11-28T22:59:52Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -10908,6 +10908,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-28T19:45:00Z"
+  },
+  {
+   "category": "FINANCIAL_CRISIS",
+   "subcategory": "BANKING_FAILURE",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
+   "source_url": "http://www.zerohedge.com/markets/united-fidelity-bank-biggest-failure-two-years",
+   "source_title": "zerohedge.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-fdic-shutters-6bn-indiana-lender-in-biggest-bank-f-2026-11-28",
+   "date": "2026-11-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "22:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-28T22:30:00Z"
   }
  ]
 }
