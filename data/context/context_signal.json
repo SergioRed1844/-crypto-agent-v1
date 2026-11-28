@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T19:03:17Z",
+ "generated_utc": "2026-11-28T20:02:21Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -37,7 +37,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.357,
+   "aporte": -0.355,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.332,
+   "aporte": -0.331,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.25,
+   "aporte": 0.248,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "El ETF de Bitcoin de BlackRock pierde 2.800 millones de dólares en 8 sesiones",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.238,
+   "aporte": -0.237,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.231,
+   "aporte": 0.23,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Desplome de mercados globales borra billones de dólares",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.144,
+   "aporte": -0.143,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "EE.UU. presenta aranceles contra la UE, China y otros países",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.138,
+   "aporte": -0.137,
    "fuente": "noticia"
   }
  ],
