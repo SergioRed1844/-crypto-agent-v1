@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-28T20:06:11Z",
+ "updated_utc": "2026-11-28T21:01:40Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -10887,6 +10887,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-28T14:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "inflation_pce",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Informe de inflación clave para la Fed antes de una posible subida de tipos",
+   "source_url": "https://ktbb.com/post/?p=1564998",
+   "source_title": "ktbb.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-inflation-report-to-provide-fed-preferred-gauge-of-2026-11-28",
+   "date": "2026-11-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "19:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-28T19:45:00Z"
   }
  ]
 }
