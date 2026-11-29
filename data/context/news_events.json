@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T03:59:42Z",
+ "updated_utc": "2026-11-29T04:54:54Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -10950,6 +10950,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-28T22:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Economía del Medio Oeste se estanca ante posible alza de tasas de la Fed",
+   "source_url": "https://www.fox6now.com/news/midwest-economy-stagnant-ahead-possible-december-fed-rate-hike",
+   "source_title": "fox6now.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-midwest-economy-stagnant-ahead-of-possible-decembe-2026-11-29",
+   "date": "2026-11-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "04:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-29T04:15:00Z"
   }
  ]
 }
