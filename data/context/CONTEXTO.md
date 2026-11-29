@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-11-29T15:45:19Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-11-29T15:49:32Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.43 · riesgo de evento 0.24 · tamaño ×0.0 · VETO a compras
 
@@ -15,11 +15,11 @@ Actualizado 2026-11-29T15:45:19Z UTC. Se recalcula cada hora; el calendario y lo
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.618 |
-| CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares | 2026-11-28 | anti | -0.316 |
+| CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares | 2026-11-28 | anti | -0.315 |
 | Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA | 2026-11-25 | anti | -0.312 |
 | Binance amplía el comercio de acciones en su avance hacia las finanzas tradicion | 2026-11-29 | pro | +0.310 |
 | Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en un | 2026-11-29 | anti | -0.241 |
-| La inflación se acelera en la UE por costes energéticos | 2026-11-29 | anti | -0.227 |
+| La inflación se acelera en la UE por costes energéticos | 2026-11-29 | anti | -0.226 |
 | Trump propone tope del 10% a tasas de tarjetas de crédito | 2026-11-28 | pro | +0.210 |
 | El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por | 2026-11-24 | pro | +0.204 |
 
@@ -30,23 +30,20 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-11-29T15:45:19Z",
+ "inicio": "2026-11-29T15:49:32Z",
  "onchain": {
-  "scanned": [
-   978081,
-   978087
-  ],
-  "calls": 70,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 26,
+  "titulares": 28,
   "eventos": 5,
   "urgentes": 5,
   "metodo": "gemini",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",

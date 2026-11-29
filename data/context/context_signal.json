@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T15:45:19Z",
+ "generated_utc": "2026-11-29T15:49:32Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -60,7 +60,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.316,
+   "aporte": -0.315,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La inflación se acelera en la UE por costes energéticos",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.227,
+   "aporte": -0.226,
    "fuente": "noticia"
   },
   {
