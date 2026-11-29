@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-28T22:59:52Z",
+ "generated_utc": "2026-11-28T23:58:56Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.415,
+ "bias": -0.414,
  "event_risk": 0.236,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.649,
+   "aporte": 0.647,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.349,
+   "aporte": -0.347,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.328,
+   "aporte": -0.327,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.242,
+   "aporte": 0.24,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "El ETF de Bitcoin de BlackRock pierde 2.800 millones de dólares en 8 sesiones",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.234,
+   "aporte": -0.233,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.226,
+   "aporte": 0.225,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "La SEC acusa a firmas cripto de usar registros oficiales en esquema de 130 millones de dólares",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.189,
+   "aporte": -0.188,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Desplome de mercados globales borra billones de dólares",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.142,
+   "aporte": -0.141,
    "fuente": "noticia"
   }
  ],
@@ -131,7 +131,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 10
+   "fear_greed": 11
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -5.45
