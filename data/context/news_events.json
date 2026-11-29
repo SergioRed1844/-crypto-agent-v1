@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T22:39:18Z",
+ "updated_utc": "2026-11-29T23:38:24Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11118,6 +11118,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T16:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Expectativa casi total de alza de tasas de la Fed en diciembre",
+   "source_url": "https://www.fool.com/investing/2026/11/29/federal-reserve-guarantee-hike-rates-december-good-news-for-investors/",
+   "source_title": "fool.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-the-fed-is-all-but-guaranteed-to-hike-rates-in-dec-2026-11-29",
+   "date": "2026-11-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-29T21:15:00Z"
   }
  ]
 }

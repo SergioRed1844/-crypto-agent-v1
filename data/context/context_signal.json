@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-11-29T22:39:18Z",
+ "generated_utc": "2026-11-29T23:38:24Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.428,
- "event_risk": 0.248,
+ "bias": -0.426,
+ "event_risk": 0.249,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 67,
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.605,
+   "aporte": 0.603,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.306,
+   "aporte": -0.305,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.304,
+   "aporte": 0.303,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.303,
+   "aporte": -0.301,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.234,
+   "aporte": -0.233,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.199,
+   "aporte": 0.197,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.196,
+   "aporte": 0.195,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "La inflación se acelera en la UE por costes energéticos",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.196,
+   "aporte": -0.192,
    "fuente": "noticia"
   }
  ],
