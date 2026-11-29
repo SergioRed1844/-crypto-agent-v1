@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T09:50:32Z",
+ "updated_utc": "2026-11-29T10:49:38Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -10971,6 +10971,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T04:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "FED_INTEREST_RATES",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Probabilidad implícita de subida de tipos de la Fed en diciembre alcanza el 95%",
+   "source_url": "https://econotimes.com/December-Fed-Hike-Contract-Reaches-95-Implied-Probability-1781461",
+   "source_title": "econotimes.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-december-fed-hike-contract-reaches-95-implied-prob-2026-11-29",
+   "date": "2026-11-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "10:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-29T10:30:00Z"
   }
  ]
 }
