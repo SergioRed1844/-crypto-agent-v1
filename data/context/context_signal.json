@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T08:51:25Z",
+ "generated_utc": "2026-11-29T09:50:32Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.443,
+ "bias": -0.442,
  "event_risk": 0.243,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.009,
+   "riesgo": 0.01,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.631,
+   "aporte": 0.629,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.329,
+   "aporte": -0.327,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "El ETF de Bitcoin de BlackRock pierde 2.800 millones de dólares en 8 sesiones",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.225,
+   "aporte": -0.224,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.223,
+   "aporte": 0.221,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.221,
+   "aporte": -0.216,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.213,
+   "aporte": 0.212,
    "fuente": "noticia"
   },
   {
