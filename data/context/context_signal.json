@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-11-28T23:58:56Z",
+ "generated_utc": "2026-11-29T00:02:34Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.414,
- "event_risk": 0.236,
+ "bias": -0.446,
+ "event_risk": 0.24,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 66,
+ "confidence": 67,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 7,281 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.1 años.",
   "Stablecoins -5.45% en 30 días (liquidez saliendo)"
@@ -28,6 +28,20 @@
     "2026-11-30T12:00:00Z"
    ],
    "en_ventana": true
+  },
+  {
+   "id": "eu-ai-act-watermark-grace-2026-12-02",
+   "utc": "2026-12-02T12:00:00Z",
+   "title_es": "AI Act (tras el Digital Omnibus, vigente desde 27-jul-2026): termina la gracia de marcado de agua (art. 50(2)) para sistemas generativos lanzados antes del 2-ago-2026",
+   "category": "TECH_AI_REGULATION",
+   "status": "confirmed",
+   "magnitud": 0.13,
+   "riesgo": 0.006,
+   "ventana": [
+    "2026-12-02T00:00:00Z",
+    "2026-12-03T00:00:00Z"
+   ],
+   "en_ventana": false
   }
  ],
  "recent": [
@@ -46,7 +60,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.347,
+   "aporte": -0.346,
    "fuente": "noticia"
   },
   {
@@ -56,6 +70,15 @@
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
    "aporte": -0.327,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-tokyo-core-consumer-inflation-hits-16-month-high-o-2026-11-28",
+   "date": "2026-11-28",
+   "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.265,
    "fuente": "noticia"
   },
   {
@@ -92,15 +115,6 @@
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
    "aporte": -0.188,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-global-market-crash-why-are-trillions-of-dollars-b-2026-11-21",
-   "date": "2026-11-21",
-   "title_es": "Desplome de mercados globales borra billones de dólares",
-   "category": "FINANCIAL_CRISIS",
-   "stance": "anti",
-   "aporte": -0.141,
    "fuente": "noticia"
   }
  ],

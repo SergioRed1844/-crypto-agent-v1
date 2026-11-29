@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-28T23:58:56Z",
+ "updated_utc": "2026-11-29T00:02:34Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -10908,6 +10908,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-28T19:45:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "CPI",
+   "country": "JP",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
+   "source_url": "http://www.japanherald.com/news/279464255/tokyo-core-consumer-inflation-hits-16-month-high-of-29-pct-in-november",
+   "source_title": "japanherald.com",
+   "confidence": 0.95,
+   "origin": "gemini/GDELT",
+   "id": "news-tokyo-core-consumer-inflation-hits-16-month-high-o-2026-11-28",
+   "date": "2026-11-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-28T21:15:00Z"
   },
   {
    "category": "FINANCIAL_CRISIS",
