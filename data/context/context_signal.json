@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T11:48:42Z",
+ "generated_utc": "2026-11-29T11:52:05Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -109,12 +109,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-tokyo-core-consumer-inflation-hits-16-month-high-o-2026-11-28",
-   "date": "2026-11-28",
-   "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
-   "category": "MACRO_DATA",
+   "id": "news-december-fed-hike-contract-reaches-95-implied-prob-2026-11-29",
+   "date": "2026-11-29",
+   "title_es": "Probabilidad implícita de subida de tipos de la Fed en diciembre alcanza el 95%",
+   "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.208,
+   "aporte": -0.207,
    "fuente": "noticia"
   }
  ],
