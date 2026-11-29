@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T11:52:05Z",
+ "updated_utc": "2026-11-29T12:47:59Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11013,6 +11013,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T10:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "cpi_inflation",
+   "country": "EU",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "La inflación se acelera en la UE por costes energéticos",
+   "source_url": "https://www.azernews.az/region/268317.html",
+   "source_title": "azernews.az",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-inflation-accelerates-across-eu-countries-amid-ris-2026-11-29",
+   "date": "2026-11-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "10:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-29T10:45:00Z"
   }
  ]
 }
