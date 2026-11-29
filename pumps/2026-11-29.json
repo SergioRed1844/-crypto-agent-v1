@@ -1,0 +1,212 @@
+{
+ "generado": "2026-11-29T08:51:42.490829+00:00",
+ "fecha_cdmx": "2026-11-29",
+ "prueba": false,
+ "n_eventos": 3400,
+ "validacion": {
+  "corto": {
+   "n_train": 1950,
+   "n_test": 1450,
+   "tasa_test": 0.41,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1272,
+     "pred": 0.416,
+     "real": 0.414
+    },
+    "0.5-0.6": {
+     "n": 178,
+     "pred": 0.529,
+     "real": 0.376
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1950,
+   "n_test": 1450,
+   "tasa_test": 0.375,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1378,
+     "pred": 0.408,
+     "real": 0.374
+    },
+    "0.5-0.6": {
+     "n": 72,
+     "pred": 0.545,
+     "real": 0.389
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 169,
+    "tasa": 0.491,
+    "prob": 0.489
+   },
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 143,
+    "tasa": 0.49,
+    "prob": 0.489
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 161,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "20-35% · 4-8x · 0-50%",
+    "n": 86,
+    "tasa": 0.488,
+    "prob": 0.476
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 139,
+    "tasa": 0.489,
+    "prob": 0.475
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 80,
+    "tasa": 0.525,
+    "prob": 0.513
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 98,
+    "tasa": 0.49,
+    "prob": 0.479
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 132,
+    "tasa": 0.477,
+    "prob": 0.476
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.468
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 69,
+    "tasa": 0.464,
+    "prob": 0.455
+   },
+   {
+    "celda": "12-20% · 4-8x · 0-50%",
+    "n": 237,
+    "tasa": 0.435,
+    "prob": 0.434
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "PARTIUSDT",
+   "base": "PARTI",
+   "nombre": "Particle Network",
+   "cap_m": 9.3,
+   "precio": 0.0397,
+   "sube_24h": 0.13753581661891112,
+   "vol24_m": 9.73,
+   "vol_vs_30d": 3.36,
+   "top3_horas": 0.5,
+   "compras_agresivas": 0.51,
+   "prev30": -0.10741687979539649,
+   "rsi_1h": 50.7,
+   "pares_usd": {
+    "TRY": 7.86,
+    "FDUSD": 0.33,
+    "USDC": 0.29
+   },
+   "par_no_usdt": 0.47,
+   "libro": {
+    "mid": 0.03975,
+    "spread": 0.0025188916876575096,
+    "compras_2pct_usd": 36894,
+    "ventas_2pct_usd": 30622
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3753063657758446,
+   "p_largo": 0.3287776030485517,
+   "n_celda": 453,
+   "n_padre": 981,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron noticias ni anuncios oficiales (listados en exchanges, alianzas, quemas o hackeos) en las últimas 72 horas que expliquen la subida. El incremento parece estar impulsado por factores técnicos del mercado, como el aumento del interés abierto en derivados y el volumen neto comprador en spot.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMyLqKGs2nVkuGAXW_g7uJUK7lWOUF4SD3A97ZyUXRTHde6EGUOWzR3CX1o2_oqsKSGsMbALBj9opUaKJlCknGym8Ldr24JFhBhiQkXo5PCC3bVepX84qJx_IBIY4sA_ctoBy460Q_OF0GjnWDg3XbGnyXHuOwtw=="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2mjt_3kBWd_m8f6n1GLjsx4Ubu2Je_vFNpC62toyAt8BNz10A7bsRmxZQYZTsp2q5dqcw8iSmKip1Ciki9h18LZ6pFuN-XQy50FG_pKLJKTmT_Lsyz2BnzY3Ud-V7_ELzz80dx8_m2W3nK34mRYwy0Hx9TdZdgA=="
+     },
+     {
+      "titulo": "coinglass.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQwumWNAf9VrSCamPDQJaciODcCHkceu7eBt9Lywm_SNwfjjwKsziFsGD1jcAPrC09YB6GBpom3wVTMNMWdBUn3CS5HIHZIxQdNJz30keHU-SLGmu6wgRfMNqVHmeIDiE="
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 58775.23,
+  "r24": -0.01303,
+  "r7": -0.04145936386301663
+ }
+}
