@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T17:43:41Z",
+ "updated_utc": "2026-11-29T18:42:45Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11097,6 +11097,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T13:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Kalshi asigna 93% de probabilidad a subida de tipos de la Fed en diciembre",
+   "source_url": "https://econotimes.com/Kalshi-prices-December-Fed-rate-increase-at-93-probability-1781521",
+   "source_title": "econotimes.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-kalshi-prices-december-fed-rate-increase-at-93-pro-2026-11-29",
+   "date": "2026-11-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "16:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-29T16:45:00Z"
   }
  ]
 }
