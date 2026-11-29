@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-11-29T10:49:38Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-11-29T10:58:27Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.45 · riesgo de evento 0.24 · tamaño ×0.0 · VETO a compras
 
@@ -16,12 +16,12 @@ Actualizado 2026-11-29T10:49:38Z UTC. Se recalcula cada hora; el calendario y lo
 |---|---|---|---|
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.627 |
 | CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares | 2026-11-28 | anti | -0.325 |
-| Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA | 2026-11-25 | anti | -0.317 |
+| Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA | 2026-11-25 | anti | -0.316 |
 | El ETF de Bitcoin de BlackRock pierde 2.800 millones de dólares en 8 sesiones | 2026-11-28 | anti | -0.223 |
 | Trump propone tope del 10% a tasas de tarjetas de crédito | 2026-11-28 | pro | +0.219 |
-| Inflación subyacente de Tokio sube al 2,9% en noviembre | 2026-11-28 | anti | -0.212 |
-| El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por | 2026-11-24 | pro | +0.211 |
-| Probabilidad implícita de subida de tipos de la Fed en diciembre alcanza el 95% | 2026-11-29 | anti | -0.209 |
+| Inflación subyacente de Tokio sube al 2,9% en noviembre | 2026-11-28 | anti | -0.211 |
+| El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por | 2026-11-24 | pro | +0.210 |
+| Probabilidad implícita de subida de tipos de la Fed en diciembre alcanza el 95% | 2026-11-29 | anti | -0.208 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,27 +30,27 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-11-29T10:49:38Z",
+ "inicio": "2026-11-29T10:58:27Z",
  "onchain": {
   "scanned": [
-   978054,
-   978061
+   978062,
+   978062
   ],
-  "calls": 41,
+  "calls": 15,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 10,
-  "eventos": 2,
-  "urgentes": 1,
+  "titulares": 0,
+  "eventos": 0,
+  "urgentes": 0,
   "metodo": "gemini",
-  "agregados": 1
+  "agregados": 0
  },
  "gemini": {
-  "model": "gemini-3.8-flash",
-  "ok": 1,
+  "model": null,
+  "ok": 0,
   "errors": []
  },
  "macro_fuentes_ok": 2
