@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T19:44:50Z",
+ "generated_utc": "2026-11-29T20:41:07Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.43,
+ "bias": -0.429,
  "event_risk": 0.247,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.61,
+   "aporte": 0.609,
    "fuente": "noticia"
   },
   {
@@ -60,16 +60,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.308,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-binance-team-and-the-ecosystem-got-a-bit-complacen-2026-11-28",
-   "date": "2026-11-28",
-   "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
-   "category": "HACK_SECURITY",
-   "stance": "anti",
-   "aporte": -0.308,
+   "aporte": -0.307,
    "fuente": "noticia"
   },
   {
@@ -78,7 +69,16 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.307,
+   "aporte": 0.306,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-binance-team-and-the-ecosystem-got-a-bit-complacen-2026-11-28",
+   "date": "2026-11-28",
+   "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
+   "category": "HACK_SECURITY",
+   "stance": "anti",
+   "aporte": -0.306,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.237,
+   "aporte": -0.236,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La inflación se acelera en la UE por costes energéticos",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.209,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.203,
+   "aporte": 0.202,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.2,
+   "aporte": 0.199,
    "fuente": "noticia"
   }
  ],
