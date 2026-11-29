@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T02:36:35Z",
+ "generated_utc": "2026-11-29T02:56:29Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -78,7 +78,7 @@
    "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.251,
+   "aporte": -0.25,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.235,
+   "aporte": 0.234,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "El ETF de Bitcoin de BlackRock pierde 2.800 millones de dólares en 8 sesiones",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.231,
+   "aporte": -0.23,
    "fuente": "noticia"
   },
   {
