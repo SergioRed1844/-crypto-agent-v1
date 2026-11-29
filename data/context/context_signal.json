@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-11-29T10:58:27Z",
+ "generated_utc": "2026-11-29T11:48:42Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.451,
- "event_risk": 0.243,
+ "bias": -0.403,
+ "event_risk": 0.244,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 68,
+ "confidence": 66,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 7,281 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.1 años.",
   "Stablecoins -5.53% en 30 días (liquidez saliendo)"
@@ -36,7 +36,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.01,
+   "riesgo": 0.011,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.627,
+   "aporte": 0.625,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.325,
+   "aporte": -0.323,
    "fuente": "noticia"
   },
   {
@@ -73,12 +73,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-binance-widens-stock-trading-in-push-into-traditio-2026-11-29",
+   "date": "2026-11-29",
+   "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
+   "category": "CRYPTO_STRUCTURAL",
+   "stance": "pro",
+   "aporte": 0.314,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-blackrock-bitcoin-etf-loses-2-8-billion-in-8-sessi-2026-11-28",
    "date": "2026-11-28",
    "title_es": "El ETF de Bitcoin de BlackRock pierde 2.800 millones de dólares en 8 sesiones",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.223,
+   "aporte": -0.222,
    "fuente": "noticia"
   },
   {
@@ -87,16 +96,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.219,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-tokyo-core-consumer-inflation-hits-16-month-high-o-2026-11-28",
-   "date": "2026-11-28",
-   "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
-   "category": "MACRO_DATA",
-   "stance": "anti",
-   "aporte": -0.211,
+   "aporte": 0.217,
    "fuente": "noticia"
   },
   {
@@ -105,14 +105,14 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.21,
+   "aporte": 0.209,
    "fuente": "noticia"
   },
   {
-   "id": "news-december-fed-hike-contract-reaches-95-implied-prob-2026-11-29",
-   "date": "2026-11-29",
-   "title_es": "Probabilidad implícita de subida de tipos de la Fed en diciembre alcanza el 95%",
-   "category": "MONETARY_POLICY",
+   "id": "news-tokyo-core-consumer-inflation-hits-16-month-high-o-2026-11-28",
+   "date": "2026-11-28",
+   "title_es": "Inflación subyacente de Tokio sube al 2,9% en noviembre",
+   "category": "MACRO_DATA",
    "stance": "anti",
    "aporte": -0.208,
    "fuente": "noticia"

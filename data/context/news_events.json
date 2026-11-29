@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-29T10:58:27Z",
+ "updated_utc": "2026-11-29T11:48:42Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -10971,6 +10971,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T04:15:00Z"
+  },
+  {
+   "category": "CRYPTO_STRUCTURAL",
+   "subcategory": "",
+   "country": "GLOBAL",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
+   "source_url": "https://www.thehindubusinessline.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance/article71757064.ece",
+   "source_title": "thehindubusinessline.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-binance-widens-stock-trading-in-push-into-traditio-2026-11-29",
+   "date": "2026-11-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "07:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-29T07:15:00Z"
   },
   {
    "category": "MONETARY_POLICY",
