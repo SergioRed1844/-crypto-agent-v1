@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29T19:41:51Z",
+ "generated_utc": "2026-11-29T19:44:50Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -105,7 +105,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.204,
+   "aporte": 0.203,
    "fuente": "noticia"
   },
   {
