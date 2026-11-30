@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T03:35:03Z",
+ "updated_utc": "2026-11-30T03:39:38Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11160,6 +11160,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-30T01:45:00Z"
+  },
+  {
+   "category": "FINANCIAL_CRISIS",
+   "subcategory": "SYSTEMIC_RISK",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "La Fed alerta sobre 3 billones de dólares fuera de balance expuestos a la IA",
+   "source_url": "https://www.investmentwatchblog.com/the-federal-reserve-flags-3-trillion-in-ai-commitments-sitting-off-the-books-debt-is-exploding-the-financial-system-is-now-exposed-to-the-ai-gamble/",
+   "source_title": "investmentwatchblog.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-the-federal-reserve-flags-3-trillion-in-ai-commitm-2026-11-30",
+   "date": "2026-11-30",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "02:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-30T02:45:00Z"
   }
  ]
 }

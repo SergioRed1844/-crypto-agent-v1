@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T03:35:03Z",
+ "generated_utc": "2026-11-30T03:39:38Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -69,7 +69,7 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.3,
+   "aporte": 0.299,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.23,
+   "aporte": -0.229,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.191,
+   "aporte": 0.19,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.191,
+   "aporte": 0.19,
    "fuente": "noticia"
   },
   {
