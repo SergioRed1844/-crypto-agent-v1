@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-11-30T11:32:21Z",
+ "generated_utc": "2026-11-30T12:27:36Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.423,
- "event_risk": 0.257,
+ "bias": -0.422,
+ "event_risk": 0.029,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 66,
@@ -16,27 +16,13 @@
  ],
  "upcoming": [
   {
-   "id": "es-general-2026",
-   "utc": "2026-11-29T12:00:00Z",
-   "title_es": "España: elecciones generales anticipadas (convocadas por Sánchez el 5-oct-2026)",
-   "category": "ELECTION",
-   "status": "confirmed",
-   "magnitud": 0.235,
-   "riesgo": 0.235,
-   "ventana": [
-    "2026-11-28T00:00:00Z",
-    "2026-11-30T12:00:00Z"
-   ],
-   "en_ventana": true
-  },
-  {
    "id": "eu-ai-act-watermark-grace-2026-12-02",
    "utc": "2026-12-02T12:00:00Z",
    "title_es": "AI Act (tras el Digital Omnibus, vigente desde 27-jul-2026): termina la gracia de marcado de agua (art. 50(2)) para sistemas generativos lanzados antes del 2-ago-2026",
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.028,
+   "riesgo": 0.029,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -51,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.582,
+   "aporte": 0.581,
    "fuente": "noticia"
   },
   {
@@ -60,7 +46,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.294,
+   "aporte": -0.293,
    "fuente": "noticia"
   },
   {
@@ -69,7 +55,7 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.293,
+   "aporte": 0.292,
    "fuente": "noticia"
   },
   {
@@ -78,7 +64,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.28,
+   "aporte": -0.279,
    "fuente": "noticia"
   },
   {
@@ -87,7 +73,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.222,
+   "aporte": -0.221,
    "fuente": "noticia"
   },
   {
@@ -96,7 +82,7 @@
    "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.194,
+   "aporte": -0.193,
    "fuente": "noticia"
   },
   {
@@ -105,7 +91,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.182,
+   "aporte": 0.181,
    "fuente": "noticia"
   },
   {
@@ -114,7 +100,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.178,
+   "aporte": 0.177,
    "fuente": "noticia"
   }
  ],

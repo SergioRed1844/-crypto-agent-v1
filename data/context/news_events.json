@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T11:32:21Z",
+ "updated_utc": "2026-11-30T12:27:36Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11265,6 +11265,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-30T06:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Apuestas por alza de tasas de la Fed alcanzan el 95% mientras el oro sube 2,4%",
+   "source_url": "https://www.riotimesonline.com/global-economy-briefing-november-30-2026/",
+   "source_title": "riotimesonline.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-rise-bets-hit-95-as-gold-jumps-2-4-global-econ-2026-11-30",
+   "date": "2026-11-30",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "11:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-30T11:30:00Z"
   }
  ]
 }
