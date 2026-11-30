@@ -230,16 +230,20 @@ def bitso() -> dict:
 
 
 def historia(tks: list[str]) -> dict[str, pd.DataFrame]:
+    """Un ticker a la vez y con reintentos (la caché de yfinance a veces se bloquea con descargas en paralelo)."""
     import yfinance as yf
-    for i in range(4):
-        try:
-            d = yf.download(tks, start="2014-09-01", auto_adjust=True, progress=False, threads=True)
-            if d is not None and not d.empty:
-                return {t: pd.DataFrame({"Close": d["Close"][t], "Low": d["Low"][t]}).dropna() for t in tks}
-        except Exception as e:  # noqa: BLE001
-            print("reintento", i, type(e).__name__, str(e)[:120])
-        time.sleep(10 * (i + 1))
-    return {}
+    out = {}
+    for t in tks:
+        for i in range(4):
+            try:
+                d = yf.download(t, start="2014-09-01", auto_adjust=True, progress=False, threads=False)
+                if d is not None and len(d) > 400:
+                    out[t] = pd.DataFrame({"Close": d["Close"].squeeze(), "Low": d["Low"].squeeze()}).dropna()
+                    break
+            except Exception as e:  # noqa: BLE001
+                print("reintento", t, i, type(e).__name__, str(e)[:120])
+            time.sleep(8 * (i + 1))
+    return out
 
 
 def main(out_dir: str) -> None:
@@ -252,7 +256,7 @@ def main(out_dir: str) -> None:
     hist = historia(list(MONEDAS))
     for tk, d in hist.items():
         hoy = pd.Timestamp.now("UTC").tz_localize(None).normalize()
-        w = semanal(d[d.index < hoy - pd.Timedelta(days=hoy.dayofweek)])  # solo semanas cerradas (hasta el domingo)
+        w = semanal(d[d.index < hoy - pd.Timedelta(days=hoy.day_of_week)])  # solo semanas cerradas (hasta el domingo)
         ep = episodios(w)
         res["episodios"][tk] = ep
         res["resumen"][tk] = resumen_ep(ep)
