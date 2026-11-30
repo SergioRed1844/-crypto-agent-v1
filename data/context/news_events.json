@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T01:40:45Z",
+ "updated_utc": "2026-11-30T02:36:00Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11139,6 +11139,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T21:15:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "PEACE_TALKS",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Trump califica de avance la propuesta de alto el fuego de Zelenski mientras se intensifican las negociaciones sobre Ucrania",
+   "source_url": "https://www.rferl.org/a/trump-russia-zelenskyy-ceasefire-putin-frontline/33908215.html",
+   "source_title": "rferl.org",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-trump-calls-zelenskyy-cease-fire-proposal-progres-2026-11-30",
+   "date": "2026-11-30",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "01:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-30T01:45:00Z"
   }
  ]
 }
