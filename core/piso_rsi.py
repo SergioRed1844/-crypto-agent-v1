@@ -31,6 +31,7 @@ NIVELES = {"BTC-USD": [57300, 55130, 52500, 50000, 45000],
            "DOGE-USD": [0.0508, 0.048, 0.0465, 0.040, 0.035]}
 BITSO = ["eth_mxn", "doge_usd", "btc_mxn", "usd_mxn"]
 UMBRAL, REINICIO, SALIDA = 35.0, 45.0, 50.0
+CALENTAMIENTO = 30  # semanas mínimas de historia para confiar en el RSI semanal
 
 
 # ---------------------------------------------------------------- estudio
@@ -53,7 +54,7 @@ def episodios(w: pd.DataFrame, umbral: float = UMBRAL, reinicio: float = REINICI
     c, lo, r = w.Close, w.Low, w.rsi
     filas, armado = [], True
     for i in range(len(w)):
-        if np.isnan(r.iloc[i]):
+        if i < CALENTAMIENTO or np.isnan(r.iloc[i]):
             continue
         if r.iloc[i] > reinicio:
             armado = True
@@ -75,11 +76,15 @@ def episodios(w: pd.DataFrame, umbral: float = UMBRAL, reinicio: float = REINICI
         for k in (4, 13, 26, 52):
             f[f"ret_{k}s"] = round(float(c.iloc[i + k] / p0 - 1), 3) if i + k < len(c) else None
         for x in (-.10, -.125, -.20, -.30):
-            f[f"toco_{int(-x * 1000)}"] = bool(len(fut) and fut.min() <= p0 * (1 + x)) if len(fut) else None
+            k = int(-x * 1000)
+            hit = np.flatnonzero(fut.values <= p0 * (1 + x)) if len(fut) else np.array([])
+            f[f"toco_{k}"] = bool(len(hit)) if len(fut) else None
+            f[f"semanas_a_{k}"] = int(hit[0]) + 1 if len(hit) else None
+            f[f"toco_{k}_13s"] = bool(len(hit) and hit[0] < 13) if len(fut) >= 13 else None
         conf = None
         for k in range(i + 1, min(i + 105, len(w))):
             sma = w.sma200s.iloc[k]
-            if r.iloc[k] > salida or (not np.isnan(sma) and c.iloc[k] > sma):
+            if r.iloc[k] > salida and (np.isnan(sma) or c.iloc[k] > sma):
                 conf = k
                 break
         if conf is not None:
@@ -103,18 +108,25 @@ def resumen_ep(ep: list[dict]) -> dict:
     for k in ("ret_13s", "ret_26s", "ret_52s"):
         if k in x and x[k].notna().any():
             res[f"{k}_positivos"] = round(float((x[k].dropna() > 0).mean()), 2)
-    for k in ("toco_100", "toco_125", "toco_200", "toco_300"):
-        if k in x:
-            res[k] = round(float(x[k].astype(bool).mean()), 2)
+    for k in ("toco_100", "toco_125", "toco_200", "toco_300", "toco_100_13s", "toco_125_13s", "toco_200_13s", "toco_300_13s"):
+        if k in x and x[k].notna().any():
+            res[k] = round(float(x[k].dropna().astype(bool).mean()), 2)
+    if "semanas_a_125" in x and x.semanas_a_125.notna().any():
+        res["semanas_a_125_mediana"] = float(x.semanas_a_125.dropna().median())
     if "precio_confirmacion_vs_inicio" in x and x.precio_confirmacion_vs_inicio.notna().any():
         res["confirmacion_mas_cara"] = round(float((x.precio_confirmacion_vs_inicio.dropna() > 0).mean()), 2)
     return res
 
 
-def parecidas(w: pd.DataFrame, rsi_rango=(30, 38), dd_rango=(-.65, -.40)) -> dict:
-    """Todas las semanas con RSI y caída desde el máximo parecidos a hoy (se traslapan: se agrupan por año)."""
+def parecidas(w: pd.DataFrame, rsi_rango=(30, 38), dd_rango: tuple | None = None, banda: float = .12) -> dict:
+    """Todas las semanas con RSI y caída desde el máximo parecidos a hoy (se traslapan: se agrupan por año).
+    Sin dd_rango usa la caída de la última semana ± `banda`."""
     c, lo = w.Close, w.Low
+    if dd_rango is None:
+        d0 = float(w.dd.iloc[-1])
+        dd_rango = (max(d0 - banda, -1.0), d0 + banda)
     m = w.rsi.between(*rsi_rango) & w.dd.between(*dd_rango)
+    m.iloc[:CALENTAMIENTO] = False
     filas = []
     for t in w.index[m]:
         i = w.index.get_loc(t)
@@ -130,7 +142,8 @@ def parecidas(w: pd.DataFrame, rsi_rango=(30, 38), dd_rango=(-.65, -.40)) -> dic
     if not filas:
         return {"n_semanas": 0}
     x = pd.DataFrame(filas)
-    res = {"n_semanas": int(len(x)), "anios": sorted(int(a) for a in x.anio.unique())}
+    res = {"n_semanas": int(len(x)), "anios": sorted(int(a) for a in x.anio.unique()),
+           "rango_dd": [round(dd_rango[0], 3), round(dd_rango[1], 3)]}
     for k in ("min_4s", "min_13s", "min_26s", "ret_13s", "ret_26s", "ret_52s"):
         v = x[k].dropna()
         if len(v):
@@ -142,6 +155,30 @@ def parecidas(w: pd.DataFrame, rsi_rango=(30, 38), dd_rango=(-.65, -.40)) -> dic
                                 "ret_52s_med": None if g.ret_52s.isna().all() else round(float(g.ret_52s.median()), 3)}
                        for a, g in x.groupby("anio")}
     return res
+
+
+def osos(c: pd.Series, umbral: float = -.50) -> list[dict]:
+    """Caídas ≥50% desde un máximo histórico (cierres diarios): máximo, piso, caída y días; la última puede seguir abierta."""
+    out, pico, tp, piso, tpiso, en = [], float(c.iloc[0]), c.index[0], None, None, False
+    for t, v in c.items():
+        v = float(v)
+        if v >= pico:
+            if en:
+                out.append({"maximo": round(pico, 2), "fecha_max": str(tp.date()), "piso": round(piso, 2),
+                            "fecha_piso": str(tpiso.date()), "caida": round(piso / pico - 1, 3),
+                            "dias_al_piso": (tpiso - tp).days, "dias_a_recuperar": (t - tp).days})
+            pico, tp, piso, tpiso, en = v, t, None, None, False
+            continue
+        if piso is None or v < piso:
+            piso, tpiso = v, t
+        if v / pico - 1 <= umbral:
+            en = True
+    if en:
+        out.append({"maximo": round(pico, 2), "fecha_max": str(tp.date()), "piso": round(piso, 2),
+                    "fecha_piso": str(tpiso.date()), "caida": round(piso / pico - 1, 3),
+                    "dias_al_piso": (tpiso - tp).days, "abierto": True, "dias_desde_max": (c.index[-1] - tp).days,
+                    "hoy_vs_max": round(float(c.iloc[-1]) / pico - 1, 3)})
+    return out
 
 
 # ---------------------------------------------------------------- hoy
@@ -222,6 +259,8 @@ def main(out_dir: str) -> None:
         res["parecidas"][tk] = parecidas(w)
         res["ultima_semana_yf"] = {**res.get("ultima_semana_yf", {}), tk: {"semana": str(w.index[-1].date()),
                                    "cierre": float(w.Close.iloc[-1]), "rsi": round(float(w.rsi.iloc[-1]), 1)}}
+        if tk == "BTC-USD":
+            res["osos_btc"] = osos(d.Close)
         p = float(d.Close.iloc[-1])
         x = d[d.index >= "2018-01-01"]
         res["prob_tocar"][tk] = {f"{n}d": prob_tocar(x, NIVELES[tk], n, p) for n in (7, 30, 90)}
