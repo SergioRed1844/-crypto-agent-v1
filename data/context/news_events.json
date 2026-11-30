@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T04:34:18Z",
+ "updated_utc": "2026-11-30T05:33:23Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11139,6 +11139,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-29T21:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "rate_hike_expectations",
+   "country": "GLOBAL",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Crecen las peticiones de una subida de tipos de 50 pb para frenar la inflación",
+   "source_url": "https://economictimes.indiatimes.com/et-front/calls-for-50-bps-rate-hike-grow-to-tame-inflation/articleshow/136275945.cms",
+   "source_title": "economictimes.indiatimes.com",
+   "confidence": 0.75,
+   "origin": "gemini/GDELT",
+   "id": "news-calls-for-50-bps-rate-hike-grow-to-tame-inflation-2026-11-30",
+   "date": "2026-11-30",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "01:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-30T01:15:00Z"
   },
   {
    "category": "CRYPTO_STRUCTURAL",
