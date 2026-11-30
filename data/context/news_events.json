@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-11-30T09:30:01Z",
+ "updated_utc": "2026-11-30T10:29:08Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11244,6 +11244,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-11-30T03:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "JP",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Ueda del BoJ anticipa más endurecimiento ante posible inflación sobre 3%",
+   "source_url": "https://www.actionforex.com/live-comments/662463-bojs-ueda-signals-further-tightening-as-core-inflation-could-exceed-3/",
+   "source_title": "actionforex.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-boj-ueda-signals-further-tightening-as-core-inflat-2026-11-30",
+   "date": "2026-11-30",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "06:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-11-30T06:45:00Z"
   }
  ]
 }
