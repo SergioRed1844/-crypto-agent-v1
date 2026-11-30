@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-11-30T16:24:30Z",
+ "generated_utc": "2026-11-30T17:23:29Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.418,
- "event_risk": 0.035,
+ "bias": -0.417,
+ "event_risk": 0.036,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 66,
  "reasons": [
   "Precaución: sesgo -0.42",
-  "Stablecoins -5.18% en 30 días (liquidez saliendo)"
+  "Stablecoins -5.17% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.035,
+   "riesgo": 0.036,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.574,
+   "aporte": 0.572,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.29,
+   "aporte": -0.289,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.288,
+   "aporte": 0.287,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.272,
+   "aporte": -0.271,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.218,
+   "aporte": -0.217,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.191,
+   "aporte": -0.19,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.177,
+   "aporte": 0.176,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump propone tope del 10% a tasas de tarjetas de crédito",
    "category": "FISCAL",
    "stance": "pro",
-   "aporte": 0.171,
+   "aporte": 0.17,
    "fuente": "noticia"
   }
  ],
@@ -116,6 +116,6 @@
    "fear_greed": 19
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -5.18
+  "stablecoins_30d_pct": -5.17
  }
 }
