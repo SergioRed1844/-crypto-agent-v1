@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-30T21:22:19.404176+00:00",
+ "generado": "2026-11-30T21:26:15.092164+00:00",
  "hoy": {
   "BTC-USD": {
-   "precio": 58696.7,
+   "precio": 58692.09,
    "min_hoy": 57873.0,
    "max_hoy": 60652.01,
-   "vs_ayer": -0.021933907008845788,
-   "vs_7d": -0.04201388815217921,
+   "vs_ayer": -0.022010723672962973,
+   "vs_7d": -0.042089127747857,
    "mayer": 0.82,
    "rsi_diario": 26.3,
    "rsi_sem_cerrado": 34.5,
@@ -32,13 +32,13 @@
    }
   },
   "ETH-USD": {
-   "precio": 1637.45,
+   "precio": 1638.28,
    "min_hoy": 1618.21,
    "max_hoy": 1691.27,
-   "vs_ayer": -0.01132706601216027,
-   "vs_7d": -0.042790752053313064,
-   "mayer": 0.78,
-   "rsi_diario": 27.2,
+   "vs_ayer": -0.010825921833583996,
+   "vs_7d": -0.04230555636746269,
+   "mayer": 0.781,
+   "rsi_diario": 27.3,
    "rsi_sem_cerrado": 33.4,
    "rsi_sem_previos": [
     50.4,
@@ -62,13 +62,13 @@
    }
   },
   "DOGE-USD": {
-   "precio": 0.05798,
+   "precio": 0.05803,
    "min_hoy": 0.057,
    "max_hoy": 0.05876,
-   "vs_ayer": 0.0083478260869565,
-   "vs_7d": 0.028014184397163078,
-   "mayer": 0.722,
-   "rsi_diario": 38.4,
+   "vs_ayer": 0.009217391304347844,
+   "vs_7d": 0.0289007092198581,
+   "mayer": 0.723,
+   "rsi_diario": 38.5,
    "rsi_sem_cerrado": 34.7,
    "rsi_sem_previos": [
     42.4,
@@ -77,7 +77,7 @@
     34.8,
     33.0
    ],
-   "rsi_sem_en_curso": 35.1,
+   "rsi_sem_en_curso": 35.2,
    "cierre_semana": 0.0575,
    "semana": "2026-11-23",
    "sma200s": 0.13719810000000002,
@@ -95,78 +95,6 @@
  "episodios": {
   "BTC-USD": [
    {
-    "inicio": "2014-09-28",
-    "cierre": 377.1809997558594,
-    "rsi": 0.0,
-    "dd_max": -0.054,
-    "mayer": null,
-    "semanas_futuras": 52,
-    "piso": 171.50999450683594,
-    "fecha_piso": "2015-01-18",
-    "caida_extra": -0.545,
-    "semanas_al_piso": 16,
-    "ret_4s": -0.06,
-    "ret_13s": -0.159,
-    "ret_26s": -0.357,
-    "ret_52s": -0.383,
-    "toco_100": true,
-    "toco_125": true,
-    "toco_200": true,
-    "toco_300": true,
-    "confirmacion": "2014-11-16",
-    "semanas_a_confirmar": 7,
-    "precio_confirmacion_vs_inicio": 0.028,
-    "semanas_rsi_bajo_13s": 3
-   },
-   {
-    "inicio": "2014-11-02",
-    "cierre": 325.8919982910156,
-    "rsi": 32.1,
-    "dd_max": -0.183,
-    "mayer": null,
-    "semanas_futuras": 52,
-    "piso": 171.50999450683594,
-    "fecha_piso": "2015-01-18",
-    "caida_extra": -0.474,
-    "semanas_al_piso": 11,
-    "ret_4s": 0.16,
-    "ret_13s": -0.304,
-    "ret_26s": -0.262,
-    "ret_52s": -0.001,
-    "toco_100": true,
-    "toco_125": true,
-    "toco_200": true,
-    "toco_300": true,
-    "confirmacion": "2014-11-16",
-    "semanas_a_confirmar": 2,
-    "precio_confirmacion_vs_inicio": 0.19,
-    "semanas_rsi_bajo_13s": 5
-   },
-   {
-    "inicio": "2015-01-04",
-    "cierre": 264.19500732421875,
-    "rsi": 28.6,
-    "dd_max": -0.338,
-    "mayer": null,
-    "semanas_futuras": 52,
-    "piso": 171.50999450683594,
-    "fecha_piso": "2015-01-18",
-    "caida_extra": -0.351,
-    "semanas_al_piso": 2,
-    "ret_4s": -0.141,
-    "ret_13s": -0.014,
-    "ret_26s": 0.029,
-    "ret_52s": 0.628,
-    "toco_100": true,
-    "toco_125": true,
-    "toco_200": true,
-    "toco_300": true,
-    "confirmacion": "2015-07-05",
-    "semanas_a_confirmar": 26,
-    "precio_confirmacion_vs_inicio": 0.029,
-    "semanas_rsi_bajo_13s": 8
-   },
-   {
     "inicio": "2018-11-25",
     "cierre": 4009.969970703125,
     "rsi": 31.5,
@@ -182,12 +110,20 @@
     "ret_26s": 1.163,
     "ret_52s": 0.758,
     "toco_100": true,
+    "semanas_a_100": 2,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 2,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 3,
+    "toco_200_13s": true,
     "toco_300": false,
-    "confirmacion": "2018-12-02",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": 0.032,
+    "semanas_a_300": null,
+    "toco_300_13s": false,
+    "confirmacion": "2019-04-07",
+    "semanas_a_confirmar": 19,
+    "precio_confirmacion_vs_inicio": 0.296,
     "semanas_rsi_bajo_13s": 8
    },
    {
@@ -206,12 +142,20 @@
     "ret_26s": 0.915,
     "ret_52s": 9.998,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 1,
+    "toco_125_13s": true,
     "toco_200": false,
+    "semanas_a_200": null,
+    "toco_200_13s": false,
     "toco_300": false,
-    "confirmacion": "2020-03-22",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": 0.081,
+    "semanas_a_300": null,
+    "toco_300_13s": false,
+    "confirmacion": "2020-05-03",
+    "semanas_a_confirmar": 7,
+    "precio_confirmacion_vs_inicio": 0.65,
     "semanas_rsi_bajo_13s": 1
    },
    {
@@ -230,12 +174,20 @@
     "ret_26s": -0.463,
     "ret_52s": -0.118,
     "toco_100": true,
+    "semanas_a_100": 3,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 4,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 4,
+    "toco_200_13s": true,
     "toco_300": true,
-    "confirmacion": "2022-05-29",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": -0.029,
+    "semanas_a_300": 4,
+    "toco_300_13s": true,
+    "confirmacion": "2023-03-19",
+    "semanas_a_confirmar": 43,
+    "precio_confirmacion_vs_inicio": -0.075,
     "semanas_rsi_bajo_13s": 12
    },
    {
@@ -254,12 +206,20 @@
     "ret_26s": -0.175,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 1,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 1,
+    "toco_200_13s": true,
     "toco_300": false,
-    "confirmacion": "2026-02-08",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": -0.087,
+    "semanas_a_300": null,
+    "toco_300_13s": false,
+    "confirmacion": "2026-05-10",
+    "semanas_a_confirmar": 14,
+    "precio_confirmacion_vs_inicio": 0.067,
     "semanas_rsi_bajo_13s": 8
    },
    {
@@ -278,12 +238,20 @@
     "ret_26s": null,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 24,
+    "toco_100_13s": false,
     "toco_125": true,
+    "semanas_a_125": 24,
+    "toco_125_13s": false,
     "toco_200": false,
+    "semanas_a_200": null,
+    "toco_200_13s": false,
     "toco_300": false,
-    "confirmacion": "2026-06-14",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": 0.039,
+    "semanas_a_300": null,
+    "toco_300_13s": false,
+    "confirmacion": "2026-08-23",
+    "semanas_a_confirmar": 11,
+    "precio_confirmacion_vs_inicio": 0.23,
     "semanas_rsi_bajo_13s": 2
    },
    {
@@ -298,9 +266,17 @@
     "ret_26s": null,
     "ret_52s": null,
     "toco_100": null,
+    "semanas_a_100": null,
+    "toco_100_13s": null,
     "toco_125": null,
+    "semanas_a_125": null,
+    "toco_125_13s": null,
     "toco_200": null,
+    "semanas_a_200": null,
+    "toco_200_13s": null,
     "toco_300": null,
+    "semanas_a_300": null,
+    "toco_300_13s": null,
     "semanas_rsi_bajo_13s": 1
    }
   ],
@@ -321,9 +297,17 @@
     "ret_26s": -0.306,
     "ret_52s": -0.079,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 1,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 11,
+    "toco_200_13s": true,
     "toco_300": true,
+    "semanas_a_300": 11,
+    "toco_300_13s": true,
     "confirmacion": "2019-05-12",
     "semanas_a_confirmar": 35,
     "precio_confirmacion_vs_inicio": -0.049,
@@ -345,12 +329,20 @@
     "ret_26s": -0.34,
     "ret_52s": 0.055,
     "toco_100": true,
+    "semanas_a_100": 2,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 2,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 2,
+    "toco_200_13s": true,
     "toco_300": true,
-    "confirmacion": "2022-06-05",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": -0.004,
+    "semanas_a_300": 3,
+    "toco_300_13s": true,
+    "confirmacion": "2023-01-15",
+    "semanas_a_confirmar": 33,
+    "precio_confirmacion_vs_inicio": -0.143,
     "semanas_rsi_bajo_13s": 8
    },
    {
@@ -369,9 +361,17 @@
     "ret_26s": 1.442,
     "ret_52s": 0.154,
     "toco_100": true,
+    "semanas_a_100": 3,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 3,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 4,
+    "toco_200_13s": true,
     "toco_300": false,
+    "semanas_a_300": null,
+    "toco_300_13s": false,
     "confirmacion": "2025-05-11",
     "semanas_a_confirmar": 8,
     "precio_confirmacion_vs_inicio": 0.33,
@@ -393,12 +393,20 @@
     "ret_26s": -0.17,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 1,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 1,
+    "toco_200_13s": true,
     "toco_300": true,
-    "confirmacion": "2026-08-23",
-    "semanas_a_confirmar": 29,
-    "precio_confirmacion_vs_inicio": 0.086,
+    "semanas_a_300": 18,
+    "toco_300_13s": false,
+    "confirmacion": "2026-09-06",
+    "semanas_a_confirmar": 31,
+    "precio_confirmacion_vs_inicio": 0.109,
     "semanas_rsi_bajo_13s": 7
    },
    {
@@ -417,12 +425,20 @@
     "ret_26s": null,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 3,
+    "toco_100_13s": true,
     "toco_125": false,
+    "semanas_a_125": null,
+    "toco_125_13s": false,
     "toco_200": false,
+    "semanas_a_200": null,
+    "toco_200_13s": false,
     "toco_300": false,
-    "confirmacion": "2026-08-23",
-    "semanas_a_confirmar": 11,
-    "precio_confirmacion_vs_inicio": 0.461,
+    "semanas_a_300": null,
+    "toco_300_13s": false,
+    "confirmacion": "2026-09-06",
+    "semanas_a_confirmar": 13,
+    "precio_confirmacion_vs_inicio": 0.491,
     "semanas_rsi_bajo_13s": 4
    },
    {
@@ -441,9 +457,17 @@
     "ret_26s": null,
     "ret_52s": null,
     "toco_100": false,
+    "semanas_a_100": null,
+    "toco_100_13s": null,
     "toco_125": false,
+    "semanas_a_125": null,
+    "toco_125_13s": null,
     "toco_200": false,
+    "semanas_a_200": null,
+    "toco_200_13s": null,
     "toco_300": false,
+    "semanas_a_300": null,
+    "toco_300_13s": null,
     "semanas_rsi_bajo_13s": 2
    }
   ],
@@ -464,12 +488,20 @@
     "ret_26s": -0.086,
     "ret_52s": -0.225,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 2,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 4,
+    "toco_200_13s": true,
     "toco_300": true,
-    "confirmacion": "2022-05-22",
-    "semanas_a_confirmar": 1,
-    "precio_confirmacion_vs_inicio": -0.073,
+    "semanas_a_300": 4,
+    "toco_300_13s": true,
+    "confirmacion": "2022-10-30",
+    "semanas_a_confirmar": 24,
+    "precio_confirmacion_vs_inicio": 0.269,
     "semanas_rsi_bajo_13s": 13
    },
    {
@@ -488,12 +520,17 @@
     "ret_26s": -0.323,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": true,
     "toco_125": true,
+    "semanas_a_125": 1,
+    "toco_125_13s": true,
     "toco_200": true,
+    "semanas_a_200": 1,
+    "toco_200_13s": true,
     "toco_300": true,
-    "confirmacion": "2026-09-27",
-    "semanas_a_confirmar": 34,
-    "precio_confirmacion_vs_inicio": -0.07,
+    "semanas_a_300": 21,
+    "toco_300_13s": false,
     "semanas_rsi_bajo_13s": 8
    },
    {
@@ -512,12 +549,17 @@
     "ret_26s": null,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 20,
+    "toco_100_13s": false,
     "toco_125": true,
+    "semanas_a_125": 20,
+    "toco_125_13s": false,
     "toco_200": true,
+    "semanas_a_200": 20,
+    "toco_200_13s": false,
     "toco_300": true,
-    "confirmacion": "2026-09-27",
-    "semanas_a_confirmar": 13,
-    "precio_confirmacion_vs_inicio": 0.328,
+    "semanas_a_300": 21,
+    "toco_300_13s": false,
     "semanas_rsi_bajo_13s": 7
    },
    {
@@ -536,60 +578,73 @@
     "ret_26s": null,
     "ret_52s": null,
     "toco_100": true,
+    "semanas_a_100": 1,
+    "toco_100_13s": null,
     "toco_125": true,
+    "semanas_a_125": 1,
+    "toco_125_13s": null,
     "toco_200": false,
+    "semanas_a_200": null,
+    "toco_200_13s": null,
     "toco_300": false,
+    "semanas_a_300": null,
+    "toco_300_13s": null,
     "semanas_rsi_bajo_13s": 3
    }
   ]
  },
  "resumen": {
   "BTC-USD": {
-   "n": 8,
+   "n": 5,
    "caida_extra": {
-    "mediana": -0.318,
-    "min": -0.545,
+    "mediana": -0.204,
+    "min": -0.486,
     "max": -0.128,
-    "n": 8
+    "n": 5
    },
    "semanas_al_piso": {
-    "mediana": 13.5,
+    "mediana": 24.0,
     "min": 1.0,
     "max": 42.0,
-    "n": 8
+    "n": 5
    },
    "ret_13s": {
-    "mediana": -0.032,
-    "min": -0.304,
+    "mediana": 0.02,
+    "min": -0.29,
     "max": 0.741,
-    "n": 8
+    "n": 5
    },
    "ret_26s": {
-    "mediana": -0.175,
+    "mediana": 0.37,
     "min": -0.463,
     "max": 1.163,
-    "n": 7
+    "n": 4
    },
    "ret_52s": {
-    "mediana": 0.314,
-    "min": -0.383,
+    "mediana": 0.758,
+    "min": -0.118,
     "max": 9.998,
-    "n": 6
+    "n": 3
    },
    "precio_confirmacion_vs_inicio": {
-    "mediana": 0.03,
-    "min": -0.087,
-    "max": 0.19,
-    "n": 8
+    "mediana": 0.23,
+    "min": -0.075,
+    "max": 0.65,
+    "n": 5
    },
-   "ret_13s_positivos": 0.38,
-   "ret_26s_positivos": 0.43,
-   "ret_52s_positivos": 0.5,
+   "ret_13s_positivos": 0.6,
+   "ret_26s_positivos": 0.5,
+   "ret_52s_positivos": 0.67,
    "toco_100": 1.0,
    "toco_125": 1.0,
-   "toco_200": 0.75,
-   "toco_300": 0.5,
-   "confirmacion_mas_cara": 0.75
+   "toco_200": 0.6,
+   "toco_300": 0.2,
+   "toco_100_13s": 0.8,
+   "toco_125_13s": 0.8,
+   "toco_200_13s": 0.6,
+   "toco_300_13s": 0.2,
+   "semanas_a_125_mediana": 2.0,
+   "confirmacion_mas_cara": 0.8
   },
   "ETH-USD": {
    "n": 5,
@@ -624,9 +679,9 @@
     "n": 3
    },
    "precio_confirmacion_vs_inicio": {
-    "mediana": 0.086,
-    "min": -0.049,
-    "max": 0.461,
+    "mediana": 0.109,
+    "min": -0.143,
+    "max": 0.491,
     "n": 5
    },
    "ret_13s_positivos": 0.6,
@@ -636,6 +691,11 @@
    "toco_125": 0.8,
    "toco_200": 0.8,
    "toco_300": 0.6,
+   "toco_100_13s": 1.0,
+   "toco_125_13s": 0.8,
+   "toco_200_13s": 0.8,
+   "toco_300_13s": 0.4,
+   "semanas_a_125_mediana": 1.5,
    "confirmacion_mas_cara": 0.6
   },
   "DOGE-USD": {
@@ -671,10 +731,10 @@
     "n": 1
    },
    "precio_confirmacion_vs_inicio": {
-    "mediana": -0.07,
-    "min": -0.073,
-    "max": 0.328,
-    "n": 3
+    "mediana": 0.269,
+    "min": 0.269,
+    "max": 0.269,
+    "n": 1
    },
    "ret_13s_positivos": 0.67,
    "ret_26s_positivos": 0.0,
@@ -683,71 +743,80 @@
    "toco_125": 1.0,
    "toco_200": 1.0,
    "toco_300": 1.0,
-   "confirmacion_mas_cara": 0.33
+   "toco_100_13s": 0.67,
+   "toco_125_13s": 0.67,
+   "toco_200_13s": 0.67,
+   "toco_300_13s": 0.33,
+   "semanas_a_125_mediana": 2.0,
+   "confirmacion_mas_cara": 1.0
   }
  },
  "parecidas": {
   "BTC-USD": {
-   "n_semanas": 24,
+   "n_semanas": 18,
    "anios": [
     2015,
     2022,
     2026
    ],
+   "rango_dd": [
+    -0.635,
+    -0.395
+   ],
    "min_4s": {
-    "mediana": -0.087,
-    "p25": -0.176,
-    "p75": -0.034,
+    "mediana": -0.097,
+    "p25": -0.232,
+    "p75": -0.037,
     "pos": 0.0,
-    "n": 24
+    "n": 18
    },
    "min_13s": {
-    "mediana": -0.125,
-    "p25": -0.343,
-    "p75": -0.085,
+    "mediana": -0.146,
+    "p25": -0.388,
+    "p75": -0.087,
     "pos": 0.0,
-    "n": 24
+    "n": 18
    },
    "min_26s": {
-    "mediana": -0.162,
-    "p25": -0.43,
-    "p75": -0.105,
+    "mediana": -0.185,
+    "p25": -0.476,
+    "p75": -0.128,
     "pos": 0.0,
-    "n": 24
+    "n": 18
    },
    "ret_13s": {
-    "mediana": -0.073,
-    "p25": -0.196,
-    "p75": 0.108,
-    "pos": 0.46,
-    "n": 24
+    "mediana": -0.088,
+    "p25": -0.273,
+    "p75": 0.214,
+    "pos": 0.39,
+    "n": 18
    },
    "ret_26s": {
-    "mediana": 0.005,
-    "p25": -0.379,
-    "p75": 0.189,
-    "pos": 0.5,
-    "n": 20
+    "mediana": -0.232,
+    "p25": -0.417,
+    "p75": 0.191,
+    "pos": 0.43,
+    "n": 14
    },
    "ret_52s": {
-    "mediana": 0.229,
-    "p25": -0.099,
-    "p75": 0.698,
-    "pos": 0.56,
-    "n": 16
+    "mediana": -0.07,
+    "p25": -0.134,
+    "p75": 0.145,
+    "pos": 0.3,
+    "n": 10
    },
-   "P_otro_-10_en_13s": 0.58,
-   "P_otro_-20_en_26s": 0.46,
+   "P_otro_-10_en_13s": 0.67,
+   "P_otro_-20_en_26s": 0.5,
    "por_anio": {
     "2015": {
-     "semanas": 6,
-     "min_26s_med": -0.088,
-     "ret_52s_med": 0.797
+     "semanas": 2,
+     "min_26s_med": -0.097,
+     "ret_52s_med": 1.005
     },
     "2022": {
-     "semanas": 10,
-     "min_26s_med": -0.474,
-     "ret_52s_med": -0.07
+     "semanas": 8,
+     "min_26s_med": -0.479,
+     "ret_52s_med": -0.105
     },
     "2026": {
      "semanas": 8,
@@ -757,76 +826,174 @@
    }
   },
   "ETH-USD": {
-   "n_semanas": 26,
+   "n_semanas": 31,
    "anios": [
+    2018,
     2022,
     2025,
     2026
    ],
+   "rango_dd": [
+    -0.774,
+    -0.534
+   ],
    "min_4s": {
-    "mediana": -0.119,
-    "p25": -0.245,
-    "p75": -0.044,
-    "pos": 0.0,
-    "n": 26
+    "mediana": -0.104,
+    "p25": -0.242,
+    "p75": -0.031,
+    "pos": 0.03,
+    "n": 31
    },
    "min_13s": {
-    "mediana": -0.231,
-    "p25": -0.303,
-    "p75": -0.107,
+    "mediana": -0.136,
+    "p25": -0.297,
+    "p75": -0.066,
     "pos": 0.0,
-    "n": 26
+    "n": 31
    },
    "min_26s": {
-    "mediana": -0.257,
-    "p25": -0.311,
-    "p75": -0.222,
+    "mediana": -0.232,
+    "p25": -0.297,
+    "p75": -0.117,
     "pos": 0.0,
-    "n": 26
+    "n": 31
    },
    "ret_13s": {
-    "mediana": 0.097,
+    "mediana": 0.134,
     "p25": -0.128,
-    "p75": 0.376,
+    "p75": 0.51,
     "pos": 0.65,
-    "n": 26
+    "n": 31
    },
    "ret_26s": {
-    "mediana": 0.253,
-    "p25": -0.173,
-    "p75": 0.941,
-    "pos": 0.59,
-    "n": 22
+    "mediana": 0.29,
+    "p25": -0.076,
+    "p75": 1.205,
+    "pos": 0.69,
+    "n": 26
    },
    "ret_52s": {
-    "mediana": 0.047,
-    "p25": -0.078,
-    "p75": 0.126,
-    "pos": 0.64,
-    "n": 11
+    "mediana": 0.126,
+    "p25": 0.008,
+    "p75": 0.346,
+    "pos": 0.75,
+    "n": 16
    },
-   "P_otro_-10_en_13s": 0.77,
-   "P_otro_-20_en_26s": 0.77,
+   "P_otro_-10_en_13s": 0.65,
+   "P_otro_-20_en_26s": 0.61,
    "por_anio": {
+    "2018": {
+     "semanas": 1,
+     "min_26s_med": -0.741,
+     "ret_52s_med": -0.324
+    },
     "2022": {
-     "semanas": 5,
-     "min_26s_med": -0.561,
-     "ret_52s_med": -0.117
+     "semanas": 6,
+     "min_26s_med": -0.505,
+     "ret_52s_med": 0.051
     },
     "2025": {
-     "semanas": 6,
-     "min_26s_med": -0.249,
-     "ret_52s_med": 0.126
+     "semanas": 9,
+     "min_26s_med": -0.12,
+     "ret_52s_med": 0.284
     },
     "2026": {
      "semanas": 15,
-     "min_26s_med": -0.234,
+     "min_26s_med": -0.231,
      "ret_52s_med": null
     }
    }
   },
   "DOGE-USD": {
-   "n_semanas": 0
+   "n_semanas": 56,
+   "anios": [
+    2018,
+    2019,
+    2020,
+    2022,
+    2025,
+    2026
+   ],
+   "rango_dd": [
+    -1.0,
+    -0.779
+   ],
+   "min_4s": {
+    "mediana": -0.078,
+    "p25": -0.131,
+    "p75": -0.027,
+    "pos": 0.0,
+    "n": 56
+   },
+   "min_13s": {
+    "mediana": -0.137,
+    "p25": -0.222,
+    "p75": -0.072,
+    "pos": 0.0,
+    "n": 56
+   },
+   "min_26s": {
+    "mediana": -0.256,
+    "p25": -0.339,
+    "p75": -0.127,
+    "pos": 0.0,
+    "n": 56
+   },
+   "ret_13s": {
+    "mediana": 0.052,
+    "p25": -0.125,
+    "p75": 0.263,
+    "pos": 0.54,
+    "n": 56
+   },
+   "ret_26s": {
+    "mediana": 0.125,
+    "p25": -0.086,
+    "p75": 0.334,
+    "pos": 0.67,
+    "n": 45
+   },
+   "ret_52s": {
+    "mediana": 0.014,
+    "p25": -0.059,
+    "p75": 0.09,
+    "pos": 0.58,
+    "n": 31
+   },
+   "P_otro_-10_en_13s": 0.66,
+   "P_otro_-20_en_26s": 0.59,
+   "por_anio": {
+    "2018": {
+     "semanas": 2,
+     "min_26s_med": -0.132,
+     "ret_52s_med": 0.039
+    },
+    "2019": {
+     "semanas": 3,
+     "min_26s_med": -0.038,
+     "ret_52s_med": 0.661
+    },
+    "2020": {
+     "semanas": 3,
+     "min_26s_med": -0.023,
+     "ret_52s_med": 32.064
+    },
+    "2022": {
+     "semanas": 23,
+     "min_26s_med": -0.171,
+     "ret_52s_med": -0.007
+    },
+    "2025": {
+     "semanas": 1,
+     "min_26s_med": -0.418,
+     "ret_52s_med": null
+    },
+    "2026": {
+     "semanas": 24,
+     "min_26s_med": -0.295,
+     "ret_52s_med": null
+    }
+   }
   }
  },
  "prob_tocar": {
@@ -834,7 +1001,7 @@
    "7d": {
     "vol20_hoy": 0.461,
     "n_dias": 1336,
-    "precio": 58607.859375,
+    "precio": 58606.7109375,
     "caida_min_mediana": -0.039,
     "p25": -0.072,
     "p10": -0.126,
@@ -849,13 +1016,13 @@
    "30d": {
     "vol20_hoy": 0.461,
     "n_dias": 1317,
-    "precio": 58607.859375,
+    "precio": 58606.7109375,
     "caida_min_mediana": -0.078,
     "p25": -0.158,
     "p10": -0.247,
     "niveles": {
      "57300": 0.806,
-     "55130": 0.575,
+     "55130": 0.576,
      "52500": 0.38,
      "50000": 0.271,
      "45000": 0.128
@@ -864,7 +1031,7 @@
    "90d": {
     "vol20_hoy": 0.461,
     "n_dias": 1284,
-    "precio": 58607.859375,
+    "precio": 58606.7109375,
     "caida_min_mediana": -0.173,
     "p25": -0.287,
     "p10": -0.494,
@@ -881,15 +1048,15 @@
    "7d": {
     "vol20_hoy": 0.603,
     "n_dias": 1375,
-    "precio": 1635.43994140625,
+    "precio": 1636.2900390625,
     "caida_min_mediana": -0.047,
     "p25": -0.096,
     "p10": -0.166,
     "niveles": {
-     "1603": 0.767,
-     "1538": 0.412,
-     "1500": 0.297,
-     "1400": 0.132,
+     "1603": 0.761,
+     "1538": 0.409,
+     "1500": 0.295,
+     "1400": 0.129,
      "1350": 0.091,
      "1260": 0.051
     }
@@ -897,15 +1064,15 @@
    "30d": {
     "vol20_hoy": 0.603,
     "n_dias": 1359,
-    "precio": 1635.43994140625,
+    "precio": 1636.2900390625,
     "caida_min_mediana": -0.102,
     "p25": -0.217,
     "p10": -0.352,
     "niveles": {
-     "1603": 0.865,
-     "1538": 0.651,
-     "1500": 0.561,
-     "1400": 0.379,
+     "1603": 0.861,
+     "1538": 0.65,
+     "1500": 0.559,
+     "1400": 0.377,
      "1350": 0.313,
      "1260": 0.235
     }
@@ -913,15 +1080,15 @@
    "90d": {
     "vol20_hoy": 0.603,
     "n_dias": 1344,
-    "precio": 1635.43994140625,
+    "precio": 1636.2900390625,
     "caida_min_mediana": -0.204,
     "p25": -0.397,
     "p10": -0.527,
     "niveles": {
-     "1603": 0.92,
-     "1538": 0.786,
-     "1500": 0.737,
-     "1400": 0.604,
+     "1603": 0.918,
+     "1538": 0.785,
+     "1500": 0.736,
+     "1400": 0.603,
      "1350": 0.546,
      "1260": 0.473
     }
@@ -929,39 +1096,39 @@
   },
   "DOGE-USD": {
    "7d": {
-    "vol20_hoy": 0.678,
-    "n_dias": 1292,
-    "precio": 0.05790000036358833,
+    "vol20_hoy": 0.679,
+    "n_dias": 1294,
+    "precio": 0.05796999856829643,
     "caida_min_mediana": -0.061,
     "p25": -0.118,
     "p10": -0.179,
     "niveles": {
-     "0.0508": 0.233,
-     "0.048": 0.117,
-     "0.0465": 0.078,
+     "0.0508": 0.231,
+     "0.048": 0.113,
+     "0.0465": 0.077,
      "0.04": 0.026,
      "0.035": 0.01
     }
    },
    "30d": {
-    "vol20_hoy": 0.678,
-    "n_dias": 1273,
-    "precio": 0.05790000036358833,
+    "vol20_hoy": 0.679,
+    "n_dias": 1275,
+    "precio": 0.05796999856829643,
     "caida_min_mediana": -0.12,
     "p25": -0.229,
     "p10": -0.366,
     "niveles": {
-     "0.0508": 0.49,
-     "0.048": 0.387,
-     "0.0465": 0.333,
+     "0.0508": 0.486,
+     "0.048": 0.385,
+     "0.0465": 0.331,
      "0.04": 0.144,
      "0.035": 0.077
     }
    },
    "90d": {
-    "vol20_hoy": 0.678,
-    "n_dias": 1239,
-    "precio": 0.05790000036358833,
+    "vol20_hoy": 0.679,
+    "n_dias": 1241,
+    "precio": 0.05796999856829643,
     "caida_min_mediana": -0.221,
     "p25": -0.399,
     "p10": -0.493,
@@ -992,6 +1159,55 @@
    "rsi": 34.7
   }
  },
+ "osos_btc": [
+  {
+   "maximo": 457.33,
+   "fecha_max": "2014-09-17",
+   "piso": 178.1,
+   "fecha_piso": "2015-01-14",
+   "caida": -0.611,
+   "dias_al_piso": 119,
+   "dias_a_recuperar": 454
+  },
+  {
+   "maximo": 19497.4,
+   "fecha_max": "2017-12-16",
+   "piso": 3236.76,
+   "fecha_piso": "2018-12-15",
+   "caida": -0.834,
+   "dias_al_piso": 364,
+   "dias_a_recuperar": 1080
+  },
+  {
+   "maximo": 63503.46,
+   "fecha_max": "2021-04-13",
+   "piso": 29807.35,
+   "fecha_piso": "2021-07-20",
+   "caida": -0.531,
+   "dias_al_piso": 98,
+   "dias_a_recuperar": 189
+  },
+  {
+   "maximo": 67566.83,
+   "fecha_max": "2021-11-08",
+   "piso": 15787.28,
+   "fecha_piso": "2022-11-21",
+   "caida": -0.766,
+   "dias_al_piso": 378,
+   "dias_a_recuperar": 847
+  },
+  {
+   "maximo": 124752.53,
+   "fecha_max": "2025-10-06",
+   "piso": 58558.86,
+   "fecha_piso": "2026-06-30",
+   "caida": -0.531,
+   "dias_al_piso": 267,
+   "abierto": true,
+   "dias_desde_max": 420,
+   "hoy_vs_max": -0.53
+  }
+ ],
  "fear_greed": {
   "hoy": 19.0,
   "fecha": "2026-11-30",
@@ -1018,54 +1234,54 @@
   "cambio_30d": -0.05177338012448218
  },
  "dvol": {
-  "hoy": 53.0,
+  "hoy": 52.99,
   "hace_7d": 52.32,
   "hace_30d": 40.03
  },
  "deribit": {
   "BTC": {
-   "funding_8h": -0.00012513,
-   "open_interest_usd": 848507400,
-   "mark": 58594.38
+   "funding_8h": -0.00012632,
+   "open_interest_usd": 848616740,
+   "mark": 58601.51
   },
   "ETH": {
    "funding_8h": 0.0,
-   "open_interest_usd": 289266627,
-   "mark": 1635.51
+   "open_interest_usd": 289254867,
+   "mark": 1636.6
   }
  },
  "bitso": {
   "eth_mxn": {
    "last": "32191",
-   "bid": "32190.000000000000",
-   "ask": "32192.000000000000",
+   "bid": "32202.000000000000",
+   "ask": "32212.000000000000",
    "high": "33184",
    "low": "31800",
-   "created_at": "2026-11-30T21:22:27+00:00"
+   "created_at": "2026-11-30T21:26:24+00:00"
   },
   "doge_usd": {
-   "last": "0.058096",
-   "bid": "0.057894000000",
-   "ask": "0.057926000000",
+   "last": "0.05792",
+   "bid": "0.057953000000",
+   "ask": "0.057997000000",
    "high": "0.058555",
    "low": "0.056271",
-   "created_at": "2026-11-30T21:22:27+00:00"
+   "created_at": "2026-11-30T21:26:24+00:00"
   },
   "btc_mxn": {
-   "last": "1153180",
-   "bid": "1153520.000000000000",
-   "ask": "1153850.000000000000",
+   "last": "1153760",
+   "bid": "1153810.000000000000",
+   "ask": "1154170.000000000000",
    "high": "1192420",
    "low": "1136000",
-   "created_at": "2026-11-30T21:22:26+00:00"
+   "created_at": "2026-11-30T21:26:24+00:00"
   },
   "usd_mxn": {
-   "last": "19.674",
-   "bid": "19.674000000000",
-   "ask": "19.675000000000",
+   "last": "19.676",
+   "bid": "19.675000000000",
+   "ask": "19.676000000000",
    "high": "19.796",
    "low": "19.625",
-   "created_at": "2026-11-30T21:22:27+00:00"
+   "created_at": "2026-11-30T21:26:24+00:00"
   }
  }
 }
