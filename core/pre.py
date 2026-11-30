@@ -41,6 +41,18 @@ def foto(t: str) -> dict:
     return r
 
 
+def semanal(sym: str) -> dict:
+    from core.velas_cripto import klines, rsi
+    w = klines(sym, "1w", 300)
+    if w.empty:
+        return {}
+    cerr = w[w.index + pd.Timedelta(days=7) <= pd.Timestamp.now("UTC").tz_localize(None)]
+    r = rsi(cerr.c)
+    return {"semana": str(cerr.index[-1].date()), "cierre": float(cerr.c.iloc[-1]), "min": float(cerr.l.iloc[-1]),
+            "rsi14": round(float(r.iloc[-1]), 1), "rsi_previas": [round(float(v), 1) for v in r.iloc[-5:-1]],
+            "sma200s": float(cerr.c.rolling(200).mean().iloc[-1]) if len(cerr) >= 200 else None}
+
+
 def main(out_dir: str) -> None:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
@@ -64,6 +76,7 @@ def main(out_dir: str) -> None:
         t = get("https://api.bitso.com/v3/ticker/", {"book": b})
         if t and t.get("payload"):
             res["bitso"][b] = {k: t["payload"].get(k) for k in ("last", "high", "low", "created_at")}
+    res["semanal"] = {s: semanal(s) for s in ("BTCUSDT", "ETHUSDT", "DOGEUSDT")}
     pumps = []
     for s, t in tick.items():
         if s.endswith("USDT") and float(t.get("priceChangePercent") or 0) >= 12 and float(t.get("quoteVolume") or 0) >= 1e6:
