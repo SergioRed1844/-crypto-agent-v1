@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T03:15:09Z",
+ "generated_utc": "2026-12-01T03:19:07Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -91,7 +91,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.166,
+   "aporte": 0.165,
    "fuente": "noticia"
   },
   {
