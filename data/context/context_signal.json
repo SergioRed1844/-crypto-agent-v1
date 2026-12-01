@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-01T09:10:20Z",
+ "generated_utc": "2026-12-01T10:09:27Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.352,
- "event_risk": 0.07,
+ "bias": -0.35,
+ "event_risk": 0.073,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
  "reasons": [
   "Precaución: sesgo -0.35",
-  "Stablecoins -5.21% en 30 días (liquidez saliendo)"
+  "Stablecoins -5.2% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.07,
+   "riesgo": 0.073,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.546,
+   "aporte": 0.544,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.401,
+   "aporte": -0.4,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.383,
+   "aporte": 0.382,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.313,
+   "aporte": 0.31,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.247,
+   "aporte": -0.245,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.203,
+   "aporte": -0.202,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "S&P 500 y Nasdaq registran su peor noviembre desde 2008",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.201,
+   "aporte": -0.197,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.188,
+   "aporte": -0.187,
    "fuente": "noticia"
   }
  ],
@@ -116,6 +116,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -5.21
+  "stablecoins_30d_pct": -5.2
  }
 }
