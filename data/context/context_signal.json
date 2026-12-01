@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-01T12:07:54Z",
+ "generated_utc": "2026-12-01T13:07:04Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.346,
- "event_risk": 0.079,
+ "bias": -0.344,
+ "event_risk": 0.082,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
  "reasons": [
-  "Precaución: sesgo -0.35",
+  "Precaución: sesgo -0.34",
   "Stablecoins -5.2% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.079,
+   "riesgo": 0.082,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.541,
+   "aporte": 0.54,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.398,
+   "aporte": -0.396,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.38,
+   "aporte": 0.379,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.305,
+   "aporte": 0.303,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.242,
+   "aporte": -0.241,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "S&P 500 y Nasdaq registran su peor noviembre desde 2008",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.189,
+   "aporte": -0.186,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.184,
+   "aporte": -0.182,
    "fuente": "noticia"
   }
  ],
