@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T22:59:00Z",
+ "generated_utc": "2026-12-01T23:04:46Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -12,7 +12,7 @@
  "confidence": 55,
  "reasons": [
   "Precaución: alerta on-chain media",
-  "Stablecoins -5.19% en 30 días (liquidez saliendo)"
+  "Stablecoins -5.2% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.124,
+   "riesgo": 0.125,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.032,
+   "riesgo": 0.033,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -148,6 +148,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -5.19
+  "stablecoins_30d_pct": -5.2
  }
 }
