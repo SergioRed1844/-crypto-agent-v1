@@ -374,7 +374,6 @@
   }
  },
  "runs": [
-  "2026-11-29T18:14:08+00:00",
   "2026-11-29T18:43:01+00:00",
   "2026-11-29T19:42:01+00:00",
   "2026-11-29T19:42:43+00:00",
@@ -433,18 +432,19 @@
   "2026-12-01T12:08:04+00:00",
   "2026-12-01T12:10:43+00:00",
   "2026-12-01T13:07:13+00:00",
-  "2026-12-01T14:06:29+00:00"
+  "2026-12-01T14:06:29+00:00",
+  "2026-12-01T15:05:37+00:00"
  ],
- "last_scan_utc": "2026-12-01T14:06:29+00:00",
+ "last_scan_utc": "2026-12-01T15:05:37+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AC.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "ADA": {
@@ -454,22 +454,22 @@
   },
   "ALSEA.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AMXB.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "ASURB.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AVAX": {
@@ -479,7 +479,7 @@
   },
   "BBAJIOO.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "BCH": {
@@ -489,7 +489,7 @@
   },
   "BIMBOA.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "BTC": {
@@ -499,12 +499,12 @@
   },
   "CEMEXCPO.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "DIA": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -524,57 +524,57 @@
   },
   "FEMSAUBD.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GAPB.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GFNORTEO.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GLD": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "IWM": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "KOFUBL.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "LINK": {
@@ -584,7 +584,7 @@
   },
   "LIVEPOLC-1.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "LTC": {
@@ -594,12 +594,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -609,37 +609,37 @@
   },
   "NAFTRACISHRS.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "OMAB.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "ORBIA.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "PINFRA.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "SOL": {
@@ -649,7 +649,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "TRX": {
@@ -659,62 +659,62 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "WMT": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "XRP": {
@@ -724,7 +724,7 @@
   },
   "^MXX": {
    "ok": true,
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "^VIX": {
@@ -824,7 +824,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-01T13:07:04Z",
+   "last": "2026-12-01T14:06:10Z",
    "nota": "CAUTION"
   }
  },
@@ -836,8 +836,5 @@
   "2026-12": 41
  },
  "last_digest_date": "2026-12-01",
- "notify_log": [
-  "issue #41 creado",
-  "comentario en #41"
- ]
+ "notify_log": []
 }
