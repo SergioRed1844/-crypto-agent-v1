@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-01T07:16:24Z",
+ "updated_utc": "2026-12-01T08:11:07Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11414,6 +11414,27 @@
    "utc": "2026-12-01T03:30:00Z"
   },
   {
+   "id": "news-inside-fuerza-regida-war-with-rancho-humilde-and-2-2026-12-01",
+   "date": "2026-12-01",
+   "category": "GEOPOLITICAL",
+   "subcategory": "CONFLICT",
+   "country": "GLOBAL",
+   "title_es": "Inside Fuerza Regida War With Rancho Humilde And 2 New Lawsuits",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.rollingstone.com/music/music-news/fuerza-regida-legal-war-rancho-humilde-jop-sony-1235666240/",
+   "source_title": "rollingstone.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "03:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-01T03:30:00Z"
+  },
+  {
    "category": "MONETARY_POLICY",
    "subcategory": "fed_meeting",
    "country": "US",
@@ -11429,6 +11450,27 @@
    "status": "happened",
    "scheduled": false,
    "surprise": "surprise",
+   "time_local": "04:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-01T04:30:00Z"
+  },
+  {
+   "id": "news-baghaei-likens-bessent-iran-financial-war-pride-to-2026-12-01",
+   "date": "2026-12-01",
+   "category": "GEOPOLITICAL",
+   "subcategory": "CONFLICT",
+   "country": "GLOBAL",
+   "title_es": "Baghaei likens Bessent Iran financial war pride to Hitler naval blockade , accuses US of",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "http://www.batonrougepost.com/news/279476365/baghaei-likens-bessent-iran-financial-war-pride-to-hitler-naval-blockade-accuses-us-of-economic-terrorism",
+   "source_title": "batonrougepost.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
    "time_local": "04:30",
    "tz": "UTC",
    "date_precision": "exact",
