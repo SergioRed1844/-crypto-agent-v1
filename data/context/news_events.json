@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-01T20:01:36Z",
+ "updated_utc": "2026-12-01T21:00:36Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11496,6 +11496,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-01T04:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "labor_market",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Ofertas de empleo en EE. UU. suben a 7,7 millones en octubre mientras contrataciones se moderan",
+   "source_url": "https://krmg.com/2026/12/01/us-job-openings-rose-to-7-7-million-in-october-most-since-2024-but-hiring-remains-subdued/",
+   "source_title": "krmg.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-us-job-openings-rose-to-7-7-million-in-october-mos-2026-12-01",
+   "date": "2026-12-01",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "20:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-01T20:30:00Z"
   }
  ]
 }
