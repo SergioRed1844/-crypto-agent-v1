@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-01T07:11:49Z",
+ "generated_utc": "2026-12-01T07:16:24Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.271,
- "event_risk": 0.064,
+ "event_risk": 0.065,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 60,
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.064,
+   "riesgo": 0.065,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -73,7 +73,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.25,
+   "aporte": -0.249,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.192,
+   "aporte": -0.191,
    "fuente": "noticia"
   }
  ],
