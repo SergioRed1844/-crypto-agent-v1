@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-01T06:12:40Z",
+ "updated_utc": "2026-12-01T07:11:49Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11391,6 +11391,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-01T03:30:00Z"
+  },
+  {
+   "category": "TRADE",
+   "subcategory": "tariffs",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
+   "source_url": "http://www.zerohedge.com/personal-finance/corporate-america-raking-billions-trump-tariff-refunds",
+   "source_title": "zerohedge.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-corporate-america-is-raking-in-billions-in-trump-t-2026-12-01",
+   "date": "2026-12-01",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "03:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-01T03:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "fed_meeting",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Reunión de la Fed en diciembre 2026: qué esperar de la decisión de tasas",
+   "source_url": "https://gaininggreen.com/article/fed-meeting-december-2026-what-to-expect",
+   "source_title": "gaininggreen.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-meeting-december-2026-what-to-expect-from-the-2026-12-01",
+   "date": "2026-12-01",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "04:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-01T04:30:00Z"
   }
  ]
 }

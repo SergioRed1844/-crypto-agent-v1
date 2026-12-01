@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-01T06:12:40Z",
+ "generated_utc": "2026-12-01T07:11:49Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.396,
- "event_risk": 0.062,
+ "bias": -0.271,
+ "event_risk": 0.064,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 65,
+ "confidence": 60,
  "reasons": [
-  "Precaución: sesgo -0.40",
+  "Precaución: sesgo -0.27",
   "Stablecoins -5.2% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.062,
+   "riesgo": 0.064,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.551,
+   "aporte": 0.549,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,16 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.387,
+   "aporte": 0.385,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-corporate-america-is-raking-in-billions-in-trump-t-2026-12-01",
+   "date": "2026-12-01",
+   "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
+   "category": "TRADE",
+   "stance": "pro",
+   "aporte": 0.318,
    "fuente": "noticia"
   },
   {
@@ -55,7 +64,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.278,
+   "aporte": -0.277,
    "fuente": "noticia"
   },
   {
@@ -64,7 +73,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.251,
+   "aporte": -0.25,
    "fuente": "noticia"
   },
   {
@@ -73,7 +82,7 @@
    "title_es": "S&P 500 y Nasdaq registran su peor noviembre desde 2008",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.214,
+   "aporte": -0.21,
    "fuente": "noticia"
   },
   {
@@ -91,16 +100,7 @@
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.193,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-cryptography-researchers-form-new-group-amid-risin-2026-11-30",
-   "date": "2026-11-30",
-   "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
-   "category": "CRYPTO_STRUCTURAL",
-   "stance": "anti",
-   "aporte": -0.183,
+   "aporte": -0.192,
    "fuente": "noticia"
   }
  ],
