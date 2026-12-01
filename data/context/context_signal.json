@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-01T01:16:57Z",
+ "generated_utc": "2026-12-01T02:16:02Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.411,
- "event_risk": 0.05,
+ "bias": -0.41,
+ "event_risk": 0.052,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 66,
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.05,
+   "riesgo": 0.052,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.559,
+   "aporte": 0.557,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.281,
+   "aporte": 0.28,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.258,
+   "aporte": -0.257,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.21,
+   "aporte": -0.209,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.186,
+   "aporte": -0.185,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "El Departamento de Justicia busca recuperar 1.100 millones robados a Binance por Corea del Norte",
    "category": "HACK_SECURITY",
    "stance": "pro",
-   "aporte": 0.167,
+   "aporte": 0.166,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "La SEC acusa a firmas cripto de usar registros oficiales en esquema de 130 millones de dólares",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.163,
+   "aporte": -0.162,
    "fuente": "noticia"
   }
  ],
