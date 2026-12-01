@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T15:05:21Z",
+ "generated_utc": "2026-12-01T15:11:18Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -11,7 +11,7 @@
  "vote": "FLAT",
  "confidence": 63,
  "reasons": [
-  "Precaución: sesgo -0.34",
+  "Precaución: sesgo -0.34, alerta on-chain media",
   "Stablecoins -5.21% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.089,
+   "riesgo": 0.09,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.537,
+   "aporte": 0.536,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.298,
+   "aporte": 0.297,
    "fuente": "noticia"
   },
   {
@@ -100,15 +100,6 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-cryptography-researchers-form-new-group-amid-risin-2026-11-30",
-   "date": "2026-11-30",
-   "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
-   "category": "CRYPTO_STRUCTURAL",
-   "stance": "anti",
-   "aporte": -0.179,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-global-central-banks-hike-interest-rates-amid-high-2026-12-01",
    "date": "2026-12-01",
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
@@ -116,10 +107,37 @@
    "stance": "anti",
    "aporte": -0.179,
    "fuente": "noticia"
+  },
+  {
+   "id": "news-cryptography-researchers-form-new-group-amid-risin-2026-11-30",
+   "date": "2026-11-30",
+   "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
+   "category": "CRYPTO_STRUCTURAL",
+   "stance": "anti",
+   "aporte": -0.178,
+   "fuente": "noticia"
   }
  ],
- "alerts": [],
- "cause": "bias",
+ "alerts": [
+  {
+   "id": "DORMANT_WHALE-45af73e0810ab526413b947bd70bbaf923e891bcc606d252bcac8e15fd488a80",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "45af73e0810ab526413b947bd70bbaf923e891bcc606d252bcac8e15fd488a80",
+   "block_height": 978345,
+   "block_time_utc": "2026-12-01T14:53:39Z",
+   "detected_utc": "2026-12-01T15:11:23Z",
+   "btc_moved": 2500.0,
+   "max_age_years": 6.26,
+   "btc_aged_5y": 2500.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 2,
+   "detail_es": "Ballena dormida movió 2,500 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.3 años.",
+   "url": "https://mempool.space/tx/45af73e0810ab526413b947bd70bbaf923e891bcc606d252bcac8e15fd488a80",
+   "action": "CAUTION"
+  }
+ ],
+ "cause": "onchain",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
