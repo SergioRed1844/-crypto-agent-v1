@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-01T08:11:07Z",
+ "updated_utc": "2026-12-01T09:10:20Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11429,6 +11429,27 @@
    "source_title": "rollingstone.com",
    "confidence": 0.3,
    "origin": "palabras-clave/GDELT",
+   "time_local": "03:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-01T03:30:00Z"
+  },
+  {
+   "category": "FINANCIAL_CRISIS",
+   "subcategory": "STABLECOINS",
+   "country": "GLOBAL",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
+   "source_url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time",
+   "source_title": "cointelegraph.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-usd1-depeg-tests-gate-next-day-redemptions-2026-12-01",
+   "date": "2026-12-01",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
    "time_local": "03:30",
    "tz": "UTC",
    "date_precision": "exact",
