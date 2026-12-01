@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-01T02:16:02Z",
+ "generated_utc": "2026-12-01T03:15:09Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.41,
- "event_risk": 0.052,
+ "bias": -0.409,
+ "event_risk": 0.055,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 66,
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.052,
+   "riesgo": 0.055,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.557,
+   "aporte": 0.556,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.282,
+   "aporte": -0.281,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Binance amplía el comercio de acciones en su avance hacia las finanzas tradicionales",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.28,
+   "aporte": 0.279,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.257,
+   "aporte": -0.255,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.209,
+   "aporte": -0.208,
    "fuente": "noticia"
   },
   {
