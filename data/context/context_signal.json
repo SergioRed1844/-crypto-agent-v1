@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T19:02:08Z",
+ "generated_utc": "2026-12-01T19:05:39Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -12,7 +12,7 @@
  "confidence": 63,
  "reasons": [
   "Precaución: sesgo -0.33, alerta on-chain media",
-  "Stablecoins -5.19% en 30 días (liquidez saliendo)"
+  "Stablecoins -5.2% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.105,
+   "riesgo": 0.106,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -60,7 +60,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.39,
+   "aporte": -0.389,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.233,
+   "aporte": -0.232,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.174,
+   "aporte": -0.173,
    "fuente": "noticia"
   }
  ],
@@ -148,6 +148,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -5.19
+  "stablecoins_30d_pct": -5.2
  }
 }
