@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-01T05:13:34Z",
+ "generated_utc": "2026-12-01T06:12:40Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.399,
- "event_risk": 0.059,
+ "bias": -0.396,
+ "event_risk": 0.062,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 65,
@@ -22,7 +22,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.13,
-   "riesgo": 0.059,
+   "riesgo": 0.062,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.553,
+   "aporte": 0.551,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.388,
+   "aporte": 0.387,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Turbulencia en Nvidia aumenta temores de Wall Street sobre el boom de la IA",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.279,
+   "aporte": -0.278,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.252,
+   "aporte": -0.251,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "S&P 500 y Nasdaq registran su peor noviembre desde 2008",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.219,
+   "aporte": -0.214,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.206,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Bancos centrales globales suben tasas de interés por altos precios de energía",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.195,
+   "aporte": -0.193,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.184,
+   "aporte": -0.183,
    "fuente": "noticia"
   }
  ],
