@@ -1,0 +1,296 @@
+{
+ "generado": "2026-12-01T08:11:20.536324+00:00",
+ "fecha_cdmx": "2026-12-01",
+ "prueba": false,
+ "n_eventos": 3407,
+ "validacion": {
+  "corto": {
+   "n_train": 1959,
+   "n_test": 1448,
+   "tasa_test": 0.411,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1328,
+     "pred": 0.418,
+     "real": 0.416
+    },
+    "0.5-0.6": {
+     "n": 120,
+     "pred": 0.539,
+     "real": 0.358
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1959,
+   "n_test": 1448,
+   "tasa_test": 0.375,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1381,
+     "pred": 0.409,
+     "real": 0.374
+    },
+    "0.5-0.6": {
+     "n": 67,
+     "pred": 0.541,
+     "real": 0.403
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 145,
+    "tasa": 0.49,
+    "prob": 0.489
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 171,
+    "tasa": 0.485,
+    "prob": 0.484
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 161,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 50,
+    "tasa": 0.5,
+    "prob": 0.477
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 138,
+    "tasa": 0.486,
+    "prob": 0.472
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 80,
+    "tasa": 0.525,
+    "prob": 0.513
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 99,
+    "tasa": 0.485,
+    "prob": 0.475
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 133,
+    "tasa": 0.474,
+    "prob": 0.472
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.469
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 70,
+    "tasa": 0.457,
+    "prob": 0.45
+   },
+   {
+    "celda": "12-20% · 4-8x · 0-50%",
+    "n": 243,
+    "tasa": 0.44,
+    "prob": 0.439
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "VANAUSDT",
+   "base": "VANA",
+   "nombre": "Vana",
+   "cap_m": 21.7,
+   "precio": 0.703,
+   "sube_24h": 0.23985890652557318,
+   "vol24_m": 15.66,
+   "vol_vs_30d": 20.72,
+   "top3_horas": 0.49,
+   "compras_agresivas": 0.49,
+   "prev30": -0.31768953068592065,
+   "rsi_1h": 59.7,
+   "pares_usd": {
+    "TRY": 8.02,
+    "USDC": 0.29,
+    "FDUSD": 0.28
+   },
+   "par_no_usdt": 0.35,
+   "libro": {
+    "mid": 0.701,
+    "spread": 0.0028571428571428914,
+    "compras_2pct_usd": 11402,
+    "ventas_2pct_usd": 3435
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.4838044751628653,
+   "p_largo": 0.4003024306423378,
+   "n_celda": 171,
+   "n_padre": 389,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron noticias relevantes en las últimas 72 horas (sin nuevos listados, alianzas, quemas, hackeos ni anuncios oficiales de Binance, Coinbase o Upbit). Informes de mercado atribuyen la subida a un impulso especulativo impulsado por creadores de contenido en plataformas como Binance Square y a liquidaciones en su libro de derivados (*sque",
+    "fuentes": [
+     {
+      "titulo": "asksurf.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbjfNcthDSYvCSaRqNLTcKYCs2AauvdQ9Sgu3j3SE8MFhILBzbdRG5tKaZVn1Ps6KO4yNLRQbH4ixmLdRAypGiq-p3Ogu6FvRHyAR9zDG5sm-n0-RYX1tbdEH9t9Qd7YAeyktcCpxsVG3lh-YVDPz4glT_tw6I_XARdHVbE9s="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "MANTRAUSDT",
+   "base": "MANTRA",
+   "nombre": "MANTRA",
+   "cap_m": 15.2,
+   "precio": 0.00222,
+   "sube_24h": 0.17460317460317465,
+   "vol24_m": 5.62,
+   "vol_vs_30d": 4.11,
+   "top3_horas": 0.6,
+   "compras_agresivas": 0.51,
+   "prev30": -0.4630681818181819,
+   "rsi_1h": 56.5,
+   "pares_usd": {
+    "TRY": 5.48,
+    "USDC": 0.2
+   },
+   "par_no_usdt": 0.5,
+   "libro": {
+    "mid": 0.002215,
+    "spread": 0.004524886877828038,
+    "compras_2pct_usd": 31527,
+    "ventas_2pct_usd": 13942
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.35639276468846603,
+   "p_largo": 0.41231843972994586,
+   "n_celda": 299,
+   "n_padre": 613,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron noticias relevantes en las últimas 72 horas (listados, alianzas, recompras, quemas o anuncios de Binance, Upbit o Coinbase) que expliquen la subida del token. El incremento de precio parece estar motivado por volatilidad técnica o dinamismo del mercado sin un catalizador fundamental reciente.",
+    "fuentes": []
+   }
+  },
+  {
+   "sym": "BERAUSDT",
+   "base": "BERA",
+   "nombre": "Berachain",
+   "cap_m": 30.3,
+   "precio": 0.0841,
+   "sube_24h": 0.15999999999999992,
+   "vol24_m": 5.42,
+   "vol_vs_30d": 4.41,
+   "top3_horas": 0.61,
+   "compras_agresivas": 0.5,
+   "prev30": -0.47954055994257005,
+   "rsi_1h": 65.9,
+   "pares_usd": {
+    "TRY": 3.07,
+    "BTC": 0.26,
+    "FDUSD": 0.26,
+    "USDC": 0.05
+   },
+   "par_no_usdt": 0.4,
+   "libro": {
+    "mid": 0.0839,
+    "spread": 0.0023866348448688957,
+    "compras_2pct_usd": 39259,
+    "ventas_2pct_usd": 8447
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.35639276468846603,
+   "p_largo": 0.41231843972994586,
+   "n_celda": 299,
+   "n_padre": 613,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron anuncios ni noticias oficiales (listados, alianzas, quemas o hackeos) en las últimas 72 horas que justifiquen el movimiento. La subida responde principalmente a factores técnicos del mercado, impulsada por un rebote tras marcar mínimos históricos y un *short squeeze* en derivados.",
+    "fuentes": [
+     {
+      "titulo": "asksurf.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHc1yKMaE7BJMlNkN6vtD0LxU1TI-2JZ3D3wBJyK5S_lFAebFvUDULsCb4RRqqivWPQAGlKOmKMtysfXEp8iQxmM--A3bvbGRhHGwntgbFHFvmQRTKJ1-yBtoYc5eqz77_MZsCD7ez70-eHDG8Jkpkphh6HM60vw=="
+     },
+     {
+      "titulo": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtobJa_72J3DvlHzCj9Qe2GtLGJJzkvHQNgrFoUdqP4w2VoBqKlbleK1emRDcTx5rplcTS6LLI0QREH5mkBHZsv6rHk56I3PH4JJIJePupbD0l7uCohixbKn8ev81P6sKLC4igRqaaxDbZdDuYZ7aTAS-GiBCK3o4="
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 60622.59,
+  "r24": 0.01562,
+  "r7": 0.014749130899852858
+ }
+}
