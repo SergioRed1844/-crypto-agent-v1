@@ -378,7 +378,6 @@
   }
  },
  "runs": [
-  "2026-11-30T03:36:01+00:00",
   "2026-11-30T04:34:31+00:00",
   "2026-11-30T05:33:38+00:00",
   "2026-11-30T06:32:38+00:00",
@@ -437,13 +436,14 @@
   "2026-12-01T22:59:11+00:00",
   "2026-12-01T22:59:49+00:00",
   "2026-12-01T23:58:22+00:00",
-  "2026-12-02T00:57:44+00:00"
+  "2026-12-02T00:57:44+00:00",
+  "2026-12-02T01:56:35+00:00"
  ],
- "last_scan_utc": "2026-12-02T00:57:44+00:00",
+ "last_scan_utc": "2026-12-02T01:56:35+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -468,7 +468,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -508,7 +508,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -543,7 +543,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -553,7 +553,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -563,12 +563,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -598,12 +598,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -618,7 +618,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -638,12 +638,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "SOL": {
@@ -653,7 +653,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "TRX": {
@@ -663,7 +663,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -673,52 +673,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-11-30",
    "nota": "yahoo"
   },
   "XRP": {
@@ -828,28 +828,12 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-01T23:58:14Z",
+   "last": "2026-12-02T00:57:20Z",
    "nota": "CAUTION"
   }
  },
  "skipped": [],
- "last_candidates": [
-  {
-   "sym": "XLE",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-01",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +4.5 pp < 5 pp"
-   ],
-   "p": 0.395,
-   "base": 0.35,
-   "ret": 0.0028,
-   "h": 7
-  }
- ],
+ "last_candidates": [],
  "digest_issue": {
   "2026-10": 5,
   "2026-11": 11,

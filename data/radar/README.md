@@ -1,14 +1,12 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-02T00:57:44+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-01
+Última corrida: **2026-12-02T01:56:35+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-01
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
 ## Candidatos de la última corrida
 
-| Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
-|---|---|---|---|---|---|---|---|
-| VIGILANCIA | XLE | Retroceso dentro de tendencia alcista | 2026-12-01 | 7 d | 40% | 35% | +0.3% |
+Ninguno.
 
 ## Alertas enviadas (últimas 15)
 
@@ -31,7 +29,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 42% | 40% | 75% | -0.2% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 74% | -0.0% |
 | Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 29% | 63% | +0.2% |
-| Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 71% | +0.3% |
+| Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 72% | +0.3% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 47% | 72% | +0.2% |
 | Capitulación con miedo extremo | crypto | 7 d | 27 | 39% | 40% | 40% | 86% | +0.0% |
 | Capitulación con miedo extremo | crypto | 30 d | 21 | 28% | 42% | 40% | 90% | -0.0% |
@@ -41,7 +39,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Capitulación con miedo extremo | us | 90 d | 41 | 58% | 45% | 48% | 73% | +0.2% |
 | Choque del peso con BMV castigada | bmv | 7 d | 101 | 33% | 28% | 31% | 48% | +0.0% |
 | Choque del peso con BMV castigada | bmv | 30 d | 75 | 45% | 36% | 41% | 52% | +0.7% |
-| Choque del peso con BMV castigada | bmv | 90 d | 74 | 47% | 44% | 46% | 52% | +0.5% |
+| Choque del peso con BMV castigada | bmv | 90 d | 74 | 47% | 44% | 46% | 53% | +0.5% |
 | Reversión tras choque político/comercial | bmv | 7 d | 9 | 31% | 25% | 26% | 91% | -0.1% |
 | Reversión tras choque político/comercial | bmv | 30 d | 9 | 54% | 34% | 36% | 90% | +0.5% |
 | Reversión tras choque político/comercial | bmv | 90 d | 9 | 54% | 42% | 43% | 90% | +0.4% |
@@ -74,18 +72,18 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 40 | 40% | 44% | 43% | 70% | +0.0% |
 | Retroceso dentro de tendencia alcista | us | 7 d | 424 | 38% | 33% | 37% | 19% | +0.3% |
 | Retroceso dentro de tendencia alcista | us | 30 d | 201 | 41% | 39% | 41% | 32% | +0.3% |
-| Retroceso dentro de tendencia alcista | us | 90 d | 199 | 48% | 45% | 47% | 31% | +0.6% |
+| Retroceso dentro de tendencia alcista | us | 90 d | 199 | 48% | 45% | 47% | 32% | +0.6% |
 
 ## Salud de fuentes
 
 | Serie | OK | Último | Nota |
 |---|---|---|---|
-| AAPL | sí | 2026-12-01 | yahoo |
+| AAPL | sí | 2026-11-30 | yahoo |
 | AC.MX | sí | 2026-12-01 | yahoo |
 | ADA | sí | 2026-12-02 | binance |
 | ALSEA.MX | sí | 2026-12-01 | yahoo |
 | AMXB.MX | sí | 2026-12-01 | yahoo |
-| AMZN | sí | 2026-12-01 | yahoo |
+| AMZN | sí | 2026-11-30 | yahoo |
 | ASURB.MX | sí | 2026-12-01 | yahoo |
 | AVAX | sí | 2026-12-02 | binance |
 | BBAJIOO.MX | sí | 2026-12-01 | yahoo |
@@ -93,53 +91,53 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | BIMBOA.MX | sí | 2026-12-01 | yahoo |
 | BTC | sí | 2026-12-02 | binance |
 | CEMEXCPO.MX | sí | 2026-12-01 | yahoo |
-| DIA | sí | 2026-12-01 | yahoo |
+| DIA | sí | 2026-11-30 | yahoo |
 | DOGE | sí | 2026-12-02 | binance |
 | DOT | sí | 2026-12-02 | binance |
 | ETH | sí | 2026-12-02 | binance |
 | FEMSAUBD.MX | sí | 2026-12-01 | yahoo |
 | GAPB.MX | sí | 2026-12-01 | yahoo |
 | GFNORTEO.MX | sí | 2026-12-01 | yahoo |
-| GLD | sí | 2026-12-01 | yahoo |
+| GLD | sí | 2026-11-30 | yahoo |
 | GMEXICOB.MX | sí | 2026-12-01 | yahoo |
-| GOOGL | sí | 2026-12-01 | yahoo |
+| GOOGL | sí | 2026-11-30 | yahoo |
 | GRUMAB.MX | sí | 2026-12-01 | yahoo |
-| IWM | sí | 2026-12-01 | yahoo |
-| JPM | sí | 2026-12-01 | yahoo |
+| IWM | sí | 2026-11-30 | yahoo |
+| JPM | sí | 2026-11-30 | yahoo |
 | KIMBERA.MX | sí | 2026-12-01 | yahoo |
 | KOFUBL.MX | sí | 2026-12-01 | yahoo |
 | LINK | sí | 2026-12-02 | binance |
 | LIVEPOLC-1.MX | sí | 2026-12-01 | yahoo |
 | LTC | sí | 2026-12-02 | binance |
-| META | sí | 2026-12-01 | yahoo |
-| MSFT | sí | 2026-12-01 | yahoo |
+| META | sí | 2026-11-30 | yahoo |
+| MSFT | sí | 2026-11-30 | yahoo |
 | MXN=X | sí | 2026-12-02 | yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-01 | yahoo |
-| NVDA | sí | 2026-12-01 | yahoo |
+| NVDA | sí | 2026-11-30 | yahoo |
 | OMAB.MX | sí | 2026-12-01 | yahoo |
 | ORBIA.MX | sí | 2026-12-01 | yahoo |
 | PINFRA.MX | sí | 2026-12-01 | yahoo |
-| QQQ | sí | 2026-12-01 | yahoo |
-| SMH | sí | 2026-12-01 | yahoo |
+| QQQ | sí | 2026-11-30 | yahoo |
+| SMH | sí | 2026-11-30 | yahoo |
 | SOL | sí | 2026-12-02 | binance |
-| SPY | sí | 2026-12-01 | yahoo |
+| SPY | sí | 2026-11-30 | yahoo |
 | TRX | sí | 2026-12-02 | binance |
-| TSLA | sí | 2026-12-01 | yahoo |
+| TSLA | sí | 2026-11-30 | yahoo |
 | WALMEX.MX | sí | 2026-12-01 | yahoo |
-| WMT | sí | 2026-12-01 | yahoo |
-| XLE | sí | 2026-12-01 | yahoo |
-| XLF | sí | 2026-12-01 | yahoo |
-| XLI | sí | 2026-12-01 | yahoo |
-| XLK | sí | 2026-12-01 | yahoo |
-| XLP | sí | 2026-12-01 | yahoo |
-| XLU | sí | 2026-12-01 | yahoo |
-| XLV | sí | 2026-12-01 | yahoo |
-| XLY | sí | 2026-12-01 | yahoo |
-| XOM | sí | 2026-12-01 | yahoo |
+| WMT | sí | 2026-11-30 | yahoo |
+| XLE | sí | 2026-11-30 | yahoo |
+| XLF | sí | 2026-11-30 | yahoo |
+| XLI | sí | 2026-11-30 | yahoo |
+| XLK | sí | 2026-11-30 | yahoo |
+| XLP | sí | 2026-11-30 | yahoo |
+| XLU | sí | 2026-11-30 | yahoo |
+| XLV | sí | 2026-11-30 | yahoo |
+| XLY | sí | 2026-11-30 | yahoo |
+| XOM | sí | 2026-11-30 | yahoo |
 | XRP | sí | 2026-12-02 | binance |
 | ^MXX | sí | 2026-12-01 | yahoo |
 | ^VIX | sí | 2026-12-01 | yahoo |
-| contexto_v42 | sí | 2026-12-01T23:58:14Z | CAUTION |
+| contexto_v42 | sí | 2026-12-02T00:57:20Z | CAUTION |
 | fear_greed | sí | 2026-12-02 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-11-30 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-11-30 | wikimedia |
