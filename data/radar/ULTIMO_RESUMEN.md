@@ -1,14 +1,16 @@
-# 📡 Radar EB — resumen 2026-12-01
+# 📡 Radar EB — resumen 2026-12-02
 
-**Sigo vivo:** 32 corridas en 24 h · última 2026-12-01T14:06:29+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 31 corridas en 24 h · última 2026-12-02T14:45:42+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
-Ningún setup disparó en las últimas 24 h. Eso también es información: no hay pánico ni capitulación medibles.
+| Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. | Motivo |
+|---|---|---|---|---|---|---|---|---|
+| VIGILANCIA | XLE | Retroceso dentro de tendencia alcista | 2026-12-01 | 7 d | 39% | 35% | +0.3% | neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp); ventaja vs día cualquiera +4.5 pp < 5 pp |
 
 ## Clima de mercado
 
-BTC 59,613 (caída desde máximo de 1 año -39%; Fear&Greed 19) · S&P (SPY) -5.9% vs máximo de 1 año; VIX 22.0 · miedo de hogares (Wikipedia, EUA) z=-1.0 · peso 5 días +3.2% (USD/MXN); IPC vs máximo 1 año -0.1% · contexto v4.2: **CAUTION** (Precaución: sesgo -0.34; Stablecoins -5.2% en 30 días (liquidez saliendo))
+BTC 59,696 (caída desde máximo de 1 año -38%; Fear&Greed 12) · S&P (SPY) -5.1% vs máximo de 1 año; VIX 19.3 · miedo de hogares (Wikipedia, EUA) z=+0.4 · peso 5 días +3.0% (USD/MXN); IPC vs máximo 1 año -0.4% · contexto v4.2: **CAUTION** (Precaución: sesgo -0.26, alerta on-chain media; Stablecoins -4.69% en 30 días (liquidez saliendo))
 
 ## Mejor día de compra (día de la semana, encogido)
 
