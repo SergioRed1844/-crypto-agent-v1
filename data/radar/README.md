@@ -1,12 +1,14 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-02T01:56:35+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-01
+Última corrida: **2026-12-02T02:55:41+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-01
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
 ## Candidatos de la última corrida
 
-Ninguno.
+| Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
+|---|---|---|---|---|---|---|---|
+| VIGILANCIA | XLE | Retroceso dentro de tendencia alcista | 2026-12-01 | 7 d | 40% | 35% | +0.3% |
 
 ## Alertas enviadas (últimas 15)
 
@@ -78,12 +80,12 @@ Ninguno.
 
 | Serie | OK | Último | Nota |
 |---|---|---|---|
-| AAPL | sí | 2026-11-30 | yahoo |
+| AAPL | sí | 2026-12-01 | yahoo |
 | AC.MX | sí | 2026-12-01 | yahoo |
 | ADA | sí | 2026-12-02 | binance |
 | ALSEA.MX | sí | 2026-12-01 | yahoo |
 | AMXB.MX | sí | 2026-12-01 | yahoo |
-| AMZN | sí | 2026-11-30 | yahoo |
+| AMZN | sí | 2026-12-01 | yahoo |
 | ASURB.MX | sí | 2026-12-01 | yahoo |
 | AVAX | sí | 2026-12-02 | binance |
 | BBAJIOO.MX | sí | 2026-12-01 | yahoo |
@@ -91,60 +93,60 @@ Ninguno.
 | BIMBOA.MX | sí | 2026-12-01 | yahoo |
 | BTC | sí | 2026-12-02 | binance |
 | CEMEXCPO.MX | sí | 2026-12-01 | yahoo |
-| DIA | sí | 2026-11-30 | yahoo |
+| DIA | sí | 2026-12-01 | yahoo |
 | DOGE | sí | 2026-12-02 | binance |
 | DOT | sí | 2026-12-02 | binance |
 | ETH | sí | 2026-12-02 | binance |
 | FEMSAUBD.MX | sí | 2026-12-01 | yahoo |
 | GAPB.MX | sí | 2026-12-01 | yahoo |
 | GFNORTEO.MX | sí | 2026-12-01 | yahoo |
-| GLD | sí | 2026-11-30 | yahoo |
+| GLD | sí | 2026-12-01 | yahoo |
 | GMEXICOB.MX | sí | 2026-12-01 | yahoo |
-| GOOGL | sí | 2026-11-30 | yahoo |
+| GOOGL | sí | 2026-12-01 | yahoo |
 | GRUMAB.MX | sí | 2026-12-01 | yahoo |
-| IWM | sí | 2026-11-30 | yahoo |
-| JPM | sí | 2026-11-30 | yahoo |
+| IWM | sí | 2026-12-01 | yahoo |
+| JPM | sí | 2026-12-01 | yahoo |
 | KIMBERA.MX | sí | 2026-12-01 | yahoo |
 | KOFUBL.MX | sí | 2026-12-01 | yahoo |
 | LINK | sí | 2026-12-02 | binance |
 | LIVEPOLC-1.MX | sí | 2026-12-01 | yahoo |
 | LTC | sí | 2026-12-02 | binance |
-| META | sí | 2026-11-30 | yahoo |
-| MSFT | sí | 2026-11-30 | yahoo |
+| META | sí | 2026-12-01 | yahoo |
+| MSFT | sí | 2026-12-01 | yahoo |
 | MXN=X | sí | 2026-12-02 | yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-01 | yahoo |
-| NVDA | sí | 2026-11-30 | yahoo |
+| NVDA | sí | 2026-12-01 | yahoo |
 | OMAB.MX | sí | 2026-12-01 | yahoo |
 | ORBIA.MX | sí | 2026-12-01 | yahoo |
 | PINFRA.MX | sí | 2026-12-01 | yahoo |
-| QQQ | sí | 2026-11-30 | yahoo |
-| SMH | sí | 2026-11-30 | yahoo |
+| QQQ | sí | 2026-12-01 | yahoo |
+| SMH | sí | 2026-12-01 | yahoo |
 | SOL | sí | 2026-12-02 | binance |
-| SPY | sí | 2026-11-30 | yahoo |
+| SPY | sí | 2026-12-01 | yahoo |
 | TRX | sí | 2026-12-02 | binance |
-| TSLA | sí | 2026-11-30 | yahoo |
+| TSLA | sí | 2026-12-01 | yahoo |
 | WALMEX.MX | sí | 2026-12-01 | yahoo |
-| WMT | sí | 2026-11-30 | yahoo |
-| XLE | sí | 2026-11-30 | yahoo |
-| XLF | sí | 2026-11-30 | yahoo |
-| XLI | sí | 2026-11-30 | yahoo |
-| XLK | sí | 2026-11-30 | yahoo |
-| XLP | sí | 2026-11-30 | yahoo |
-| XLU | sí | 2026-11-30 | yahoo |
-| XLV | sí | 2026-11-30 | yahoo |
-| XLY | sí | 2026-11-30 | yahoo |
-| XOM | sí | 2026-11-30 | yahoo |
+| WMT | sí | 2026-12-01 | yahoo |
+| XLE | sí | 2026-12-01 | yahoo |
+| XLF | sí | 2026-12-01 | yahoo |
+| XLI | sí | 2026-12-01 | yahoo |
+| XLK | sí | 2026-12-01 | yahoo |
+| XLP | sí | 2026-12-01 | yahoo |
+| XLU | sí | 2026-12-01 | yahoo |
+| XLV | sí | 2026-12-01 | yahoo |
+| XLY | sí | 2026-12-01 | yahoo |
+| XOM | sí | 2026-12-01 | yahoo |
 | XRP | sí | 2026-12-02 | binance |
 | ^MXX | sí | 2026-12-01 | yahoo |
 | ^VIX | sí | 2026-12-01 | yahoo |
-| contexto_v42 | sí | 2026-12-02T00:57:20Z | CAUTION |
+| contexto_v42 | sí | 2026-12-02T01:56:35Z | CAUTION |
 | fear_greed | sí | 2026-12-02 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-11-30 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-11-30 | wikimedia |
 | wiki_en_Cryptocurrency | sí | 2026-11-30 | wikimedia |
 | wiki_en_Dogecoin | sí | 2026-11-30 | wikimedia |
 | wiki_en_Ethereum | sí | 2026-11-30 | wikimedia |
-| wiki_en_Financial_crisis | sí | 2026-11-30 | wikimedia |
+| wiki_en_Financial_crisis | sí | 2026-12-01 | wikimedia |
 | wiki_en_Inflation | sí | 2026-11-30 | wikimedia |
 | wiki_en_Recession | sí | 2026-11-30 | wikimedia |
 | wiki_en_Ripple_Labs | sí | 2026-11-30 | wikimedia |
@@ -152,9 +154,9 @@ Ninguno.
 | wiki_en_Stock_market_crash | sí | 2026-11-30 | wikimedia |
 | wiki_en_Unemployment | sí | 2026-11-30 | wikimedia |
 | wiki_es_Crisis_económica | sí | 2026-11-30 | wikimedia |
-| wiki_es_Desempleo | sí | 2026-11-30 | wikimedia |
+| wiki_es_Desempleo | sí | 2026-12-01 | wikimedia |
 | wiki_es_Devaluación | sí | 2026-11-30 | wikimedia |
 | wiki_es_Inflación | sí | 2026-11-30 | wikimedia |
-| wiki_es_Recesión | sí | 2026-11-30 | wikimedia |
+| wiki_es_Recesión | sí | 2026-12-01 | wikimedia |
 
 _Señal estadística para que TÚ la revises. No es asesoría financiera ni una orden; el Radar no opera y no tiene llaves de ningún exchange. Probabilidades históricas encogidas, no garantías._
