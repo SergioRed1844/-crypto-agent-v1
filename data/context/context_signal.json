@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-02T18:42:22Z",
+ "generated_utc": "2026-12-02T18:47:21Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.247,
- "event_risk": 0.193,
+ "bias": -0.246,
+ "event_risk": 0.194,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -87,7 +87,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.237,
+   "aporte": 0.236,
    "fuente": "noticia"
   },
   {
