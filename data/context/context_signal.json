@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-02T02:55:42Z",
+ "generated_utc": "2026-12-02T03:00:09Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -60,7 +60,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.381,
+   "aporte": -0.38,
    "fuente": "noticia"
   },
   {

@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-02T02:55:42Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-02T03:00:09Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.12 · riesgo de evento 0.16 · tamaño ×0.5 · compras permitidas
 
@@ -15,7 +15,7 @@ Actualizado 2026-12-02T02:55:42Z UTC. Se recalcula cada hora; el calendario y lo
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.518 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.381 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.380 |
 | Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.376 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.363 |
 | Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump | 2026-12-01 | pro | +0.270 |
@@ -30,28 +30,32 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-02T02:55:42Z",
+ "inicio": "2026-12-02T03:00:09Z",
  "onchain": {
   "scanned": [
-   978407,
-   978414
+   978415,
+   978420
   ],
-  "calls": 99,
+  "calls": 66,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 38,
-  "eventos": 3,
-  "urgentes": 3,
-  "metodo": "gemini",
+  "titulares": 52,
+  "eventos": 2,
+  "urgentes": 2,
+  "metodo": "palabras-clave",
   "agregados": 0
  },
  "gemini": {
   "model": "gemini-3.8-flash",
-  "ok": 1,
-  "errors": []
+  "ok": 0,
+  "errors": [
+   "ReadTimeout",
+   "ReadTimeout",
+   "ReadTimeout"
+  ]
  },
  "macro_fuentes_ok": 2
 }
