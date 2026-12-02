@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T12:47:55Z",
+ "updated_utc": "2026-12-02T13:47:50Z",
  "alerts": [
   {
    "id": "P2PK_FLOOD-bloque-971472",
@@ -160,6 +160,23 @@
    "n_inputs": 2,
    "detail_es": "Ballena dormida movió 2,500 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.3 años.",
    "url": "https://mempool.space/tx/45af73e0810ab526413b947bd70bbaf923e891bcc606d252bcac8e15fd488a80",
+   "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-4f22456f1449c8e67fa4f0d3d5eaef15aba27390da696fe6508b4f87928ae869",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "4f22456f1449c8e67fa4f0d3d5eaef15aba27390da696fe6508b4f87928ae869",
+   "block_height": 978470,
+   "block_time_utc": "2026-12-02T13:01:20Z",
+   "detected_utc": "2026-12-02T13:46:27Z",
+   "btc_moved": 1500.0,
+   "max_age_years": 6.26,
+   "btc_aged_5y": 1500.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,500 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.3 años.",
+   "url": "https://mempool.space/tx/4f22456f1449c8e67fa4f0d3d5eaef15aba27390da696fe6508b4f87928ae869",
    "action": "CAUTION"
   }
  ]
