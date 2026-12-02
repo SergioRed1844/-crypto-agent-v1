@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-02T10:53:12Z",
+ "generated_utc": "2026-12-02T10:55:44Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.26,
+ "bias": -0.221,
  "event_risk": 0.176,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 60,
  "reasons": [
-  "Precaución: sesgo -0.26, alerta on-chain media",
+  "Precaución: sesgo -0.22, alerta on-chain media",
   "Stablecoins -4.68% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -21,8 +21,8 @@
    "title_es": "AI Act (tras el Digital Omnibus, vigente desde 27-jul-2026): termina la gracia de marcado de agua (art. 50(2)) para sistemas generativos lanzados antes del 2-ago-2026",
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
-   "magnitud": 0.13,
-   "riesgo": 0.13,
+   "magnitud": 0.129,
+   "riesgo": 0.129,
    "ventana": [
     "2026-12-02T00:00:00Z",
     "2026-12-03T00:00:00Z"
@@ -91,21 +91,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-world-liberty-linked-dolomite-pool-drained-as-wlfi-2026-12-02",
-   "date": "2026-12-02",
-   "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
-   "category": "HACK_SECURITY",
-   "stance": "anti",
-   "aporte": -0.233,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-u-s-job-openings-rise-to-highest-since-2024-while-2026-12-02",
    "date": "2026-12-02",
    "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
    "aporte": -0.22,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-binance-team-and-the-ecosystem-got-a-bit-complacen-2026-11-28",
+   "date": "2026-11-28",
+   "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
+   "category": "HACK_SECURITY",
+   "stance": "anti",
+   "aporte": -0.212,
    "fuente": "noticia"
   },
   {
