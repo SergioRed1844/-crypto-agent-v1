@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T03:54:50Z",
+ "updated_utc": "2026-12-02T04:54:02Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11601,6 +11601,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-01T22:30:00Z"
+  },
+  {
+   "category": "CRYPTO_REGULATION",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "La Fed señala un posible retraso en la reglamentación de la Ley GENIUS",
+   "source_url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+   "source_title": "cointelegraph.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-signals-potential-delay-in-genius-act-rulemaki-2026-12-02",
+   "date": "2026-12-02",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "03:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-02T03:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
+   "source_url": "https://www.cpapracticeadvisor.com/2026/12/01/u-s-job-openings-rise-to-highest-since-2024-while-layoffs-drop/195004/",
+   "source_title": "cpapracticeadvisor.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-u-s-job-openings-rise-to-highest-since-2024-while-2026-12-02",
+   "date": "2026-12-02",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "04:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-02T04:30:00Z"
   }
  ]
 }
