@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-02T08:50:34Z",
+ "generated_utc": "2026-12-02T09:49:41Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.205,
- "event_risk": 0.172,
+ "bias": -0.216,
+ "event_risk": 0.174,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 58,
  "reasons": [
-  "Precaución: sesgo -0.21, alerta on-chain media",
+  "Precaución: sesgo -0.22, alerta on-chain media",
   "Stablecoins -4.68% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.049,
+   "riesgo": 0.051,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.509,
+   "aporte": 0.507,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.374,
+   "aporte": -0.373,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.367,
+   "aporte": 0.366,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.357,
+   "aporte": 0.356,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.257,
+   "aporte": 0.255,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.23,
+   "aporte": -0.225,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.214,
+   "aporte": -0.213,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.184,
+   "aporte": -0.183,
    "fuente": "noticia"
   }
  ],

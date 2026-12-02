@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T08:50:34Z",
+ "updated_utc": "2026-12-02T09:49:41Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11635,6 +11635,27 @@
    "confidence": 0.85,
    "origin": "gemini/GDELT",
    "id": "news-u-s-job-openings-rise-to-highest-since-2024-while-2026-12-02",
+   "date": "2026-12-02",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "04:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-02T04:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Dólar cerca de máximos de 21 meses y aumenta el riesgo de intervención sobre el yen",
+   "source_url": "https://www.aol.com/articles/dollar-holds-near-21-month-023436000.html",
+   "source_title": "aol.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-dollar-holds-near-21-month-high-yen-faces-rising-i-2026-12-02",
    "date": "2026-12-02",
    "status": "happened",
    "scheduled": false,
