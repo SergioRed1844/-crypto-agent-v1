@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T10:48:49Z",
+ "updated_utc": "2026-12-02T10:53:12Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11664,6 +11664,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-02T04:30:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "defi_exploit",
+   "country": "GLOBAL",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
+   "source_url": "https://www.naturalnews.com/2026-12-01-world-liberty-linked-dolomite-pool-drained-wlfi-tumbles.html",
+   "source_title": "naturalnews.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-world-liberty-linked-dolomite-pool-drained-as-wlfi-2026-12-02",
+   "date": "2026-12-02",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "05:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-02T05:30:00Z"
   }
  ]
 }

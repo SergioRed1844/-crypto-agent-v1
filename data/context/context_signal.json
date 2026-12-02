@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-02T10:48:49Z",
+ "generated_utc": "2026-12-02T10:53:12Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.213,
+ "bias": -0.26,
  "event_risk": 0.176,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 58,
+ "confidence": 60,
  "reasons": [
-  "Precaución: sesgo -0.21, alerta on-chain media",
+  "Precaución: sesgo -0.26, alerta on-chain media",
   "Stablecoins -4.68% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -87,7 +87,16 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.253,
+   "aporte": 0.252,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-world-liberty-linked-dolomite-pool-drained-as-wlfi-2026-12-02",
+   "date": "2026-12-02",
+   "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
+   "category": "HACK_SECURITY",
+   "stance": "anti",
+   "aporte": -0.233,
    "fuente": "noticia"
   },
   {
@@ -96,16 +105,7 @@
    "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.221,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-binance-team-and-the-ecosystem-got-a-bit-complacen-2026-11-28",
-   "date": "2026-11-28",
-   "title_es": "CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares",
-   "category": "HACK_SECURITY",
-   "stance": "anti",
-   "aporte": -0.212,
+   "aporte": -0.22,
    "fuente": "noticia"
   },
   {

@@ -1,10 +1,10 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-02T10:48:49Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-02T10:53:12Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: CAUTION** · sesgo -0.21 · riesgo de evento 0.18 · tamaño ×0.5 · compras permitidas
+**Estado: CAUTION** · sesgo -0.26 · riesgo de evento 0.18 · tamaño ×0.5 · compras permitidas
 
-- Precaución: sesgo -0.21, alerta on-chain media
+- Precaución: sesgo -0.26, alerta on-chain media
 - Stablecoins -4.68% en 30 días (liquidez saliendo)
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
@@ -18,9 +18,9 @@ Actualizado 2026-12-02T10:48:49Z UTC. Se recalcula cada hora; el calendario y lo
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.372 |
 | Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.364 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.355 |
-| Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump | 2026-12-01 | pro | +0.253 |
-| Las ofertas de empleo en EE. UU. suben a máximos desde 2024 | 2026-12-02 | anti | -0.221 |
-| CZ reconoce complacencia en Binance tras hackeo de 6.300 millones de dólares | 2026-11-28 | anti | -0.212 |
+| Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump | 2026-12-01 | pro | +0.252 |
+| Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desancla | 2026-12-02 | anti | -0.233 |
+| Las ofertas de empleo en EE. UU. suben a máximos desde 2024 | 2026-12-02 | anti | -0.220 |
 | Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en un | 2026-11-29 | anti | -0.182 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -30,23 +30,23 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-02T10:48:49Z",
+ "inicio": "2026-12-02T10:53:12Z",
  "onchain": {
   "scanned": [
-   978453,
-   978460
+   978461,
+   978462
   ],
-  "calls": 125,
+  "calls": 25,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 16,
-  "eventos": 4,
-  "urgentes": 0,
+  "titulares": 17,
+  "eventos": 6,
+  "urgentes": 1,
   "metodo": "gemini",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",
