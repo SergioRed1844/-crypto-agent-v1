@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-02T14:07:59Z",
+ "generated_utc": "2026-12-02T14:45:31Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.259,
- "event_risk": 0.182,
+ "bias": -0.258,
+ "event_risk": 0.184,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 60,
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.061,
+   "riesgo": 0.063,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.501,
+   "aporte": 0.5,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.368,
+   "aporte": -0.367,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.359,
+   "aporte": 0.358,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.246,
+   "aporte": 0.244,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.228,
+   "aporte": -0.227,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.206,
+   "aporte": -0.203,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.18,
+   "aporte": -0.179,
    "fuente": "noticia"
   }
  ],
