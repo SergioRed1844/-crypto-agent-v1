@@ -1,0 +1,265 @@
+{
+ "generado": "2026-12-02T08:37:51.465504+00:00",
+ "fecha_cdmx": "2026-12-02",
+ "prueba": false,
+ "n_eventos": 3411,
+ "validacion": {
+  "corto": {
+   "n_train": 1959,
+   "n_test": 1452,
+   "tasa_test": 0.413,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1331,
+     "pred": 0.418,
+     "real": 0.417
+    },
+    "0.5-0.6": {
+     "n": 121,
+     "pred": 0.539,
+     "real": 0.364
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1959,
+   "n_test": 1452,
+   "tasa_test": 0.374,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1384,
+     "pred": 0.409,
+     "real": 0.373
+    },
+    "0.5-0.6": {
+     "n": 68,
+     "pred": 0.542,
+     "real": 0.397
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 145,
+    "tasa": 0.49,
+    "prob": 0.489
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 172,
+    "tasa": 0.488,
+    "prob": 0.486
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 161,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 50,
+    "tasa": 0.5,
+    "prob": 0.478
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 138,
+    "tasa": 0.486,
+    "prob": 0.472
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 80,
+    "tasa": 0.525,
+    "prob": 0.512
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 133,
+    "tasa": 0.474,
+    "prob": 0.472
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 100,
+    "tasa": 0.48,
+    "prob": 0.471
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.469
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 70,
+    "tasa": 0.457,
+    "prob": 0.45
+   },
+   {
+    "celda": "12-20% · 4-8x · 0-50%",
+    "n": 243,
+    "tasa": 0.44,
+    "prob": 0.439
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "RAREUSDT",
+   "base": "RARE",
+   "nombre": "SuperRare",
+   "cap_m": 10.0,
+   "precio": 0.01224,
+   "sube_24h": 0.17466410748560457,
+   "vol24_m": 4.23,
+   "vol_vs_30d": 1.8,
+   "top3_horas": 0.8,
+   "compras_agresivas": 0.51,
+   "prev30": -0.165732586068855,
+   "rsi_1h": 66.0,
+   "pares_usd": {
+    "TRY": 4.34,
+    "BTC": 0.21,
+    "USDC": 0.08
+   },
+   "par_no_usdt": 0.52,
+   "libro": {
+    "mid": 0.012244999999999999,
+    "spread": 0.0024529844644318732,
+    "compras_2pct_usd": 20794,
+    "ventas_2pct_usd": 6769
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.37479869436685764,
+   "p_largo": 0.3280287549882115,
+   "n_celda": 451,
+   "n_padre": 977,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia en las últimas 72 horas (como nuevos listados, alianzas, recompras/quemas, hackeos ni anuncios de Binance, Upbit o Coinbase) que explique la subida de SuperRare (RARE). El repunte parece responder a movimientos especulativos y volatilidad técnica dentro del mercado.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkt8wyf8w0D8ZVCzKsFTrJfvHHRAM4stW_DOh9PVqjaJ9IdY1Qo1i4h1ZuWFhON4Oe6aEDAIA0_CyZ6pH6o4LS3W7ifbn8qkV9QTe8BcAu0qKIcV7K95TJ7Vu-X7uBLGXRYAJmJqRA57a36nYJOj4="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrCt3ANBumdTkZzpEnDUzJ--aWVQiDC8yObGKN1OCDqWuLIKPXiZOa5ysiDs7kvQem2nW8XOXuYt04fylp_iHv5YliBLMeXg1WtpfmYkFoZ6ejwTl_F2D6RN9c3rgAHRiDxZbKgq3uolB3q5sQcfP7qA=="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGudeHOX-mccI2ChaFJs1-_i8qf33swf505I785leQbb4FC68hgggaL5DnZ5Blh1B3dSo1naK_esMHCW-bvEUErrqcztJfPy0tezVDYD58TOnr6p7EscaAj6R4VAi8PNqja5krDjYQteeizquoajbFO-TOrabNf8PKAMmRUI-rSorKROnukzNgajFJmAA=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "BARDUSDT",
+   "base": "BARD",
+   "nombre": "Lombard",
+   "cap_m": 34.3,
+   "precio": 0.0817,
+   "sube_24h": 0.1572237960339944,
+   "vol24_m": 3.33,
+   "vol_vs_30d": 1.45,
+   "top3_horas": 0.84,
+   "compras_agresivas": 0.5,
+   "prev30": -0.37577365163572063,
+   "rsi_1h": 73.0,
+   "pares_usd": {
+    "TRY": 2.62,
+    "FDUSD": 0.55,
+    "USDC": 0.09
+   },
+   "par_no_usdt": 0.49,
+   "libro": {
+    "mid": 0.0819,
+    "spread": 0.0024449877750611915,
+    "compras_2pct_usd": 22470,
+    "ventas_2pct_usd": 3938
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.37479869436685764,
+   "p_largo": 0.3280287549882115,
+   "n_celda": 451,
+   "n_padre": 977,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron noticias de impacto en las últimas 72 horas (como nuevos listados en Binance, Coinbase o Upbit, asociaciones, recompras o quemas de tokens) que expliquen la subida. Únicamente se registraron actualizaciones sobre el rendimiento (APY) de su derivado LBTC y cronogramas de desbloqueo futuro, por lo que el alza responde principalmente",
+    "fuentes": [
+     {
+      "titulo": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECiOFUZtiUOIHrvVd0wPGw6Ujltmum-FsS6wH7vWiPPcKSGsTDB4vm-_2cvEzcy_2RrzEXTwQ7Lskj6w2vz211YEsUCLBD5CldO4P-yrHVWFj0oDvkjTagwBncENYwIEsnONrfdmRXMMaY5oLQvLkaU7W7FrdfVDDXgW5NDSVNuvYqZlT0XWVM8n0fTZrBNb2nMrwY-uGhym8x4_laYeoHTzAMbBLGC385KNJqGuDUFWsa9lgk_lUOQA=="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKqtsmEGiyaUZKZjHd29d3zQYeW90FrqcUE3vpa77F-VUN7DVUgp-2yOSOBi9TOJS9RbOBw8oqJOQP0K8faXl6L3Mb9wAzMmileKsZLTv6GOlPGY3QdsflZ82r0D4GjnC7MTDQ8S04VD6smxpuJRbZnoQFEokQEeJSrVQ7QfIyxOVYU1L5lWilbcf727o="
+     },
+     {
+      "titulo": "coingecko.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3h-IaCjmKo5zQ2TWIYLTyYRwR9mWVsjS60W4KD-64ooo8lKZXbZUrxgW8TkZrxH_M5vHQQRg2fJKPlEPjIc_aSy64TCW9i8VgIhxogxJJoQ1B6c-1NMSyrJRys4yHadw="
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 60314.15,
+  "r24": -0.008239999999999999,
+  "r7": -0.0037626114389144316
+ }
+}
