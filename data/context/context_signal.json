@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-03T02:39:20Z",
+ "generated_utc": "2026-12-03T03:35:05Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.226,
- "event_risk": 0.103,
+ "bias": -0.224,
+ "event_risk": 0.107,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 59,
+ "confidence": 58,
  "reasons": [
-  "Precaución: sesgo -0.23, alerta on-chain media",
-  "Stablecoins -4.48% en 30 días (liquidez saliendo)"
+  "Precaución: sesgo -0.22, alerta on-chain media",
+  "Stablecoins -4.49% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.103,
+   "riesgo": 0.107,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.483,
+   "aporte": 0.481,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.355,
+   "aporte": -0.354,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.341,
+   "aporte": 0.34,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.339,
+   "aporte": 0.338,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.221,
+   "aporte": 0.22,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.212,
+   "aporte": -0.211,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.171,
+   "aporte": -0.17,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.161,
+   "aporte": -0.16,
    "fuente": "noticia"
   }
  ],
@@ -151,6 +151,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.48
+  "stablecoins_30d_pct": -4.49
  }
 }
