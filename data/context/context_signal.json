@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-03T01:36:42Z",
+ "generated_utc": "2026-12-03T02:35:45Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.229,
- "event_risk": 0.098,
+ "bias": -0.226,
+ "event_risk": 0.103,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.098,
+   "riesgo": 0.103,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.484,
+   "aporte": 0.483,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.356,
+   "aporte": -0.355,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.342,
+   "aporte": 0.341,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.34,
+   "aporte": 0.339,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.223,
+   "aporte": 0.221,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.213,
+   "aporte": -0.212,
    "fuente": "noticia"
   },
   {
@@ -95,12 +95,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-u-s-job-openings-rise-to-highest-since-2024-while-2026-12-02",
-   "date": "2026-12-02",
-   "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
-   "category": "MACRO_DATA",
+   "id": "news-cryptography-researchers-form-new-group-amid-risin-2026-11-30",
+   "date": "2026-11-30",
+   "title_es": "Criptógrafos forman nuevo grupo ante temores de que la IA quiebre la encriptación",
+   "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.162,
+   "aporte": -0.161,
    "fuente": "noticia"
   }
  ],
