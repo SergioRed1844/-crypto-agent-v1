@@ -1,12 +1,12 @@
 {
- "generado_utc": "2026-11-02T11:51:38Z",
- "periodo": "2021-01-01 → 2026-11-02",
+ "generado_utc": "2026-12-03T03:23:18Z",
+ "periodo": "2021-01-01 → 2026-12-02",
  "pares": [
   "BTCUSDT",
   "ETHUSDT",
   "SOLUSDT"
  ],
- "fuera_de_muestra_desde": "2024-07-02",
+ "fuera_de_muestra_desde": "2024-07-21",
  "comision": 0.001,
  "slippage": 0.0005,
  "limites": {
@@ -19,61 +19,61 @@
  },
  "variantes": {
   "A · v4.1 reglas actuales": {
-   "señales": 9194,
+   "señales": 9199,
    "total": {
-    "trades": 414,
-    "win_rate": 0.343,
-    "expectancy_R": 0.128,
-    "profit_factor": 1.19,
-    "total_R": 52.95,
-    "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 12.99,
+    "trades": 416,
+    "win_rate": 0.341,
+    "expectancy_R": 0.122,
+    "profit_factor": 1.18,
+    "total_R": 50.91,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": 12.23,
     "expectancy_IC95_R": [
-     -0.025,
-     0.287
+     -0.032,
+     0.274
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 230,
-    "win_rate": 0.361,
-    "expectancy_R": 0.193,
-    "profit_factor": 1.3,
-    "total_R": 44.36,
+    "trades": 236,
+    "win_rate": 0.369,
+    "expectancy_R": 0.219,
+    "profit_factor": 1.34,
+    "total_R": 51.68,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 11.85,
+    "retorno_portafolio_%": 14.02,
     "expectancy_IC95_R": [
-     -0.012,
-     0.396
+     0.015,
+     0.419
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 184,
-    "win_rate": 0.321,
-    "expectancy_R": 0.047,
-    "profit_factor": 1.07,
-    "total_R": 8.58,
-    "max_drawdown_R": -19.1,
-    "retorno_portafolio_%": 1.14,
+    "trades": 180,
+    "win_rate": 0.306,
+    "expectancy_R": -0.004,
+    "profit_factor": 0.99,
+    "total_R": -0.77,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": -1.79,
     "expectancy_IC95_R": [
-     -0.169,
-     0.28
+     -0.227,
+     0.218
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 176,
-     "win_rate": 0.312,
-     "expectancy_R": 0.015,
-     "profit_factor": 1.02,
-     "total_R": 2.61,
-     "max_drawdown_R": -11.71,
-     "retorno_portafolio_%": -1.3,
+     "trades": 178,
+     "win_rate": 0.309,
+     "expectancy_R": 0.003,
+     "profit_factor": 1.0,
+     "total_R": 0.58,
+     "max_drawdown_R": -13.75,
+     "retorno_portafolio_%": -2.07,
      "expectancy_IC95_R": [
-      -0.212,
-      0.243
+      -0.22,
+      0.235
      ],
      "worst_streak": 11
     },
@@ -108,61 +108,61 @@
    }
   },
   "B · + ganancia neta": {
-   "señales": 9082,
+   "señales": 9087,
    "total": {
-    "trades": 414,
-    "win_rate": 0.343,
-    "expectancy_R": 0.128,
-    "profit_factor": 1.19,
-    "total_R": 52.97,
-    "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 13.0,
+    "trades": 416,
+    "win_rate": 0.341,
+    "expectancy_R": 0.122,
+    "profit_factor": 1.18,
+    "total_R": 50.93,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": 12.24,
     "expectancy_IC95_R": [
-     -0.025,
-     0.287
+     -0.032,
+     0.274
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 230,
-    "win_rate": 0.361,
-    "expectancy_R": 0.193,
-    "profit_factor": 1.3,
-    "total_R": 44.36,
+    "trades": 236,
+    "win_rate": 0.369,
+    "expectancy_R": 0.219,
+    "profit_factor": 1.34,
+    "total_R": 51.68,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 11.85,
+    "retorno_portafolio_%": 14.02,
     "expectancy_IC95_R": [
-     -0.012,
-     0.396
+     0.015,
+     0.419
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 184,
-    "win_rate": 0.321,
-    "expectancy_R": 0.047,
-    "profit_factor": 1.07,
-    "total_R": 8.6,
-    "max_drawdown_R": -19.1,
-    "retorno_portafolio_%": 1.15,
+    "trades": 180,
+    "win_rate": 0.306,
+    "expectancy_R": -0.004,
+    "profit_factor": 0.99,
+    "total_R": -0.75,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": -1.78,
     "expectancy_IC95_R": [
-     -0.169,
-     0.281
+     -0.227,
+     0.218
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 176,
-     "win_rate": 0.312,
-     "expectancy_R": 0.015,
-     "profit_factor": 1.02,
-     "total_R": 2.61,
-     "max_drawdown_R": -11.71,
-     "retorno_portafolio_%": -1.3,
+     "trades": 178,
+     "win_rate": 0.309,
+     "expectancy_R": 0.003,
+     "profit_factor": 1.0,
+     "total_R": 0.58,
+     "max_drawdown_R": -13.75,
+     "retorno_portafolio_%": -2.07,
      "expectancy_IC95_R": [
-      -0.212,
-      0.243
+      -0.22,
+      0.235
      ],
      "worst_streak": 11
     },
@@ -197,61 +197,61 @@
    }
   },
   "C · + derivados (veto funding)": {
-   "señales": 8171,
+   "señales": 8176,
    "total": {
-    "trades": 392,
-    "win_rate": 0.344,
-    "expectancy_R": 0.132,
-    "profit_factor": 1.2,
-    "total_R": 51.55,
-    "max_drawdown_R": -21.08,
-    "retorno_portafolio_%": 12.01,
+    "trades": 394,
+    "win_rate": 0.343,
+    "expectancy_R": 0.126,
+    "profit_factor": 1.19,
+    "total_R": 49.52,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": 11.25,
     "expectancy_IC95_R": [
-     -0.023,
-     0.292
+     -0.028,
+     0.284
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 220,
-    "win_rate": 0.355,
-    "expectancy_R": 0.17,
-    "profit_factor": 1.26,
-    "total_R": 37.36,
+    "trades": 226,
+    "win_rate": 0.363,
+    "expectancy_R": 0.198,
+    "profit_factor": 1.31,
+    "total_R": 44.67,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 9.51,
+    "retorno_portafolio_%": 11.67,
     "expectancy_IC95_R": [
-     -0.038,
-     0.378
+     -0.004,
+     0.407
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 172,
-    "win_rate": 0.331,
-    "expectancy_R": 0.083,
-    "profit_factor": 1.12,
-    "total_R": 14.2,
-    "max_drawdown_R": -19.1,
-    "retorno_portafolio_%": 2.51,
+    "trades": 168,
+    "win_rate": 0.315,
+    "expectancy_R": 0.029,
+    "profit_factor": 1.04,
+    "total_R": 4.84,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": -0.43,
     "expectancy_IC95_R": [
-     -0.15,
-     0.308
+     -0.206,
+     0.263
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 168,
-     "win_rate": 0.304,
-     "expectancy_R": -0.017,
-     "profit_factor": 0.98,
-     "total_R": -2.92,
-     "max_drawdown_R": -14.96,
-     "retorno_portafolio_%": -2.89,
+     "trades": 170,
+     "win_rate": 0.3,
+     "expectancy_R": -0.029,
+     "profit_factor": 0.96,
+     "total_R": -4.95,
+     "max_drawdown_R": -16.99,
+     "retorno_portafolio_%": -3.66,
      "expectancy_IC95_R": [
-      -0.248,
-      0.22
+      -0.242,
+      0.207
      ],
      "worst_streak": 11
     },
@@ -286,61 +286,61 @@
    }
   },
   "C2 · + derivados estricto (F&G/funding)": {
-   "señales": 8171,
+   "señales": 8176,
    "total": {
-    "trades": 392,
-    "win_rate": 0.344,
-    "expectancy_R": 0.132,
-    "profit_factor": 1.2,
-    "total_R": 51.55,
-    "max_drawdown_R": -21.08,
-    "retorno_portafolio_%": 12.01,
+    "trades": 394,
+    "win_rate": 0.343,
+    "expectancy_R": 0.126,
+    "profit_factor": 1.19,
+    "total_R": 49.52,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": 11.25,
     "expectancy_IC95_R": [
-     -0.023,
-     0.292
+     -0.028,
+     0.284
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 220,
-    "win_rate": 0.355,
-    "expectancy_R": 0.17,
-    "profit_factor": 1.26,
-    "total_R": 37.36,
+    "trades": 226,
+    "win_rate": 0.363,
+    "expectancy_R": 0.198,
+    "profit_factor": 1.31,
+    "total_R": 44.67,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 9.51,
+    "retorno_portafolio_%": 11.67,
     "expectancy_IC95_R": [
-     -0.038,
-     0.378
+     -0.004,
+     0.407
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 172,
-    "win_rate": 0.331,
-    "expectancy_R": 0.083,
-    "profit_factor": 1.12,
-    "total_R": 14.2,
-    "max_drawdown_R": -19.1,
-    "retorno_portafolio_%": 2.51,
+    "trades": 168,
+    "win_rate": 0.315,
+    "expectancy_R": 0.029,
+    "profit_factor": 1.04,
+    "total_R": 4.84,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": -0.43,
     "expectancy_IC95_R": [
-     -0.15,
-     0.308
+     -0.206,
+     0.263
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 168,
-     "win_rate": 0.304,
-     "expectancy_R": -0.017,
-     "profit_factor": 0.98,
-     "total_R": -2.92,
-     "max_drawdown_R": -14.96,
-     "retorno_portafolio_%": -2.89,
+     "trades": 170,
+     "win_rate": 0.3,
+     "expectancy_R": -0.029,
+     "profit_factor": 0.96,
+     "total_R": -4.95,
+     "max_drawdown_R": -16.99,
+     "retorno_portafolio_%": -3.66,
      "expectancy_IC95_R": [
-      -0.248,
-      0.22
+      -0.242,
+      0.207
      ],
      "worst_streak": 11
     },
@@ -375,60 +375,60 @@
    }
   },
   "D · + contexto (calendario y eventos)": {
-   "señales": 9119,
+   "señales": 9124,
    "total": {
-    "trades": 407,
-    "win_rate": 0.337,
-    "expectancy_R": 0.107,
-    "profit_factor": 1.16,
-    "total_R": 43.7,
-    "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 9.0,
+    "trades": 409,
+    "win_rate": 0.335,
+    "expectancy_R": 0.102,
+    "profit_factor": 1.15,
+    "total_R": 41.67,
+    "max_drawdown_R": -21.01,
+    "retorno_portafolio_%": 8.24,
     "expectancy_IC95_R": [
-     -0.053,
-     0.267
+     -0.052,
+     0.252
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 228,
-    "win_rate": 0.36,
-    "expectancy_R": 0.189,
-    "profit_factor": 1.29,
-    "total_R": 43.05,
+    "trades": 234,
+    "win_rate": 0.368,
+    "expectancy_R": 0.215,
+    "profit_factor": 1.34,
+    "total_R": 50.36,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 11.48,
+    "retorno_portafolio_%": 13.65,
     "expectancy_IC95_R": [
-     -0.013,
-     0.397
+     0.014,
+     0.419
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 179,
-    "win_rate": 0.307,
-    "expectancy_R": 0.004,
-    "profit_factor": 1.01,
-    "total_R": 0.66,
-    "max_drawdown_R": -18.97,
-    "retorno_portafolio_%": -2.48,
+    "trades": 175,
+    "win_rate": 0.291,
+    "expectancy_R": -0.05,
+    "profit_factor": 0.93,
+    "total_R": -8.69,
+    "max_drawdown_R": -21.01,
+    "retorno_portafolio_%": -5.41,
     "expectancy_IC95_R": [
-     -0.219,
-     0.226
+     -0.262,
+     0.174
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 175,
-     "win_rate": 0.303,
-     "expectancy_R": -0.017,
-     "profit_factor": 0.98,
-     "total_R": -2.93,
-     "max_drawdown_R": -17.14,
-     "retorno_portafolio_%": -3.34,
+     "trades": 177,
+     "win_rate": 0.299,
+     "expectancy_R": -0.028,
+     "profit_factor": 0.96,
+     "total_R": -4.96,
+     "max_drawdown_R": -19.17,
+     "retorno_portafolio_%": -4.11,
      "expectancy_IC95_R": [
-      -0.242,
+      -0.251,
       0.207
      ],
      "worst_streak": 11
@@ -464,61 +464,61 @@
    }
   },
   "D1 · + solo blackout de eventos programados": {
-   "señales": 9143,
+   "señales": 9148,
    "total": {
-    "trades": 407,
-    "win_rate": 0.337,
-    "expectancy_R": 0.107,
-    "profit_factor": 1.16,
-    "total_R": 43.61,
-    "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 9.08,
+    "trades": 409,
+    "win_rate": 0.335,
+    "expectancy_R": 0.102,
+    "profit_factor": 1.15,
+    "total_R": 41.57,
+    "max_drawdown_R": -21.1,
+    "retorno_portafolio_%": 8.32,
     "expectancy_IC95_R": [
-     -0.053,
-     0.266
+     -0.052,
+     0.252
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 228,
-    "win_rate": 0.36,
-    "expectancy_R": 0.189,
-    "profit_factor": 1.29,
-    "total_R": 43.05,
+    "trades": 234,
+    "win_rate": 0.368,
+    "expectancy_R": 0.215,
+    "profit_factor": 1.34,
+    "total_R": 50.36,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 11.23,
+    "retorno_portafolio_%": 13.4,
     "expectancy_IC95_R": [
-     -0.013,
-     0.397
+     0.014,
+     0.419
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 179,
-    "win_rate": 0.307,
-    "expectancy_R": 0.003,
-    "profit_factor": 1.0,
-    "total_R": 0.56,
-    "max_drawdown_R": -19.07,
-    "retorno_portafolio_%": -2.15,
+    "trades": 175,
+    "win_rate": 0.291,
+    "expectancy_R": -0.05,
+    "profit_factor": 0.93,
+    "total_R": -8.79,
+    "max_drawdown_R": -21.1,
+    "retorno_portafolio_%": -5.08,
     "expectancy_IC95_R": [
-     -0.219,
-     0.225
+     -0.262,
+     0.174
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 176,
-     "win_rate": 0.307,
-     "expectancy_R": -0.004,
-     "profit_factor": 0.99,
-     "total_R": -0.72,
-     "max_drawdown_R": -14.92,
-     "retorno_portafolio_%": -2.83,
+     "trades": 178,
+     "win_rate": 0.303,
+     "expectancy_R": -0.015,
+     "profit_factor": 0.98,
+     "total_R": -2.75,
+     "max_drawdown_R": -16.96,
+     "retorno_portafolio_%": -3.59,
      "expectancy_IC95_R": [
-      -0.229,
-      0.236
+      -0.236,
+      0.211
      ],
      "worst_streak": 11
     },
@@ -553,61 +553,61 @@
    }
   },
   "D2 · + solo sesgo por eventos recientes": {
-   "señales": 9170,
+   "señales": 9175,
    "total": {
-    "trades": 414,
-    "win_rate": 0.343,
-    "expectancy_R": 0.128,
-    "profit_factor": 1.19,
-    "total_R": 52.95,
-    "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 12.99,
+    "trades": 416,
+    "win_rate": 0.341,
+    "expectancy_R": 0.122,
+    "profit_factor": 1.18,
+    "total_R": 50.91,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": 12.23,
     "expectancy_IC95_R": [
-     -0.025,
-     0.287
+     -0.032,
+     0.274
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 230,
-    "win_rate": 0.361,
-    "expectancy_R": 0.193,
-    "profit_factor": 1.3,
-    "total_R": 44.36,
+    "trades": 236,
+    "win_rate": 0.369,
+    "expectancy_R": 0.219,
+    "profit_factor": 1.34,
+    "total_R": 51.68,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 11.85,
+    "retorno_portafolio_%": 14.02,
     "expectancy_IC95_R": [
-     -0.012,
-     0.396
+     0.015,
+     0.419
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 184,
-    "win_rate": 0.321,
-    "expectancy_R": 0.047,
-    "profit_factor": 1.07,
-    "total_R": 8.58,
-    "max_drawdown_R": -19.1,
-    "retorno_portafolio_%": 1.14,
+    "trades": 180,
+    "win_rate": 0.306,
+    "expectancy_R": -0.004,
+    "profit_factor": 0.99,
+    "total_R": -0.77,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": -1.79,
     "expectancy_IC95_R": [
-     -0.169,
-     0.28
+     -0.227,
+     0.218
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 176,
-     "win_rate": 0.312,
-     "expectancy_R": 0.015,
-     "profit_factor": 1.02,
-     "total_R": 2.61,
-     "max_drawdown_R": -11.71,
-     "retorno_portafolio_%": -1.3,
+     "trades": 178,
+     "win_rate": 0.309,
+     "expectancy_R": 0.003,
+     "profit_factor": 1.0,
+     "total_R": 0.58,
+     "max_drawdown_R": -13.75,
+     "retorno_portafolio_%": -2.07,
      "expectancy_IC95_R": [
-      -0.212,
-      0.243
+      -0.22,
+      0.235
      ],
      "worst_streak": 11
     },
@@ -642,61 +642,61 @@
    }
   },
   "E · + racha (pausa tras 5 pérdidas)": {
-   "señales": 9194,
+   "señales": 9199,
    "total": {
-    "trades": 392,
-    "win_rate": 0.319,
-    "expectancy_R": 0.047,
-    "profit_factor": 1.07,
-    "total_R": 18.42,
+    "trades": 393,
+    "win_rate": 0.318,
+    "expectancy_R": 0.044,
+    "profit_factor": 1.06,
+    "total_R": 17.4,
     "max_drawdown_R": -38.91,
-    "retorno_portafolio_%": 1.48,
+    "retorno_portafolio_%": 1.09,
     "expectancy_IC95_R": [
-     -0.1,
-     0.198
+     -0.107,
+     0.192
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 224,
-    "win_rate": 0.33,
-    "expectancy_R": 0.091,
-    "profit_factor": 1.13,
-    "total_R": 20.41,
+    "trades": 230,
+    "win_rate": 0.339,
+    "expectancy_R": 0.121,
+    "profit_factor": 1.18,
+    "total_R": 27.73,
     "max_drawdown_R": -38.91,
-    "retorno_portafolio_%": 3.89,
+    "retorno_portafolio_%": 6.06,
     "expectancy_IC95_R": [
-     -0.105,
-     0.304
+     -0.083,
+     0.314
     ],
     "worst_streak": 15
    },
    "fuera_de_muestra": {
-    "trades": 168,
-    "win_rate": 0.304,
-    "expectancy_R": -0.012,
-    "profit_factor": 0.98,
-    "total_R": -2.0,
-    "max_drawdown_R": -15.07,
-    "retorno_portafolio_%": -2.42,
+    "trades": 163,
+    "win_rate": 0.288,
+    "expectancy_R": -0.063,
+    "profit_factor": 0.91,
+    "total_R": -10.33,
+    "max_drawdown_R": -16.09,
+    "retorno_portafolio_%": -4.97,
     "expectancy_IC95_R": [
-     -0.231,
-     0.244
+     -0.288,
+     0.162
     ],
     "worst_streak": 12
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 175,
-     "win_rate": 0.291,
-     "expectancy_R": -0.057,
-     "profit_factor": 0.92,
-     "total_R": -9.94,
-     "max_drawdown_R": -19.56,
-     "retorno_portafolio_%": -5.62,
+     "trades": 176,
+     "win_rate": 0.29,
+     "expectancy_R": -0.062,
+     "profit_factor": 0.91,
+     "total_R": -10.96,
+     "max_drawdown_R": -20.58,
+     "retorno_portafolio_%": -6.01,
      "expectancy_IC95_R": [
-      -0.279,
-      0.169
+      -0.271,
+      0.16
      ],
      "worst_streak": 8
     },
@@ -731,61 +731,61 @@
    }
   },
   "F · v4.2 completo (B+C+D+E)": {
-   "señales": 7994,
+   "señales": 7999,
    "total": {
-    "trades": 383,
+    "trades": 384,
     "win_rate": 0.305,
-    "expectancy_R": 0.001,
+    "expectancy_R": -0.002,
     "profit_factor": 1.0,
-    "total_R": 0.35,
+    "total_R": -0.67,
     "max_drawdown_R": -38.91,
-    "retorno_portafolio_%": -5.42,
+    "retorno_portafolio_%": -5.8,
     "expectancy_IC95_R": [
-     -0.15,
-     0.159
+     -0.153,
+     0.145
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 222,
-    "win_rate": 0.311,
-    "expectancy_R": 0.023,
-    "profit_factor": 1.03,
-    "total_R": 5.19,
+    "trades": 228,
+    "win_rate": 0.32,
+    "expectancy_R": 0.055,
+    "profit_factor": 1.08,
+    "total_R": 12.51,
     "max_drawdown_R": -38.91,
-    "retorno_portafolio_%": -1.39,
+    "retorno_portafolio_%": 0.78,
     "expectancy_IC95_R": [
-     -0.173,
-     0.231
+     -0.138,
+     0.259
     ],
     "worst_streak": 15
    },
    "fuera_de_muestra": {
-    "trades": 161,
-    "win_rate": 0.298,
-    "expectancy_R": -0.03,
-    "profit_factor": 0.96,
-    "total_R": -4.84,
-    "max_drawdown_R": -14.94,
-    "retorno_portafolio_%": -4.03,
+    "trades": 156,
+    "win_rate": 0.282,
+    "expectancy_R": -0.084,
+    "profit_factor": 0.88,
+    "total_R": -13.18,
+    "max_drawdown_R": -15.96,
+    "retorno_portafolio_%": -6.58,
     "expectancy_IC95_R": [
-     -0.257,
-     0.216
+     -0.317,
+     0.149
     ],
     "worst_streak": 12
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 176,
-     "win_rate": 0.267,
-     "expectancy_R": -0.14,
+     "trades": 177,
+     "win_rate": 0.266,
+     "expectancy_R": -0.145,
      "profit_factor": 0.81,
-     "total_R": -24.63,
-     "max_drawdown_R": -27.71,
-     "retorno_portafolio_%": -10.87,
+     "total_R": -25.65,
+     "max_drawdown_R": -28.73,
+     "retorno_portafolio_%": -11.25,
      "expectancy_IC95_R": [
-      -0.348,
-      0.082
+      -0.351,
+      0.074
      ],
      "worst_streak": 9
     },
@@ -820,61 +820,61 @@
    }
   },
   "G · ganancia neta + derivados estricto (sin contexto ni pausa)": {
-   "señales": 8061,
+   "señales": 8066,
    "total": {
-    "trades": 392,
-    "win_rate": 0.344,
-    "expectancy_R": 0.132,
-    "profit_factor": 1.2,
-    "total_R": 51.57,
-    "max_drawdown_R": -21.08,
-    "retorno_portafolio_%": 12.02,
+    "trades": 394,
+    "win_rate": 0.343,
+    "expectancy_R": 0.126,
+    "profit_factor": 1.19,
+    "total_R": 49.54,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": 11.25,
     "expectancy_IC95_R": [
-     -0.023,
-     0.292
+     -0.028,
+     0.284
     ],
     "worst_streak": 15
    },
    "en_muestra": {
-    "trades": 220,
-    "win_rate": 0.355,
-    "expectancy_R": 0.17,
-    "profit_factor": 1.26,
-    "total_R": 37.36,
+    "trades": 226,
+    "win_rate": 0.363,
+    "expectancy_R": 0.198,
+    "profit_factor": 1.31,
+    "total_R": 44.67,
     "max_drawdown_R": -20.45,
-    "retorno_portafolio_%": 9.51,
+    "retorno_portafolio_%": 11.67,
     "expectancy_IC95_R": [
-     -0.038,
-     0.378
+     -0.004,
+     0.407
     ],
     "worst_streak": 10
    },
    "fuera_de_muestra": {
-    "trades": 172,
-    "win_rate": 0.331,
-    "expectancy_R": 0.083,
-    "profit_factor": 1.12,
-    "total_R": 14.22,
-    "max_drawdown_R": -19.1,
-    "retorno_portafolio_%": 2.51,
+    "trades": 168,
+    "win_rate": 0.315,
+    "expectancy_R": 0.029,
+    "profit_factor": 1.04,
+    "total_R": 4.87,
+    "max_drawdown_R": -21.14,
+    "retorno_portafolio_%": -0.42,
     "expectancy_IC95_R": [
-     -0.15,
-     0.308
+     -0.206,
+     0.263
     ],
     "worst_streak": 15
    },
    "por_par": {
     "BTCUSDT": {
-     "trades": 168,
-     "win_rate": 0.304,
-     "expectancy_R": -0.017,
-     "profit_factor": 0.98,
-     "total_R": -2.92,
-     "max_drawdown_R": -14.96,
-     "retorno_portafolio_%": -2.89,
+     "trades": 170,
+     "win_rate": 0.3,
+     "expectancy_R": -0.029,
+     "profit_factor": 0.96,
+     "total_R": -4.95,
+     "max_drawdown_R": -16.99,
+     "retorno_portafolio_%": -3.66,
      "expectancy_IC95_R": [
-      -0.248,
-      0.22
+      -0.242,
+      0.207
      ],
      "worst_streak": 11
     },
@@ -911,88 +911,88 @@
  },
  "rejilla_ganancia_neta": {
   "neta≥0.0% y R:R neto≥0.0": {
-   "trades": 414,
-   "win_rate": 0.343,
-   "expectancy_R": 0.128,
-   "profit_factor": 1.19,
-   "total_R": 52.95,
-   "max_drawdown_R": -20.45,
-   "retorno_portafolio_%": 12.99,
+   "trades": 416,
+   "win_rate": 0.341,
+   "expectancy_R": 0.122,
+   "profit_factor": 1.18,
+   "total_R": 50.91,
+   "max_drawdown_R": -21.14,
+   "retorno_portafolio_%": 12.23,
    "expectancy_IC95_R": [
-    -0.025,
-    0.287
+    -0.032,
+    0.274
    ],
    "worst_streak": 15
   },
   "neta≥1.0% y R:R neto≥1.5": {
-   "trades": 414,
-   "win_rate": 0.343,
-   "expectancy_R": 0.128,
-   "profit_factor": 1.19,
-   "total_R": 52.95,
-   "max_drawdown_R": -20.45,
-   "retorno_portafolio_%": 12.99,
+   "trades": 416,
+   "win_rate": 0.341,
+   "expectancy_R": 0.122,
+   "profit_factor": 1.18,
+   "total_R": 50.91,
+   "max_drawdown_R": -21.14,
+   "retorno_portafolio_%": 12.23,
    "expectancy_IC95_R": [
-    -0.025,
-    0.287
+    -0.032,
+    0.274
    ],
    "worst_streak": 15
   },
   "neta≥1.5% y R:R neto≥1.8": {
-   "trades": 414,
-   "win_rate": 0.343,
-   "expectancy_R": 0.128,
-   "profit_factor": 1.19,
-   "total_R": 52.97,
-   "max_drawdown_R": -20.45,
-   "retorno_portafolio_%": 13.0,
+   "trades": 416,
+   "win_rate": 0.341,
+   "expectancy_R": 0.122,
+   "profit_factor": 1.18,
+   "total_R": 50.93,
+   "max_drawdown_R": -21.14,
+   "retorno_portafolio_%": 12.24,
    "expectancy_IC95_R": [
-    -0.025,
-    0.287
+    -0.032,
+    0.274
    ],
    "worst_streak": 15
   },
   "neta≥2.5% y R:R neto≥2.0": {
-   "trades": 404,
-   "win_rate": 0.342,
-   "expectancy_R": 0.125,
-   "profit_factor": 1.19,
-   "total_R": 50.64,
-   "max_drawdown_R": -20.64,
-   "retorno_portafolio_%": 11.61,
+   "trades": 406,
+   "win_rate": 0.34,
+   "expectancy_R": 0.12,
+   "profit_factor": 1.18,
+   "total_R": 48.61,
+   "max_drawdown_R": -21.2,
+   "retorno_portafolio_%": 10.85,
    "expectancy_IC95_R": [
-    -0.024,
+    -0.036,
     0.28
    ],
    "worst_streak": 15
   },
   "neta≥4.0% y R:R neto≥2.0": {
-   "trades": 404,
-   "win_rate": 0.342,
-   "expectancy_R": 0.125,
-   "profit_factor": 1.19,
-   "total_R": 50.64,
-   "max_drawdown_R": -20.64,
-   "retorno_portafolio_%": 11.61,
+   "trades": 406,
+   "win_rate": 0.34,
+   "expectancy_R": 0.12,
+   "profit_factor": 1.18,
+   "total_R": 48.61,
+   "max_drawdown_R": -21.2,
+   "retorno_portafolio_%": 10.85,
    "expectancy_IC95_R": [
-    -0.024,
+    -0.036,
     0.28
    ],
    "worst_streak": 15
   }
  },
  "estados_contexto_en_señales": {
-  "NEUTRAL": 8953,
+  "NEUTRAL": 8958,
   "BLACKOUT": 51,
   "RISK_ON": 160,
   "CAUTION": 30
  },
  "cobertura": {
-  "fear_greed_dias": 3193,
+  "fear_greed_dias": 3224,
   "funding": {
-   "BTCUSDT": 7308,
-   "ETHUSDT": 7308,
-   "SOLUSDT": 6793
+   "BTCUSDT": 7398,
+   "ETHUSDT": 7398,
+   "SOLUSDT": 6883
   }
  },
  "criterio": "Una capa SUMA si mejora la expectativa FUERA de muestra sin dejar < 30 trades, y el límite inferior del IC95 sube. Si solo mejora en muestra, es sobreajuste."
