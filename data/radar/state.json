@@ -378,7 +378,6 @@
   }
  },
  "runs": [
-  "2026-12-01T06:13:05+00:00",
   "2026-12-01T07:12:01+00:00",
   "2026-12-01T07:12:48+00:00",
   "2026-12-01T08:11:24+00:00",
@@ -437,9 +436,10 @@
   "2026-12-03T02:35:53+00:00",
   "2026-12-03T02:36:29+00:00",
   "2026-12-03T03:35:16+00:00",
-  "2026-12-03T04:34:25+00:00"
+  "2026-12-03T04:34:25+00:00",
+  "2026-12-03T06:32:38+00:00"
  ],
- "last_scan_utc": "2026-12-03T04:34:25+00:00",
+ "last_scan_utc": "2026-12-03T06:32:38+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -448,7 +448,7 @@
   },
   "AC.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "ADA": {
@@ -458,12 +458,12 @@
   },
   "ALSEA.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AMXB.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AMZN": {
@@ -473,7 +473,7 @@
   },
   "ASURB.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "AVAX": {
@@ -483,7 +483,7 @@
   },
   "BBAJIOO.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "BCH": {
@@ -493,7 +493,7 @@
   },
   "BIMBOA.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "BTC": {
@@ -503,7 +503,7 @@
   },
   "CEMEXCPO.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "DIA": {
@@ -528,17 +528,17 @@
   },
   "FEMSAUBD.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GAPB.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GFNORTEO.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GLD": {
@@ -548,7 +548,7 @@
   },
   "GMEXICOB.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "GOOGL": {
@@ -558,7 +558,7 @@
   },
   "GRUMAB.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "IWM": {
@@ -573,12 +573,12 @@
   },
   "KIMBERA.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "KOFUBL.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "LINK": {
@@ -588,7 +588,7 @@
   },
   "LIVEPOLC-1.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "LTC": {
@@ -623,17 +623,17 @@
   },
   "OMAB.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "ORBIA.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "PINFRA.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "QQQ": {
@@ -668,7 +668,7 @@
   },
   "WALMEX.MX": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-01",
    "nota": "yahoo"
   },
   "WMT": {
@@ -743,17 +743,17 @@
   },
   "wiki_en_Recession": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "nota": "wikimedia"
   },
   "wiki_en_Stock_market_crash": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "nota": "wikimedia"
   },
   "wiki_en_Inflation": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "nota": "wikimedia"
   },
   "wiki_en_Unemployment": {
@@ -803,12 +803,12 @@
   },
   "wiki_en_Ethereum": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "nota": "wikimedia"
   },
   "wiki_en_Solana__blockchain_platform_": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "nota": "wikimedia"
   },
   "wiki_en_Ripple_Labs": {
@@ -818,7 +818,7 @@
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
@@ -828,8 +828,8 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-03T03:35:05Z",
-   "nota": "CAUTION"
+   "last": "2026-12-03T05:33:28Z",
+   "nota": "RISK_OFF"
   }
  },
  "skipped": [],
