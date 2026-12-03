@@ -1,6 +1,6 @@
 # Backtest del agente FX — Estrategia A (reacción intradía a datos macro)
 
-Generado 2026-11-02T16:48:26.316289+00:00 · filas de eventos 33400 · huella `72ba42244094`
+Generado 2026-12-03T08:25:36.102327+00:00 · filas de eventos 33734 · huella `ecdd5bb86396`
 
 Walk-forward: grupos (par, slot) activos por año de prueba → 2018: 0 · 2019: 0 · 2020: 0 · 2021: 0 · 2022: 0 · 2023: 0 · 2024: 0 · 2025: 0 · 2026: 0
 
@@ -21,28 +21,28 @@ publicado tiene 0 grupos activos, así que el motor corre pero no abre posicione
 
 | grupo | mejor variante | n días | R neto | t | R bruto mom 120 min | t bruto | costo (R) |
 |---|---|---|---|---|---|---|---|
-| EURUSD · UK_1200 | rev 60m z≥3 | 54 | -0.019 | -0.21 | +0.048 | 0.94 | 0.084 |
-| EURUSD · US_0830 | rev 360m z≥3 | 165 | +0.022 | 0.38 | -0.017 | -0.41 | 0.049 |
-| EURUSD · US_1000 | mom 60m z≥3 | 80 | +0.102 | 1.30 | +0.032 | 0.80 | 0.043 |
-| EURUSD · US_1400 | rev 60m z≥3 | 111 | +0.035 | 0.46 | -0.024 | -0.59 | 0.069 |
-| GBPUSD · UK_1200 | mom 120m z≥3 | 93 | -0.054 | -0.75 | -0.008 | -0.19 | 0.079 |
-| GBPUSD · US_0830 | rev 120m z≥3 | 141 | +0.036 | 0.54 | -0.029 | -0.71 | 0.057 |
-| GBPUSD · US_1000 | mom 60m z≥3 | 60 | +0.104 | 1.05 | +0.049 | 1.32 | 0.051 |
-| GBPUSD · US_1400 | mom 120m z≥3 | 129 | -0.039 | -0.64 | +0.009 | 0.27 | 0.085 |
-| USDCHF · US_0830 | rev 360m z≥3 | 170 | +0.052 | 0.91 | -0.022 | -0.53 | 0.094 |
-| USDCHF · US_1000 | mom 360m z≥3 | 75 | +0.018 | 0.27 | +0.088 | 2.20 | 0.084 |
-| USDCHF · US_1400 | rev 120m z≥3 | 134 | -0.056 | -0.84 | +0.014 | 0.37 | 0.136 |
-| USDJPY · US_0830 | mom 360m z≥3 | 169 | -0.009 | -0.15 | +0.026 | 0.49 | 0.054 |
-| USDJPY · US_1000 | mom 360m z≥3 | 127 | +0.042 | 0.82 | -0.025 | -0.72 | 0.043 |
-| USDJPY · US_1400 | rev 120m z≥3 | 153 | -0.041 | -0.67 | -0.048 | -1.28 | 0.068 |
-| USDMXN · MX_1300 | rev 360m z≥3 | 93 | -0.054 | -0.77 | -0.016 | -0.35 | 0.129 |
-| USDMXN · US_0830 | rev 360m z≥3 | 110 | +0.018 | 0.26 | -0.072 | -1.64 | 0.104 |
-| USDMXN · US_1000 | mom 120m z≥2 | 234 | -0.022 | -0.53 | +0.068 | 1.62 | 0.091 |
-| USDMXN · US_1400 | rev 120m z≥3 | 147 | -0.081 | -1.41 | -0.017 | -0.50 | 0.128 |
+| EURUSD · UK_1200 | rev 60m z≥3 | 54 | -0.019 | -0.21 | +0.047 | 0.93 | 0.084 |
+| EURUSD · US_0830 | rev 360m z≥3 | 167 | +0.016 | 0.26 | -0.015 | -0.36 | 0.049 |
+| EURUSD · US_1000 | mom 60m z≥3 | 81 | +0.097 | 1.26 | +0.028 | 0.72 | 0.043 |
+| EURUSD · US_1400 | rev 60m z≥3 | 111 | +0.035 | 0.46 | -0.022 | -0.54 | 0.069 |
+| GBPUSD · UK_1200 | rev 60m z≥3 | 105 | -0.047 | -0.71 | -0.011 | -0.27 | 0.079 |
+| GBPUSD · US_0830 | rev 120m z≥3 | 142 | +0.028 | 0.42 | -0.023 | -0.56 | 0.057 |
+| GBPUSD · US_1000 | mom 60m z≥3 | 61 | +0.100 | 1.02 | +0.050 | 1.35 | 0.051 |
+| GBPUSD · US_1400 | mom 120m z≥3 | 130 | -0.043 | -0.71 | +0.006 | 0.19 | 0.085 |
+| USDCHF · US_0830 | rev 360m z≥3 | 171 | +0.045 | 0.80 | -0.018 | -0.44 | 0.094 |
+| USDCHF · US_1000 | mom 360m z≥3 | 76 | +0.012 | 0.19 | +0.083 | 2.08 | 0.084 |
+| USDCHF · US_1400 | rev 120m z≥3 | 134 | -0.056 | -0.84 | +0.013 | 0.35 | 0.137 |
+| USDJPY · US_0830 | mom 360m z≥3 | 170 | -0.002 | -0.04 | +0.028 | 0.52 | 0.054 |
+| USDJPY · US_1000 | mom 360m z≥3 | 127 | +0.042 | 0.82 | -0.025 | -0.71 | 0.043 |
+| USDJPY · US_1400 | rev 120m z≥3 | 153 | -0.041 | -0.67 | -0.047 | -1.26 | 0.068 |
+| USDMXN · MX_1300 | rev 360m z≥3 | 95 | -0.053 | -0.77 | -0.008 | -0.19 | 0.129 |
+| USDMXN · US_0830 | rev 360m z≥3 | 114 | +0.012 | 0.18 | -0.061 | -1.41 | 0.104 |
+| USDMXN · US_1000 | mom 120m z≥2 | 238 | -0.025 | -0.60 | +0.065 | 1.57 | 0.090 |
+| USDMXN · US_1400 | rev 120m z≥3 | 150 | -0.087 | -1.53 | -0.010 | -0.29 | 0.128 |
 
 Lectura: la mejor de 12 variantes por grupo con t < 2 es lo que se espera por azar entre ~200 ensayos; el R bruto muestra si había drift antes de costos.
 
-## Modelo vigente (entrenado con todo hasta 2026-10-30)
+## Modelo vigente (entrenado con todo hasta 2026-12-01)
 
 Umbral P(ventaja>0) ajustado por variantes: 0.942. Solo se activan grupos que además operaron fuera de muestra con R medio > 0.
 
