@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T06:32:26Z",
+ "generated_utc": "2026-12-03T06:37:18Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -55,7 +55,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.336,
+   "aporte": 0.335,
    "fuente": "noticia"
   },
   {
