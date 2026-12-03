@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03T22:24:20Z",
+ "updated_utc": "2026-12-03T23:18:44Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11832,6 +11832,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-02T05:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Trump sugiere que la Fed podría impulsar tasas de interés más altas",
+   "source_url": "https://aa.com.tr/en/americas/trump-says-fed-chair-praises-us-economy-but-may-push-for-higher-interest-rates/4147273",
+   "source_title": "aa.com.tr",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-trump-says-fed-chair-praises-us-economy-but-may-pu-2026-12-03",
+   "date": "2026-12-03",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-03T21:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Trump aboga por bajar tasas tras dialogar con el presidente de la Fed",
+   "source_url": "https://www.933thedrive.com/2026/12/03/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh/",
+   "source_title": "933thedrive.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-trump-says-us-should-lower-interest-rates-spoke-wi-2026-12-03",
+   "date": "2026-12-03",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-03T21:30:00Z"
   }
  ]
 }
