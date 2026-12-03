@@ -1,0 +1,265 @@
+{
+ "generado": "2026-12-03T08:31:11.024114+00:00",
+ "fecha_cdmx": "2026-12-03",
+ "prueba": false,
+ "n_eventos": 3414,
+ "validacion": {
+  "corto": {
+   "n_train": 1949,
+   "n_test": 1465,
+   "tasa_test": 0.412,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1341,
+     "pred": 0.417,
+     "real": 0.418
+    },
+    "0.5-0.6": {
+     "n": 124,
+     "pred": 0.536,
+     "real": 0.355
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1949,
+   "n_test": 1465,
+   "tasa_test": 0.374,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1396,
+     "pred": 0.41,
+     "real": 0.373
+    },
+    "0.5-0.6": {
+     "n": 69,
+     "pred": 0.542,
+     "real": 0.391
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 143,
+    "tasa": 0.49,
+    "prob": 0.489
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 172,
+    "tasa": 0.488,
+    "prob": 0.486
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 163,
+    "tasa": 0.485,
+    "prob": 0.485
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 50,
+    "tasa": 0.5,
+    "prob": 0.478
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 138,
+    "tasa": 0.486,
+    "prob": 0.472
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 80,
+    "tasa": 0.525,
+    "prob": 0.512
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 134,
+    "tasa": 0.47,
+    "prob": 0.469
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.469
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 101,
+    "tasa": 0.475,
+    "prob": 0.467
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 70,
+    "tasa": 0.457,
+    "prob": 0.45
+   },
+   {
+    "celda": "12-20% · 4-8x · 0-50%",
+    "n": 242,
+    "tasa": 0.434,
+    "prob": 0.433
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "MEMEUSDT",
+   "base": "MEME",
+   "nombre": "Memecoin",
+   "cap_m": 32.7,
+   "precio": 0.000477,
+   "sube_24h": 0.6335616438356164,
+   "vol24_m": 42.51,
+   "vol_vs_30d": 149.91,
+   "top3_horas": 0.54,
+   "compras_agresivas": 0.48,
+   "prev30": -0.3161592505854801,
+   "rsi_1h": 42.9,
+   "pares_usd": {
+    "TRY": 22.82,
+    "USDC": 1.05,
+    "FDUSD": 0.1,
+    "TUSD": 0.0
+   },
+   "par_no_usdt": 0.36,
+   "libro": {
+    "mid": 0.0004775,
+    "spread": 0.002096436058700357,
+    "compras_2pct_usd": 15386,
+    "ventas_2pct_usd": 17564
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "35%+ · 8x+ · venía bajando",
+   "p_corto": 0.484636388197977,
+   "p_largo": 0.4058751302084478,
+   "n_celda": 163,
+   "n_padre": 373,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, la subida se debe al anuncio del exchange surcoreano Upbit, que incorporó el token de Memeland (bajo el identificador MEME2) en sus mercados spot frente a KRW y USDT. Este nuevo listado y el aumento masivo del volumen comercial desencadenaron el fuerte rally alcista.",
+    "fuentes": [
+     {
+      "titulo": "cryptobriefing.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpg-ZJsAOr9H2E9SJ05t0L2Sp0sqQCWsalt1d-6tsMcYli2KBkBlivv-QFXdyBQrX_TD8rNa5DotGHFlIRu5NaKPgIqdQ6BtIXMbR8n7IAln73pc7eA1vPFdbl7mngkMqPR7jpMINpt0OehD7UGcm4R9IOKfKqqUgyAw=="
+     },
+     {
+      "titulo": "cryptonews.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-VU4KDtKJxjGHhviOX_vi5m4wxycmLIN-ei6UBZSpGTcqYSZWSRePp0LiG_Yv4chPaATWnk97gTaebI-RraFvBciWLVskQHv7YpW0_m4DP2pIe7gZDXXo14umZy1Z734BUA=="
+     },
+     {
+      "titulo": "bingx.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6FM5m479vo9Q-jax3xwhsD3FXD8vPh0hJoWdlJs79UvTwUxZZY1NgjpZMiem755DG2_Cd_0KCLkTmHBz70CIsZhKHSs2ymke-oH3URbYp-aBztfsNvnm-uG7HybzgRe9shC5yEb_AyXbf_nVoDQ_ZKagQZKfvvzUUCbMl29gJWNih9fOvk3YntzxsmE6XvmcwDR3jEJ3RlU8RZ_2wir2voqY="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "MARSCOINUSDT",
+   "base": "MARSCOIN",
+   "nombre": "MarsCoin",
+   "cap_m": 42.2,
+   "precio": 0.0418,
+   "sube_24h": 0.13586956521739113,
+   "vol24_m": 18.92,
+   "vol_vs_30d": 6.37,
+   "top3_horas": 0.35,
+   "compras_agresivas": 0.49,
+   "prev30": -0.3159851301115242,
+   "rsi_1h": 49.8,
+   "pares_usd": {
+    "TRY": 14.6,
+    "USDC": 0.78
+   },
+   "par_no_usdt": 0.45,
+   "libro": {
+    "mid": 0.041749999999999995,
+    "spread": 0.0023980815347721673,
+    "compras_2pct_usd": 90663,
+    "ventas_2pct_usd": 75779
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.35865787593415605,
+   "p_largo": 0.4149473410918901,
+   "n_celda": 297,
+   "n_padre": 610,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como nuevos listados en Binance/Upbit/Coinbase, alianzas, quemas o actualizaciones) que explique la subida. El incremento del precio parece responder únicamente a especulación y volatilidad técnica de mercado.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhu2s6MBhn_62tXPFWvsWX8eYVuBAhrsmkO8x430Szsl2XHizZYzQsZ2AbPmLvwbY1MSTlcpF3Gv5e-uvJ4fkLy6zhfwFo3B0I1JXaFWZxykv6R7Ik21iIaB6rxULTbZ0BuSfm9wTrQIgyAdc="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzeR8HB9PHz4tavnQnW3crydJQgmpO9EyL11kSJoIf-o6rDwFw3fK-mfdPq25Fbxt-ApqeenADp3osy6S6ooCDiNJJuETPEg8ByPOAMEXSN9_EVd4qcohfpjkwzRNiHHJ5PaOebSHolSrAylUqWuJ16zJ6oec74g=="
+     },
+     {
+      "titulo": "pluang.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM18AZyHdVB5WR9xo3K6JcCppl-Gmg5J9PjlWgmAZznH-wMD9e6TXG57OawA0nsVnNbociu3wJh-sPp9QcJvhXdMFwFkL8Eou3UPisURukKy84mj8M_-F6NVMfXoCvtdbg1mdIh32SX67AKlAPDXPmLqtigPEg4C9IAO-mp9HPYENeQpQFQCKZtMk="
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 56143.83,
+  "r24": -0.06987,
+  "r7": -0.0761940387452833
+ }
+}

@@ -1,27 +1,27 @@
-# Alerta de pumps tipo DODO — 2026-12-02 (2:00 CDMX)
+# Alerta de pumps tipo DODO — 2026-12-03 (2:00 CDMX)
 
 **Resumen:** 2 criptos chicas de Binance subieron ≥12% en 24 h; 2 con dinero concentrado (patrón DODO). **Ninguna llega a 80% de probabilidad: no hay entrada por la regla.**
 
-BTC US$60,314 (-0.8% en 24 h, -0.4% en 7 días).
+BTC US$56,144 (-7.0% en 24 h, -7.6% en 7 días).
 
 | Moneda | Sube 24 h | Volumen vs 30 d | 3 horas top | Fuera de USDT | Compras agresivas | Libro ±2% compras / ventas | P(corto) | P(largo) | Casos | Noticia |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **RARE** (SuperRare, cap 10.0 M) | +17% | 1.8x | 80% | 52% | 51% | US$20,794 / US$6,769 | 37% | 33% | 451 | ver abajo |
-| **BARD** (Lombard, cap 34.3 M) | +16% | 1.45x | 84% | 49% | 50% | US$22,470 / US$3,938 | 37% | 33% | 451 | ver abajo |
+| **MEME** (Memecoin, cap 32.7 M) | +63% | 149.91x | 54% | 36% | 48% | US$15,386 / US$17,564 | 48% | 41% | 163 | ver abajo |
+| **MARSCOIN** (MarsCoin, cap 42.2 M) | +14% | 6.37x | 35% | 45% | 49% | US$90,663 / US$75,779 | 36% | 41% | 297 | ver abajo |
 
-- **RARE**: No se encontró ninguna noticia en las últimas 72 horas (como nuevos listados, alianzas, recompras/quemas, hackeos ni anuncios de Binance, Upbit o Coinbase) que explique la subida de SuperRare (RARE). El repunte parece responder a movimientos especulativos y volatilidad técnica dentro del mercado. [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkt8wyf8w0D8ZVCzKsFTrJfvHHRAM4stW_DOh9PVqjaJ9IdY1Qo1i4h1ZuWFhON4Oe6aEDAIA0_CyZ6pH6o4LS3W7ifbn8qkV9QTe8BcAu0qKIcV7K95TJ7Vu-X7uBLGXRYAJmJqRA57a36nYJOj4=); [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrCt3ANBumdTkZzpEnDUzJ--aWVQiDC8yObGKN1OCDqWuLIKPXiZOa5ysiDs7kvQem2nW8XOXuYt04fylp_iHv5YliBLMeXg1WtpfmYkFoZ6ejwTl_F2D6RN9c3rgAHRiDxZbKgq3uolB3q5sQcfP7qA==); [binance.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGudeHOX-mccI2ChaFJs1-_i8qf33swf505I785leQbb4FC68hgggaL5DnZ5Blh1B3dSo1naK_esMHCW-bvEUErrqcztJfPy0tezVDYD58TOnr6p7EscaAj6R4VAi8PNqja5krDjYQteeizquoajbFO-TOrabNf8PKAMmRUI-rSorKROnukzNgajFJmAA==)
-- RARE — concentración: 40%+ del volumen en 3 horas, 40%+ fuera de USDT; pares: TRY US$4.34 M, BTC US$0.21 M, USDC US$0.08 M
+- **MEME**: Sí, la subida se debe al anuncio del exchange surcoreano Upbit, que incorporó el token de Memeland (bajo el identificador MEME2) en sus mercados spot frente a KRW y USDT. Este nuevo listado y el aumento masivo del volumen comercial desencadenaron el fuerte rally alcista. [cryptobriefing.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpg-ZJsAOr9H2E9SJ05t0L2Sp0sqQCWsalt1d-6tsMcYli2KBkBlivv-QFXdyBQrX_TD8rNa5DotGHFlIRu5NaKPgIqdQ6BtIXMbR8n7IAln73pc7eA1vPFdbl7mngkMqPR7jpMINpt0OehD7UGcm4R9IOKfKqqUgyAw==); [cryptonews.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-VU4KDtKJxjGHhviOX_vi5m4wxycmLIN-ei6UBZSpGTcqYSZWSRePp0LiG_Yv4chPaATWnk97gTaebI-RraFvBciWLVskQHv7YpW0_m4DP2pIe7gZDXXo14umZy1Z734BUA==); [bingx.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6FM5m479vo9Q-jax3xwhsD3FXD8vPh0hJoWdlJs79UvTwUxZZY1NgjpZMiem755DG2_Cd_0KCLkTmHBz70CIsZhKHSs2ymke-oH3URbYp-aBztfsNvnm-uG7HybzgRe9shC5yEb_AyXbf_nVoDQ_ZKagQZKfvvzUUCbMl29gJWNih9fOvk3YntzxsmE6XvmcwDR3jEJ3RlU8RZ_2wir2voqY=)
+- MEME — concentración: volumen ≥2x, 40%+ del volumen en 3 horas; pares: TRY US$22.82 M, USDC US$1.05 M, FDUSD US$0.1 M, TUSD US$0.0 M
 
-- **BARD**: No se encontraron noticias de impacto en las últimas 72 horas (como nuevos listados en Binance, Coinbase o Upbit, asociaciones, recompras o quemas de tokens) que expliquen la subida. Únicamente se registraron actualizaciones sobre el rendimiento (APY) de su derivado LBTC y cronogramas de desbloqueo futuro, por lo que el alza responde principalmente [tradingview.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECiOFUZtiUOIHrvVd0wPGw6Ujltmum-FsS6wH7vWiPPcKSGsTDB4vm-_2cvEzcy_2RrzEXTwQ7Lskj6w2vz211YEsUCLBD5CldO4P-yrHVWFj0oDvkjTagwBncENYwIEsnONrfdmRXMMaY5oLQvLkaU7W7FrdfVDDXgW5NDSVNuvYqZlT0XWVM8n0fTZrBNb2nMrwY-uGhym8x4_laYeoHTzAMbBLGC385KNJqGuDUFWsa9lgk_lUOQA==); [binance.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKqtsmEGiyaUZKZjHd29d3zQYeW90FrqcUE3vpa77F-VUN7DVUgp-2yOSOBi9TOJS9RbOBw8oqJOQP0K8faXl6L3Mb9wAzMmileKsZLTv6GOlPGY3QdsflZ82r0D4GjnC7MTDQ8S04VD6smxpuJRbZnoQFEokQEeJSrVQ7QfIyxOVYU1L5lWilbcf727o=); [coingecko.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3h-IaCjmKo5zQ2TWIYLTyYRwR9mWVsjS60W4KD-64ooo8lKZXbZUrxgW8TkZrxH_M5vHQQRg2fJKPlEPjIc_aSy64TCW9i8VgIhxogxJJoQ1B6c-1NMSyrJRys4yHadw=)
-- BARD — concentración: 40%+ del volumen en 3 horas, 40%+ fuera de USDT; pares: TRY US$2.62 M, FDUSD US$0.55 M, USDC US$0.09 M
+- **MARSCOIN**: No se encontró ninguna noticia relevante en las últimas 72 horas (como nuevos listados en Binance/Upbit/Coinbase, alianzas, quemas o actualizaciones) que explique la subida. El incremento del precio parece responder únicamente a especulación y volatilidad técnica de mercado. [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhu2s6MBhn_62tXPFWvsWX8eYVuBAhrsmkO8x430Szsl2XHizZYzQsZ2AbPmLvwbY1MSTlcpF3Gv5e-uvJ4fkLy6zhfwFo3B0I1JXaFWZxykv6R7Ik21iIaB6rxULTbZ0BuSfm9wTrQIgyAdc=); [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzeR8HB9PHz4tavnQnW3crydJQgmpO9EyL11kSJoIf-o6rDwFw3fK-mfdPq25Fbxt-ApqeenADp3osy6S6ooCDiNJJuETPEg8ByPOAMEXSN9_EVd4qcohfpjkwzRNiHHJ5PaOebSHolSrAylUqWuJ16zJ6oec74g==); [pluang.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM18AZyHdVB5WR9xo3K6JcCppl-Gmg5J9PjlWgmAZznH-wMD9e6TXG57OawA0nsVnNbociu3wJh-sPp9QcJvhXdMFwFkL8Eou3UPisURukKy84mj8M_-F6NVMfXoCvtdbg1mdIh32SX67AKlAPDXPmLqtigPEg4C9IAO-mp9HPYENeQpQFQCKZtMk=)
+- MARSCOIN — concentración: volumen ≥2x, 40%+ fuera de USDT; pares: TRY US$14.6 M, USDC US$0.78 M
 
 ## Cómo leerlo
 - **P(corto)**: en casos parecidos (subida ≥12% con volumen ≥2x), probabilidad de que bajara 15% antes de subir 15% en 7 días. **P(largo)**: que subiera 15% antes de bajar 15%. Si tocaba ambos el mismo día cuenta como pérdida.
 - **Señal ≥80%**: probabilidad ≥80% con ≥30 casos en su celda (tamaño de la subida × volumen × lo que ya había subido en 30 días).
 - **Fuera de USDT**: parte del volumen en otros pares (liras turcas, USDC, etc.). **Compras agresivas**: parte del volumen que fue compra a mercado.
-- **Validación fuera de muestra (corto, eventos de 2026, n=1452)**: tasa real 41%; casos con probabilidad ≥80%: 0.
-- **Validación fuera de muestra (largo, eventos de 2026, n=1452)**: tasa real 37%; casos con probabilidad ≥80%: 0.
-- Mejores celdas para corto (≥30 casos): 35%+ · 8x+ · 0-50%: 49% (n=145); 20-35% · 8x+ · venía bajando: 49% (n=172); 35%+ · 8x+ · venía bajando: 48% (n=161)
-- Mejores celdas para largo (≥30 casos): 20-35% · 4-8x · ya subió 50%+: 51% (n=80); 20-35% · 4-8x · venía bajando: 47% (n=133); 20-35% · 2-4x · 0-50%: 47% (n=100)
+- **Validación fuera de muestra (corto, eventos de 2026, n=1465)**: tasa real 41%; casos con probabilidad ≥80%: 0.
+- **Validación fuera de muestra (largo, eventos de 2026, n=1465)**: tasa real 37%; casos con probabilidad ≥80%: 0.
+- Mejores celdas para corto (≥30 casos): 35%+ · 8x+ · 0-50%: 49% (n=143); 20-35% · 8x+ · venía bajando: 49% (n=172); 35%+ · 8x+ · venía bajando: 48% (n=163)
+- Mejores celdas para largo (≥30 casos): 20-35% · 4-8x · ya subió 50%+: 51% (n=80); 20-35% · 4-8x · venía bajando: 47% (n=134); 20-35% · 8x+ · ya subió 50%+: 47% (n=45)
 
 Solo alerta con datos públicos de Binance; no es recomendación ni opera nada. Bitso no permite ventas en corto.
