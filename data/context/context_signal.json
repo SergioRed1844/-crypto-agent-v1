@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-03T14:25:49Z",
+ "generated_utc": "2026-12-03T14:30:35Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -82,7 +82,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.198,
+   "aporte": -0.197,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.163,
+   "aporte": -0.162,
    "fuente": "noticia"
   },
   {
