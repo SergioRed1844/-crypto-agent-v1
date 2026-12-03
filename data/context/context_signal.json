@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-03T18:22:40Z",
+ "generated_utc": "2026-12-03T18:27:09Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.192,
- "event_risk": 0.198,
+ "event_risk": 0.199,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 57,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.198,
+   "riesgo": 0.199,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.461,
+   "aporte": 0.46,
    "fuente": "noticia"
   },
   {
