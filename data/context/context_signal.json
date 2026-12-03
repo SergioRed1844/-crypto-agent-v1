@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-02T23:38:17Z",
+ "generated_utc": "2026-12-03T00:37:37Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.234,
- "event_risk": 0.208,
+ "bias": -0.231,
+ "event_risk": 0.094,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -16,27 +16,13 @@
  ],
  "upcoming": [
   {
-   "id": "eu-ai-act-watermark-grace-2026-12-02",
-   "utc": "2026-12-02T12:00:00Z",
-   "title_es": "AI Act (tras el Digital Omnibus, vigente desde 27-jul-2026): termina la gracia de marcado de agua (art. 50(2)) para sistemas generativos lanzados antes del 2-ago-2026",
-   "category": "TECH_AI_REGULATION",
-   "status": "confirmed",
-   "magnitud": 0.129,
-   "riesgo": 0.129,
-   "ventana": [
-    "2026-12-02T00:00:00Z",
-    "2026-12-03T00:00:00Z"
-   ],
-   "en_ventana": true
-  },
-  {
    "id": "nfp-2026-12-04",
    "utc": "2026-12-04T13:30:00Z",
    "title_es": "Empleo EE.UU./NFP (nov-2026)",
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.091,
+   "riesgo": 0.094,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -51,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.487,
+   "aporte": 0.486,
    "fuente": "noticia"
   },
   {
@@ -60,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.358,
+   "aporte": -0.357,
    "fuente": "noticia"
   },
   {
@@ -69,7 +55,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.345,
+   "aporte": 0.344,
    "fuente": "noticia"
   },
   {
@@ -78,7 +64,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.342,
+   "aporte": 0.341,
    "fuente": "noticia"
   },
   {
@@ -87,7 +73,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.227,
+   "aporte": 0.225,
    "fuente": "noticia"
   },
   {
@@ -96,7 +82,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.216,
+   "aporte": -0.215,
    "fuente": "noticia"
   },
   {
@@ -105,7 +91,7 @@
    "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.173,
+   "aporte": -0.172,
    "fuente": "noticia"
   },
   {
@@ -114,7 +100,7 @@
    "title_es": "Las ofertas de empleo en EE. UU. suben a máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.169,
+   "aporte": -0.165,
    "fuente": "noticia"
   }
  ],
@@ -162,7 +148,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 12
+   "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -4.69
