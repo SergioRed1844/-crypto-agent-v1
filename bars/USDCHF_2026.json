@@ -1,17 +1,21 @@
 {
  "sym": "USDCHF",
  "year": 2026,
- "repaired_days": 8,
- "days_requested": 8,
- "days_failed": 0,
- "fails": [],
- "minutes": 309137,
+ "repaired_days": 6,
+ "days_requested": 9,
+ "days_failed": 3,
+ "fails": [
+  "2026-01-14: USDCHF/2026/00/14/ASK_candles_min_1.bi5: HTTP 503",
+  "2026-01-20: USDCHF/2026/00/20/ASK_candles_min_1.bi5: HTTP 503",
+  "2026-02-05: USDCHF/2026/01/05/BID_candles_min_1.bi5: HTTP 503"
+ ],
+ "minutes": 337995,
  "scale": {
   "ok": true,
-  "median_mid": 0.7985,
+  "median_mid": 0.80174,
   "median_spread_pips": 0.8
  },
- "first_utc": "2026-01-01T22:04Z",
- "last_utc": "2026-11-01T23:59Z",
- "bytes": 2542640
+ "first_utc": "2026-01-02T00:00Z",
+ "last_utc": "2026-12-02T23:59Z",
+ "bytes": 2811884
 }

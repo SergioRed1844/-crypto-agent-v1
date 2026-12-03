@@ -1,22 +1,21 @@
 {
  "sym": "USDJPY",
  "year": 2026,
- "repaired_days": 10,
- "days_requested": 14,
- "days_failed": 4,
+ "repaired_days": 7,
+ "days_requested": 10,
+ "days_failed": 3,
  "fails": [
-  "2026-01-02: USDJPY/2026/00/02/ASK_candles_min_1.bi5: HTTP 503",
-  "2026-01-07: USDJPY/2026/00/07/BID_candles_min_1.bi5: HTTP 503",
-  "2026-01-09: USDJPY/2026/00/09/BID_candles_min_1.bi5: HTTP 503",
-  "2026-01-12: USDJPY/2026/00/12/BID_candles_min_1.bi5: ReadTimeout"
+  "2026-01-19: USDJPY/2026/00/19/BID_candles_min_1.bi5: HTTP 503",
+  "2026-01-20: USDJPY/2026/00/20/ASK_candles_min_1.bi5: HTTP 503",
+  "2026-01-23: USDJPY/2026/00/23/BID_candles_min_1.bi5: HTTP 503"
  ],
- "minutes": 303959,
+ "minutes": 338466,
  "scale": {
   "ok": true,
-  "median_mid": 158.6885,
+  "median_mid": 158.7935,
   "median_spread_pips": 0.4
  },
- "first_utc": "2026-01-04T22:00Z",
- "last_utc": "2026-11-01T23:59Z",
- "bytes": 2733828
+ "first_utc": "2026-01-02T00:00Z",
+ "last_utc": "2026-12-02T23:59Z",
+ "bytes": 3069420
 }

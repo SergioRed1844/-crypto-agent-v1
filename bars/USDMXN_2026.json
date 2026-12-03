@@ -1,17 +1,23 @@
 {
  "sym": "USDMXN",
  "year": 2026,
- "repaired_days": 13,
- "days_requested": 13,
- "days_failed": 0,
- "fails": [],
- "minutes": 307391,
+ "repaired_days": 21,
+ "days_requested": 26,
+ "days_failed": 5,
+ "fails": [
+  "2026-01-02: USDMXN/2026/00/02/BID_candles_min_1.bi5: HTTP 503",
+  "2026-01-05: USDMXN/2026/00/05/BID_candles_min_1.bi5: HTTP 503",
+  "2026-01-06: USDMXN/2026/00/06/BID_candles_min_1.bi5: HTTP 503",
+  "2026-01-07: USDMXN/2026/00/07/ASK_candles_min_1.bi5: ConnectTimeout",
+  "2026-01-09: USDMXN/2026/00/09/BID_candles_min_1.bi5: ConnectTimeout"
+ ],
+ "minutes": 332989,
  "scale": {
   "ok": true,
-  "median_mid": 17.39683,
+  "median_mid": 17.42931,
   "median_spread_pips": 35.4
  },
- "first_utc": "2026-01-02T00:00Z",
- "last_utc": "2026-11-01T23:59Z",
- "bytes": 3993632
+ "first_utc": "2026-01-08T00:00Z",
+ "last_utc": "2026-12-02T23:59Z",
+ "bytes": 4376876
 }

@@ -1,17 +1,17 @@
 {
  "sym": "EURUSD",
  "year": 2026,
- "repaired_days": 16,
- "days_requested": 16,
+ "repaired_days": 26,
+ "days_requested": 26,
  "days_failed": 0,
  "fails": [],
- "minutes": 309513,
+ "minutes": 341652,
  "scale": {
   "ok": true,
-  "median_mid": 1.15946,
+  "median_mid": 1.15668,
   "median_spread_pips": 0.3
  },
- "first_utc": "2026-01-01T22:04Z",
- "last_utc": "2026-11-01T23:59Z",
- "bytes": 2566760
+ "first_utc": "2026-01-02T00:00Z",
+ "last_utc": "2026-12-02T23:59Z",
+ "bytes": 2853052
 }
