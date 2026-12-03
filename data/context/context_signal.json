@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-03T22:19:24Z",
+ "generated_utc": "2026-12-03T22:24:20Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.186,
- "event_risk": 0.233,
+ "bias": -0.185,
+ "event_risk": 0.234,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 57,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.233,
+   "riesgo": 0.234,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -73,7 +73,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.189,
+   "aporte": -0.188,
    "fuente": "noticia"
   },
   {
