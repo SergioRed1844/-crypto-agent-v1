@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-04T06:12:40Z",
+ "generated_utc": "2026-12-04T06:17:21Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": 0.103,
- "event_risk": 0.324,
+ "event_risk": 0.325,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 54,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.324,
+   "riesgo": 0.325,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -46,7 +46,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.378,
+   "aporte": 0.377,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.224,
+   "aporte": 0.223,
    "fuente": "noticia"
   },
   {
