@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-04T18:02:34Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-04T18:07:38Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.00 · riesgo de evento 0.00 · tamaño ×0.0 · VETO a compras
 
@@ -16,7 +16,7 @@ Actualizado 2026-12-04T18:02:34Z UTC. Se recalcula cada hora; el calendario y lo
 | Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.289 |
 | ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dól | 2026-12-03 | anti | -0.216 |
 | Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos  | 2026-12-03 | anti | -0.211 |
-| Trump pide recortes de tipos a la Fed antes de su reunión | 2026-12-04 | pro | +0.203 |
+| Trump pide recortes de tipos a la Fed antes de su reunión | 2026-12-04 | pro | +0.202 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -25,15 +25,15 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-04T18:02:34Z",
+ "inicio": "2026-12-04T18:07:38Z",
  "onchain": {
   "scanned": [
-   978770,
-   978774
+   978775,
+   978775
   ],
-  "calls": 195,
+  "calls": 27,
   "stopped": null,
-  "nuevas": 15
+  "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
