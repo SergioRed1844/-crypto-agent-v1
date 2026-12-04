@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-04T04:14:29Z",
+ "generated_utc": "2026-12-04T05:13:35Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.144,
- "event_risk": 0.299,
+ "bias": -0.143,
+ "event_risk": 0.311,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.299,
+   "riesgo": 0.311,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.447,
+   "aporte": 0.446,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.329,
+   "aporte": -0.328,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.314,
+   "aporte": 0.313,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.307,
+   "aporte": 0.305,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Trump aboga por bajar tasas tras dialogar con el presidente de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.213,
+   "aporte": 0.211,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.182,
+   "aporte": -0.181,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.179,
+   "aporte": 0.177,
    "fuente": "noticia"
   }
  ],
