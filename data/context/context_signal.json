@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-04T02:16:07Z",
+ "generated_utc": "2026-12-04T02:21:28Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.145,
- "event_risk": 0.275,
+ "event_risk": 0.276,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.275,
+   "riesgo": 0.276,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.331,
+   "aporte": -0.33,
    "fuente": "noticia"
   },
   {
