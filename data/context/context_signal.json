@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-04T10:09:18Z",
+ "generated_utc": "2026-12-04T10:15:12Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.026,
- "event_risk": 0.382,
+ "bias": 0.025,
+ "event_risk": 0.384,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.382,
+   "riesgo": 0.384,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -46,7 +46,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.348,
+   "aporte": 0.347,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.224,
+   "aporte": -0.223,
    "fuente": "noticia"
   },
   {
