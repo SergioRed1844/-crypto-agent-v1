@@ -375,10 +375,17 @@
   "XLE|PULLBACK_TENDENCIA|2026-12-01": {
    "level": "VIGILANCIA",
    "utc": "2026-12-01T21:59:56+00:00"
+  },
+  "BTC|PANICO_SIN_DANO|2026-12-03": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-04T00:18:17+00:00"
+  },
+  "XRP|PANICO_SIN_DANO|2026-12-03": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-04T00:18:17+00:00"
   }
  },
  "runs": [
-  "2026-12-01T23:58:22+00:00",
   "2026-12-02T00:57:44+00:00",
   "2026-12-02T01:56:35+00:00",
   "2026-12-02T02:55:41+00:00",
@@ -437,9 +444,10 @@
   "2026-12-03T21:20:39+00:00",
   "2026-12-03T22:19:41+00:00",
   "2026-12-03T22:20:38+00:00",
-  "2026-12-03T23:18:54+00:00"
+  "2026-12-03T23:18:54+00:00",
+  "2026-12-04T00:18:17+00:00"
  ],
- "last_scan_utc": "2026-12-03T23:18:54+00:00",
+ "last_scan_utc": "2026-12-04T00:18:17+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -453,7 +461,7 @@
   },
   "ADA": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "ALSEA.MX": {
@@ -478,7 +486,7 @@
   },
   "AVAX": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "BBAJIOO.MX": {
@@ -488,7 +496,7 @@
   },
   "BCH": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "BIMBOA.MX": {
@@ -498,7 +506,7 @@
   },
   "BTC": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "CEMEXCPO.MX": {
@@ -513,17 +521,17 @@
   },
   "DOGE": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "DOT": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "ETH": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "FEMSAUBD.MX": {
@@ -583,7 +591,7 @@
   },
   "LINK": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "LIVEPOLC-1.MX": {
@@ -593,7 +601,7 @@
   },
   "LTC": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "META": {
@@ -608,7 +616,7 @@
   },
   "MXN=X": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "yahoo"
   },
   "NAFTRACISHRS.MX": {
@@ -648,7 +656,7 @@
   },
   "SOL": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "SPY": {
@@ -658,7 +666,7 @@
   },
   "TRX": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "TSLA": {
@@ -723,7 +731,7 @@
   },
   "XRP": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "binance"
   },
   "^MXX": {
@@ -738,7 +746,7 @@
   },
   "fear_greed": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "nota": "alternative.me"
   },
   "wiki_en_Recession": {
@@ -828,12 +836,47 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-03T22:24:20Z",
+   "last": "2026-12-03T23:18:44Z",
    "nota": "RISK_OFF"
   }
  },
  "skipped": [],
- "last_candidates": [],
+ "last_candidates": [
+  {
+   "sym": "BTC",
+   "cls": "crypto",
+   "sid": "PANICO_SIN_DANO",
+   "date": "2026-12-03",
+   "level": "VIGILANCIA",
+   "why": [
+    "la ventaja no es creíble: cota baja 34% vs día cualquiera 39%",
+    "neto esperado solo -0.1 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +0.6 pp < 5 pp",
+    "contexto v4.2 en RISK_OFF: confianza máxima Media (decides tú)"
+   ],
+   "p": 0.395,
+   "base": 0.389,
+   "ret": 0.0039,
+   "h": 7
+  },
+  {
+   "sym": "XRP",
+   "cls": "crypto",
+   "sid": "PANICO_SIN_DANO",
+   "date": "2026-12-03",
+   "level": "VIGILANCIA",
+   "why": [
+    "la ventaja no es creíble: cota baja 31% vs día cualquiera 36%",
+    "neto esperado solo -0.1 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +0.6 pp < 5 pp",
+    "contexto v4.2 en RISK_OFF: confianza máxima Media (decides tú)"
+   ],
+   "p": 0.364,
+   "base": 0.358,
+   "ret": 0.0053,
+   "h": 7
+  }
+ ],
  "digest_issue": {
   "2026-10": 5,
   "2026-11": 11,
