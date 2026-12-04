@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-04T09:17:13Z",
+ "generated_utc": "2026-12-04T10:09:18Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.029,
- "event_risk": 0.368,
+ "bias": 0.026,
+ "event_risk": 0.382,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30692); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.48% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.46% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.368,
+   "riesgo": 0.382,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.441,
+   "aporte": 0.439,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.354,
+   "aporte": 0.348,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.324,
+   "aporte": -0.323,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.309,
+   "aporte": 0.308,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.3,
+   "aporte": 0.299,
    "fuente": "noticia"
   },
   {
@@ -86,21 +86,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-trump-urges-lower-interest-rates-ahead-of-fed-meet-2026-12-04",
-   "date": "2026-12-04",
-   "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
-   "category": "MONETARY_POLICY",
-   "stance": "pro",
-   "aporte": 0.218,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-bitcoin-falls-sharply-while-us-stocks-swing-in-the-2026-12-03",
    "date": "2026-12-03",
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.217,
+   "aporte": -0.216,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-trump-urges-lower-interest-rates-ahead-of-fed-meet-2026-12-04",
+   "date": "2026-12-04",
+   "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.216,
    "fuente": "noticia"
   }
  ],
@@ -192,6 +192,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.48
+  "stablecoins_30d_pct": -4.46
  }
 }
