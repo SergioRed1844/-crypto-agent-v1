@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-04T22:58:36Z",
+ "generated_utc": "2026-12-04T23:57:41Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.017,
+ "bias": -0.02,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 50,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30692); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.49% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.5% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [],
  "recent": [
@@ -22,7 +22,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.423,
+   "aporte": 0.422,
    "fuente": "noticia"
   },
   {
@@ -31,7 +31,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.311,
+   "aporte": -0.31,
    "fuente": "noticia"
   },
   {
@@ -40,7 +40,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.297,
+   "aporte": 0.296,
    "fuente": "noticia"
   },
   {
@@ -49,7 +49,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.283,
+   "aporte": 0.282,
    "fuente": "noticia"
   },
   {
@@ -58,7 +58,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.266,
+   "aporte": 0.261,
    "fuente": "noticia"
   },
   {
@@ -67,7 +67,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.212,
+   "aporte": -0.211,
    "fuente": "noticia"
   },
   {
@@ -85,7 +85,7 @@
    "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.194,
+   "aporte": 0.193,
    "fuente": "noticia"
   }
  ],
@@ -177,6 +177,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.49
+  "stablecoins_30d_pct": -4.5
  }
 }
