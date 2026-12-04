@@ -386,7 +386,6 @@
   }
  },
  "runs": [
-  "2026-12-02T03:55:02+00:00",
   "2026-12-02T04:54:10+00:00",
   "2026-12-02T06:52:22+00:00",
   "2026-12-02T06:53:01+00:00",
@@ -445,9 +444,10 @@
   "2026-12-04T01:17:10+00:00",
   "2026-12-04T02:16:13+00:00",
   "2026-12-04T02:16:53+00:00",
-  "2026-12-04T03:15:47+00:00"
+  "2026-12-04T03:15:47+00:00",
+  "2026-12-04T04:14:37+00:00"
  ],
- "last_scan_utc": "2026-12-04T03:15:47+00:00",
+ "last_scan_utc": "2026-12-04T04:14:37+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -751,7 +751,7 @@
   },
   "wiki_en_Recession": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Stock_market_crash": {
@@ -761,7 +761,7 @@
   },
   "wiki_en_Inflation": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Unemployment": {
@@ -771,17 +771,17 @@
   },
   "wiki_en_Bankruptcy": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Financial_crisis": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_es_Recesión": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_es_Crisis_económica": {
@@ -796,27 +796,27 @@
   },
   "wiki_es_Devaluación": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_es_Desempleo": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Bitcoin": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Ethereum": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Solana__blockchain_platform_": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Ripple_Labs": {
@@ -836,7 +836,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-04T02:21:28Z",
+   "last": "2026-12-04T03:15:23Z",
    "nota": "RISK_OFF"
   }
  },
