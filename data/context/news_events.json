@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-03T23:18:44Z",
+ "updated_utc": "2026-12-04T00:17:51Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11874,6 +11874,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-03T21:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "central_bank_talk",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Trump recibe llamada de Warsh antes de la reunión de la Reserva Federal",
+   "source_url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "source_title": "cnbc.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-trump-says-he-received-phone-call-from-warsh-ahead-2026-12-03",
+   "date": "2026-12-03",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-03T21:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "central_bank_talk",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Trump afirma que el presidente de la Fed, Warsh, elogió el crecimiento económico",
+   "source_url": "https://www.orovillemr.com/2026/12/03/federal-reserve-warsh-trump/",
+   "source_title": "orovillemr.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-trump-says-federal-reserve-chair-warsh-reached-out-2026-12-03",
+   "date": "2026-12-03",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "23:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-03T23:30:00Z"
   }
  ]
 }
