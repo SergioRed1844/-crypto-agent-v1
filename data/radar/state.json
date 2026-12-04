@@ -386,7 +386,6 @@
   }
  },
  "runs": [
-  "2026-12-02T02:56:19+00:00",
   "2026-12-02T03:55:02+00:00",
   "2026-12-02T04:54:10+00:00",
   "2026-12-02T06:52:22+00:00",
@@ -445,304 +444,305 @@
   "2026-12-04T00:18:17+00:00",
   "2026-12-04T01:17:10+00:00",
   "2026-12-04T02:16:13+00:00",
-  "2026-12-04T02:16:53+00:00"
+  "2026-12-04T02:16:53+00:00",
+  "2026-12-04T03:15:47+00:00"
  ],
- "last_scan_utc": "2026-12-04T02:16:53+00:00",
+ "last_scan_utc": "2026-12-04T03:15:47+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "AC.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "ADA": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "ALSEA.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "AMXB.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "ASURB.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "AVAX": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "BBAJIOO.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "BCH": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "BIMBOA.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "BTC": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "CEMEXCPO.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "DOGE": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "DOT": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "ETH": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "FEMSAUBD.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "GAPB.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "GFNORTEO.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "GMEXICOB.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "GRUMAB.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "KIMBERA.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "KOFUBL.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "LINK": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "LIVEPOLC-1.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "LTC": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "META": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "MXN=X": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "NAFTRACISHRS.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "OMAB.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "ORBIA.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "PINFRA.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "SOL": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "TRX": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "WALMEX.MX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-02",
-   "nota": "caché yahoo"
+   "last": "2026-12-03",
+   "nota": "yahoo"
   },
   "XRP": {
    "ok": true,
    "last": "2026-12-04",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "^MXX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "^VIX": {
    "ok": true,
    "last": "2026-12-03",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "fear_greed": {
    "ok": true,
@@ -756,7 +756,7 @@
   },
   "wiki_en_Stock_market_crash": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Inflation": {
@@ -766,7 +766,7 @@
   },
   "wiki_en_Unemployment": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Bankruptcy": {
@@ -786,12 +786,12 @@
   },
   "wiki_es_Crisis_económica": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_es_Inflación": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_es_Devaluación": {
@@ -821,22 +821,22 @@
   },
   "wiki_en_Ripple_Labs": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
    "ok": true,
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "nota": "wikimedia"
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-04T01:17:08Z",
+   "last": "2026-12-04T02:21:28Z",
    "nota": "RISK_OFF"
   }
  },
@@ -874,21 +874,6 @@
    "p": 0.364,
    "base": 0.358,
    "ret": 0.0053,
-   "h": 7
-  },
-  {
-   "sym": "XLE",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-01",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +4.2 pp < 5 pp"
-   ],
-   "p": 0.392,
-   "base": 0.35,
-   "ret": 0.0026,
    "h": 7
   }
  ],
