@@ -1,35 +1,20 @@
 {
- "generated_utc": "2026-12-04T14:11:09Z",
+ "generated_utc": "2026-12-04T15:05:14Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.011,
- "event_risk": 0.404,
+ "bias": 0.007,
+ "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 50,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30692); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.47% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.48% en 30 días (liquidez saliendo)"
  ],
- "upcoming": [
-  {
-   "id": "nfp-2026-12-04",
-   "utc": "2026-12-04T13:30:00Z",
-   "title_es": "Empleo EE.UU./NFP (nov-2026)",
-   "category": "MACRO_DATA",
-   "status": "confirmed",
-   "magnitud": 0.404,
-   "riesgo": 0.404,
-   "ventana": [
-    "2026-12-04T11:30:00Z",
-    "2026-12-04T14:30:00Z"
-   ],
-   "en_ventana": true
-  }
- ],
+ "upcoming": [],
  "recent": [
   {
    "id": "news-fdic-shutters-6bn-indiana-lender-in-biggest-bank-f-2026-11-28",
@@ -37,16 +22,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.434,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-roundup-u-s-private-sector-adds-76-000-jobs-in-nov-2026-12-04",
-   "date": "2026-12-04",
-   "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
-   "category": "MACRO_DATA",
-   "stance": "pro",
-   "aporte": 0.32,
+   "aporte": 0.433,
    "fuente": "noticia"
   },
   {
@@ -55,7 +31,16 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.319,
+   "aporte": -0.318,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-roundup-u-s-private-sector-adds-76-000-jobs-in-nov-2026-12-04",
+   "date": "2026-12-04",
+   "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
+   "category": "MACRO_DATA",
+   "stance": "pro",
+   "aporte": 0.314,
    "fuente": "noticia"
   },
   {
@@ -64,7 +49,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.305,
+   "aporte": 0.304,
    "fuente": "noticia"
   },
   {
@@ -73,7 +58,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.294,
+   "aporte": 0.293,
    "fuente": "noticia"
   },
   {
@@ -82,7 +67,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.22,
+   "aporte": -0.219,
    "fuente": "noticia"
   },
   {
@@ -91,7 +76,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.214,
+   "aporte": -0.213,
    "fuente": "noticia"
   },
   {
@@ -100,7 +85,7 @@
    "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.209,
+   "aporte": 0.208,
    "fuente": "noticia"
   }
  ],
@@ -192,6 +177,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.47
+  "stablecoins_30d_pct": -4.48
  }
 }
