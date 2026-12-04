@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-04T00:17:51Z",
+ "generated_utc": "2026-12-04T01:17:08Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.075,
- "event_risk": 0.253,
+ "bias": -0.146,
+ "event_risk": 0.264,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 53,
+ "confidence": 55,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30692); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.48% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.47% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.253,
+   "riesgo": 0.264,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.453,
+   "aporte": 0.451,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.332,
+   "aporte": -0.331,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,16 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.312,
+   "aporte": 0.31,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-bitcoin-falls-sharply-while-us-stocks-swing-in-the-2026-12-03",
+   "date": "2026-12-03",
+   "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
+   "category": "CRYPTO_STRUCTURAL",
+   "stance": "anti",
+   "aporte": -0.222,
    "fuente": "noticia"
   },
   {
@@ -73,7 +82,7 @@
    "title_es": "Trump aboga por bajar tasas tras dialogar con el presidente de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.22,
+   "aporte": 0.218,
    "fuente": "noticia"
   },
   {
@@ -82,7 +91,7 @@
    "title_es": "Drenan fondo de Dolomite vinculado a World Liberty tras caída de WLFI y desanclaje temporal de USD1",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.186,
+   "aporte": -0.185,
    "fuente": "noticia"
   },
   {
@@ -91,16 +100,7 @@
    "title_es": "Empresas en EE.UU. obtienen reembolsos millonarios por aranceles de Trump",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.185,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-investors-withdrew-1-93-bln-from-bitcoin-and-ether-2026-11-29",
-   "date": "2026-11-29",
-   "title_es": "Inversores retiran 1.930 millones de dólares de ETFs de Bitcoin y Ethereum en una semana",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "anti",
-   "aporte": -0.156,
+   "aporte": 0.183,
    "fuente": "noticia"
   }
  ],
@@ -192,6 +192,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.48
+  "stablecoins_30d_pct": -4.47
  }
 }
