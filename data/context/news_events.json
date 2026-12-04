@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T12:07:44Z",
+ "updated_utc": "2026-12-04T13:06:49Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12242,6 +12242,27 @@
    "confidence": 0.85,
    "origin": "gemini/GDELT",
    "id": "news-global-markets-plunge-due-to-new-crypto-security-f-2026-12-04",
+   "date": "2026-12-04",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "11:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-04T11:00:00Z"
+  },
+  {
+   "category": "CRYPTO_STRUCTURAL",
+   "subcategory": "",
+   "country": "GLOBAL",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Se agudiza la caída de las criptomonedas por dudas sobre rentabilidad de la IA",
+   "source_url": "https://www.arabtimesonline.com/news/crypto-selloff-deepens-as-ai-profitability-concerns-rattle-investors/",
+   "source_title": "arabtimesonline.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-crypto-selloff-deepens-as-ai-profitability-concern-2026-12-04",
    "date": "2026-12-04",
    "status": "happened",
    "scheduled": false,
