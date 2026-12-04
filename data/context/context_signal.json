@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-04T09:10:11Z",
+ "generated_utc": "2026-12-04T09:17:13Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.03,
- "event_risk": 0.367,
+ "bias": 0.029,
+ "event_risk": 0.368,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
@@ -22,7 +22,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.367,
+   "riesgo": 0.368,
    "ventana": [
     "2026-12-04T11:30:00Z",
     "2026-12-04T14:30:00Z"
@@ -46,7 +46,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.355,
+   "aporte": 0.354,
    "fuente": "noticia"
   },
   {
