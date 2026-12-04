@@ -386,7 +386,6 @@
   }
  },
  "runs": [
-  "2026-12-02T00:57:44+00:00",
   "2026-12-02T01:56:35+00:00",
   "2026-12-02T02:55:41+00:00",
   "2026-12-02T02:56:19+00:00",
@@ -445,13 +444,14 @@
   "2026-12-03T22:19:41+00:00",
   "2026-12-03T22:20:38+00:00",
   "2026-12-03T23:18:54+00:00",
-  "2026-12-04T00:18:17+00:00"
+  "2026-12-04T00:18:17+00:00",
+  "2026-12-04T01:17:10+00:00"
  ],
- "last_scan_utc": "2026-12-04T00:18:17+00:00",
+ "last_scan_utc": "2026-12-04T01:17:10+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -476,7 +476,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -516,7 +516,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -551,7 +551,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -561,7 +561,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -571,12 +571,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -606,12 +606,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -626,7 +626,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -646,12 +646,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "SOL": {
@@ -661,7 +661,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "TRX": {
@@ -671,7 +671,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -681,52 +681,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-03",
+   "last": "2026-12-02",
    "nota": "yahoo"
   },
   "XRP": {
@@ -836,7 +836,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-03T23:18:44Z",
+   "last": "2026-12-04T00:17:51Z",
    "nota": "RISK_OFF"
   }
  },
@@ -874,6 +874,21 @@
    "p": 0.364,
    "base": 0.358,
    "ret": 0.0053,
+   "h": 7
+  },
+  {
+   "sym": "XLE",
+   "cls": "us",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-01",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +4.2 pp < 5 pp"
+   ],
+   "p": 0.392,
+   "base": 0.35,
+   "ret": 0.0026,
    "h": 7
   }
  ],
