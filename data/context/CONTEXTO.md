@@ -1,22 +1,22 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-04T22:03:54Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-04T22:58:36Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: RISK_OFF** · sesgo -0.01 · riesgo de evento 0.00 · tamaño ×0.0 · VETO a compras
+**Estado: RISK_OFF** · sesgo -0.02 · riesgo de evento 0.00 · tamaño ×0.0 · VETO a compras
 
 - Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30692); puede ser otro minero temprano, no Satoshi: bloquea 
 - Stablecoins -4.49% en 30 días (liquidez saliendo)
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.424 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.312 |
-| Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.298 |
-| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.285 |
-| El sector privado de EE.UU. añade 76.000 empleos en noviembre | 2026-12-04 | pro | +0.271 |
-| ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dól | 2026-12-03 | anti | -0.213 |
-| Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos  | 2026-12-03 | anti | -0.209 |
-| Trump pide recortes de tipos a la Fed antes de su reunión | 2026-12-04 | pro | +0.196 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.423 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.311 |
+| Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.297 |
+| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.283 |
+| El sector privado de EE.UU. añade 76.000 empleos en noviembre | 2026-12-04 | pro | +0.266 |
+| ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dól | 2026-12-03 | anti | -0.212 |
+| Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos  | 2026-12-03 | anti | -0.208 |
+| Trump pide recortes de tipos a la Fed antes de su reunión | 2026-12-04 | pro | +0.194 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -25,15 +25,15 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-04T22:03:54Z",
+ "inicio": "2026-12-04T22:58:36Z",
  "onchain": {
   "scanned": [
-   978799,
-   978799
+   978800,
+   978804
   ],
-  "calls": 55,
+  "calls": 197,
   "stopped": null,
-  "nuevas": 3
+  "nuevas": 1
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
