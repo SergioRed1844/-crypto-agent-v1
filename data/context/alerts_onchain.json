@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T11:09:17Z",
+ "updated_utc": "2026-12-04T12:08:17Z",
  "alerts": [
   {
    "id": "P2PK_FLOOD-bloque-971472",
@@ -1443,6 +1443,21 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32769); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/114293792e80127c40d8639f36ec3837a71dcd7ff7069b62e21b24e44b225cf0",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-c6342e63a1a36c752f7dbd88b95f1e80230f34541181dca84b6ded4bfb9d4419",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "c6342e63a1a36c752f7dbd88b95f1e80230f34541181dca84b6ded4bfb9d4419",
+   "block_height": 978743,
+   "block_time_utc": "2026-12-04T11:21:02Z",
+   "detected_utc": "2026-12-04T12:07:57Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 31883,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31883); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/c6342e63a1a36c752f7dbd88b95f1e80230f34541181dca84b6ded4bfb9d4419",
    "action": "RISK_OFF_BLOCK"
   }
  ]

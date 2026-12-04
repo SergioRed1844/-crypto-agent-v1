@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T11:08:36Z",
+ "updated_utc": "2026-12-04T12:07:44Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12229,6 +12229,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-04T06:30:00Z"
+  },
+  {
+   "category": "CRYPTO_STRUCTURAL",
+   "subcategory": "",
+   "country": "GLOBAL",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Mercados globales caen por temores de seguridad cripto y dudas sobre IA",
+   "source_url": "https://aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428",
+   "source_title": "aa.com.tr",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-global-markets-plunge-due-to-new-crypto-security-f-2026-12-04",
+   "date": "2026-12-04",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "11:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-04T11:00:00Z"
   }
  ]
 }
