@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-04T20:01:06Z",
+ "generated_utc": "2026-12-04T21:00:05Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.009,
+ "bias": -0.012,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -22,7 +22,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.427,
+   "aporte": 0.425,
    "fuente": "noticia"
   },
   {
@@ -31,7 +31,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.314,
+   "aporte": -0.313,
    "fuente": "noticia"
   },
   {
@@ -49,7 +49,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.287,
+   "aporte": 0.286,
    "fuente": "noticia"
   },
   {
@@ -58,7 +58,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.283,
+   "aporte": 0.278,
    "fuente": "noticia"
   },
   {
@@ -67,7 +67,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.215,
+   "aporte": -0.214,
    "fuente": "noticia"
   },
   {
@@ -76,7 +76,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.21,
+   "aporte": -0.209,
    "fuente": "noticia"
   },
   {
@@ -85,7 +85,7 @@
    "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.199,
+   "aporte": 0.198,
    "fuente": "noticia"
   }
  ],
