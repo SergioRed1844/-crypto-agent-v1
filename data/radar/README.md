@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-04T21:00:19+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-04
+Última corrida: **2026-12-04T21:59:26+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-04
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -31,7 +31,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Atención + momentum semanal (cripto) | crypto | 7 d | 44 | 39% | 41% | 40% | 62% | +0.1% |
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 42% | 40% | 75% | -0.1% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 74% | -0.0% |
-| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 29% | 64% | +0.2% |
+| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 29% | 63% | +0.2% |
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 72% | +0.3% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 47% | 72% | +0.2% |
 | Capitulación con miedo extremo | crypto | 7 d | 27 | 39% | 40% | 39% | 86% | +0.0% |
@@ -140,7 +140,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-04 | binance |
 | ^MXX | sí | 2026-12-04 | yahoo |
 | ^VIX | sí | 2026-12-04 | yahoo |
-| contexto_v42 | sí | 2026-12-04T20:01:06Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-04T21:00:05Z | RISK_OFF |
 | fear_greed | sí | 2026-12-04 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-03 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-03 | wikimedia |
