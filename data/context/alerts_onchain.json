@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T07:14:02Z",
+ "updated_utc": "2026-12-04T08:12:42Z",
  "alerts": [
   {
    "id": "P2PK_FLOOD-bloque-971472",
@@ -1323,6 +1323,81 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31692); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/28f8a0f3553bc5323deb7ecadf767beda1e0b376da20945d203864ff4c6a8f5a",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-2a8e02d74d761c2a84cd0e63c7432c8172b05fca9d9108d0226339cf6b53b3f6",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "2a8e02d74d761c2a84cd0e63c7432c8172b05fca9d9108d0226339cf6b53b3f6",
+   "block_height": 978724,
+   "block_time_utc": "2026-12-04T07:18:49Z",
+   "detected_utc": "2026-12-04T08:11:10Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 32619,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32619); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/2a8e02d74d761c2a84cd0e63c7432c8172b05fca9d9108d0226339cf6b53b3f6",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-04314a06c21bb943286500291c2fc410b7c61fcc3991f3062082e68e49d32687",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "04314a06c21bb943286500291c2fc410b7c61fcc3991f3062082e68e49d32687",
+   "block_height": 978726,
+   "block_time_utc": "2026-12-04T07:24:17Z",
+   "detected_utc": "2026-12-04T08:11:34Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 33372,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33372); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/04314a06c21bb943286500291c2fc410b7c61fcc3991f3062082e68e49d32687",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-7be72afd8bc34a034b43b77641f0586c1d93c4d4a685a3ac62908bb0f2351a8c",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "7be72afd8bc34a034b43b77641f0586c1d93c4d4a685a3ac62908bb0f2351a8c",
+   "block_height": 978730,
+   "block_time_utc": "2026-12-04T07:49:05Z",
+   "detected_utc": "2026-12-04T08:12:15Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 31075,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31075); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/7be72afd8bc34a034b43b77641f0586c1d93c4d4a685a3ac62908bb0f2351a8c",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-46429197ea6bd5a759748675ac6c1bbe4236c0dbdff40dd221e4dda3c0635bb7",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "46429197ea6bd5a759748675ac6c1bbe4236c0dbdff40dd221e4dda3c0635bb7",
+   "block_height": 978731,
+   "block_time_utc": "2026-12-04T08:03:29Z",
+   "detected_utc": "2026-12-04T08:12:21Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 32251,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32251); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/46429197ea6bd5a759748675ac6c1bbe4236c0dbdff40dd221e4dda3c0635bb7",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-c38ffc799d42390403af15c0030f6c66d6c5e6db5dcfc0f6c220300bcb507c08",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "c38ffc799d42390403af15c0030f6c66d6c5e6db5dcfc0f6c220300bcb507c08",
+   "block_height": 978731,
+   "block_time_utc": "2026-12-04T08:03:29Z",
+   "detected_utc": "2026-12-04T08:12:22Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 33034,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33034); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/c38ffc799d42390403af15c0030f6c66d6c5e6db5dcfc0f6c220300bcb507c08",
    "action": "RISK_OFF_BLOCK"
   }
  ]
