@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T06:17:21Z",
+ "updated_utc": "2026-12-04T07:12:14Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -11832,6 +11832,25 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-02T05:30:00Z"
+  },
+  {
+   "category": "INSTITUTIONAL_ADOPTION",
+   "subcategory": "etf_flows",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
+   "source_url": "https://econotimes.com/U-S-Spot-Bitcoin-ETFs-Post-716-Million-Net-Outflow-on-Dec-3-1783192",
+   "source_title": "econotimes.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-u-s-spot-bitcoin-etfs-post-716-million-net-outflow-2026-12-03",
+   "date": "2026-12-03",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "date_precision": "day",
+   "utc": "2026-12-03T12:00:00Z"
   },
   {
    "category": "MONETARY_POLICY",
