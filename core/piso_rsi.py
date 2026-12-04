@@ -229,6 +229,59 @@ def bitso() -> dict:
     return out
 
 
+def bitso_minimos(desde: str = "2026-11-30") -> dict:
+    """Mínimo por hora en Bitso desde una fecha (para saber si se llenaron órdenes límite) y horas debajo de cada nivel."""
+    niveles = {"eth_mxn": [31280, 30690, 29560, 29000, 26560, 25100, 24790, 23430],
+               "doge_usd": [0.048, 0.0465, 0.040, 0.035], "pepe_usd": [0.000002], "btc_mxn": []}
+    ini = int(pd.Timestamp(desde, tz="UTC").value // 1_000_000)
+    out = {}
+    for libro, nv in niveles.items():
+        o = get("https://bitso.com/api/v3/ohlc", {"book": libro, "time_bucket": 3600, "start": ini,
+                                                  "end": int(time.time() * 1000)}, tries=2)
+        pl = (o or {}).get("payload")
+        if not isinstance(pl, list) or not pl:
+            out[libro] = {"error": str(o)[:200]}
+            continue
+        try:
+            lows = [(float(v.get("min_rate") or v.get("low")), int(v.get("bucket_start_time"))) for v in pl if isinstance(v, dict)]
+            m = min(lows)
+            out[libro] = {"min": m[0], "cuando_utc": str(pd.Timestamp(m[1], unit="ms")), "velas": len(lows),
+                          "horas_en_o_debajo": {str(n): sum(1 for x, _ in lows if x <= n) for n in nv}}
+        except (TypeError, ValueError) as e:
+            out[libro] = {"error": f"{type(e).__name__}: {e}", "muestra": pl[:1]}
+    return out
+
+
+def soxl() -> dict:
+    """SOXL (3x chips): precio, caída desde el máximo, peor caída de 3 años y qué pasó a 20/60/120 días cuando SOXX
+    (el índice sin apalancar) estaba igual de abajo de su máximo de 52 semanas que hoy."""
+    import yfinance as yf
+    d = {}
+    for t in ("SOXL", "SOXX"):
+        x = yf.download(t, start="2011-01-01", auto_adjust=True, progress=False, threads=False)
+        if x is None or x.empty:
+            return {"error": f"sin datos de {t}"}
+        d[t] = x["Close"].squeeze().dropna()
+    s, u = d["SOXL"], d["SOXX"].reindex(d["SOXL"].index).ffill()
+    dd_u = u / u.rolling(252, min_periods=60).max() - 1
+    hoy_dd = float(dd_u.iloc[-1])
+    r = {"soxl": float(s.iloc[-1]), "fecha": str(s.index[-1].date()), "soxl_vs_max52s": round(float(s.iloc[-1] / s.iloc[-252:].max() - 1), 3),
+         "soxx_vs_max52s": round(hoy_dd, 3), "soxl_peor_caida_3a": round(float((s.iloc[-756:] / s.iloc[-756:].cummax() - 1).min()), 3),
+         "soxl_vol20": round(float(np.log(s).diff().iloc[-20:].std() * np.sqrt(252)), 2),
+         "soxl_5d": round(float(s.iloc[-1] / s.iloc[-6] - 1), 3), "soxl_20d": round(float(s.iloc[-1] / s.iloc[-21] - 1), 3)}
+    m = dd_u.between(hoy_dd - .05, hoy_dd + .05)
+    for h in (20, 60, 120):
+        fut = s.shift(-h) / s - 1
+        mn = pd.Series([s.iloc[i + 1:i + h + 1].min() / s.iloc[i] - 1 if i + h < len(s) else np.nan for i in range(len(s))], index=s.index)
+        x, y = fut[m].dropna(), mn[m].dropna()
+        if len(x) > 30:
+            r[f"{h}d"] = {"n_dias": int(len(x)), "anios": sorted({int(t.year) for t in x.index}), "mediana": round(float(x.median()), 3),
+                          "p10": round(float(x.quantile(.1)), 3), "p90": round(float(x.quantile(.9)), 3),
+                          "positivos": round(float((x > 0).mean()), 2), "caida_min_mediana": round(float(y.median()), 3),
+                          "P_caer_30": round(float((y <= -.30).mean()), 2)}
+    return r
+
+
 def historia(tks: list[str]) -> dict[str, pd.DataFrame]:
     """Un ticker a la vez y con reintentos (la caché de yfinance a veces se bloquea con descargas en paralelo)."""
     import yfinance as yf
@@ -281,6 +334,11 @@ def main(out_dir: str) -> None:
         res["dvol"] = {"hoy": float(dv.iloc[-1]), "hace_7d": float(dv.iloc[-8]), "hace_30d": float(dv.iloc[-31])}
     res["deribit"] = deribit()
     res["bitso"] = bitso()
+    res["bitso_minimos"] = bitso_minimos()
+    try:
+        res["soxl"] = soxl()
+    except Exception as e:  # noqa: BLE001
+        res["soxl"] = {"error": f"{type(e).__name__}: {str(e)[:150]}"}
     (out / "piso.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str))
     print(json.dumps({k: res[k] for k in ("hoy", "resumen")}, default=str)[:4000])
 
