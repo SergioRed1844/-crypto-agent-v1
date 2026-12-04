@@ -1,0 +1,252 @@
+{
+ "generado": "2026-12-04T08:11:22.661545+00:00",
+ "fecha_cdmx": "2026-12-04",
+ "prueba": false,
+ "n_eventos": 3411,
+ "validacion": {
+  "corto": {
+   "n_train": 1945,
+   "n_test": 1466,
+   "tasa_test": 0.413,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1343,
+     "pred": 0.418,
+     "real": 0.418
+    },
+    "0.5-0.6": {
+     "n": 123,
+     "pred": 0.54,
+     "real": 0.358
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1945,
+   "n_test": 1466,
+   "tasa_test": 0.374,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1397,
+     "pred": 0.409,
+     "real": 0.373
+    },
+    "0.5-0.6": {
+     "n": 69,
+     "pred": 0.542,
+     "real": 0.391
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 142,
+    "tasa": 0.493,
+    "prob": 0.492
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 170,
+    "tasa": 0.488,
+    "prob": 0.486
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 163,
+    "tasa": 0.485,
+    "prob": 0.485
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.484,
+    "prob": 0.484
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 50,
+    "tasa": 0.5,
+    "prob": 0.478
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 138,
+    "tasa": 0.486,
+    "prob": 0.472
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 80,
+    "tasa": 0.525,
+    "prob": 0.512
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 133,
+    "tasa": 0.474,
+    "prob": 0.472
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.469
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 101,
+    "tasa": 0.475,
+    "prob": 0.466
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 70,
+    "tasa": 0.457,
+    "prob": 0.45
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 165,
+    "tasa": 0.436,
+    "prob": 0.435
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "BIGTIMEUSDT",
+   "base": "BIGTIME",
+   "nombre": "Big Time",
+   "cap_m": 15.6,
+   "precio": 0.00534,
+   "sube_24h": 0.2867469879518072,
+   "vol24_m": 2.98,
+   "vol_vs_30d": 2.9,
+   "top3_horas": 0.6,
+   "compras_agresivas": 0.48,
+   "prev30": -0.37311178247734134,
+   "rsi_1h": 78.6,
+   "pares_usd": {
+    "USDC": 0.2
+   },
+   "par_no_usdt": 0.06,
+   "libro": {
+    "mid": 0.00533,
+    "spread": 0.003759398496240518,
+    "compras_2pct_usd": 6590,
+    "ventas_2pct_usd": 3312
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.42014459884620947,
+   "p_largo": 0.40215343186348246,
+   "n_celda": 93,
+   "n_padre": 257,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como nuevos listados en Binance, Coinbase o Upbit, alianzas, hackeos o quemas confirmadas) que explique la subida. El repunte responde principalmente a especulación de mercado y rebotes técnicos del sector de videojuegos web3 tras recientes debates sobre su calendario de desbloqueos.",
+    "fuentes": [
+     {
+      "titulo": "egamers.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDHQShPceX_GtICNd6FWj4Ez5tiQ81r8tK51GKlK4qQgF_RussYU3dzG5_7Vpm3WwANohFcIYhk9M7QaXbPEHKuvFUiM3yW_WV_mGJAeyQS_fi5hUBI5SYsZxh_OBaYN4Fm1n2jcb2BFGKUYCsBtltfErvFJpTpF7L19OxYNZmj9T0MEB8ecc8V5ueKx-8agSw1s3yAQLCKfVyrx7r4w=="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-hV8g4oiEdAMue3JRAlITRvqc348AZ4eR6yGSncZw5VSK6AWI9wKn5JEm50XfS--aOthIykuTzdNMqJHo_G93S1Wm4ov0xN5J4iIEQGbnLfgW8KxdX4Kgh_9aSMakh1ntcJSMXI50eNo4hCA9ybQ="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ACTUSDT",
+   "base": "ACT",
+   "nombre": "Act I The AI Prophecy",
+   "cap_m": 7.4,
+   "precio": 0.00789,
+   "sube_24h": 0.19004524886877827,
+   "vol24_m": 2.59,
+   "vol_vs_30d": 1.95,
+   "top3_horas": 0.75,
+   "compras_agresivas": 0.49,
+   "prev30": -0.23705408515535098,
+   "rsi_1h": 78.2,
+   "pares_usd": {
+    "TRY": 2.59,
+    "EUR": 0.39,
+    "FDUSD": 0.38,
+    "USDC": 0.03
+   },
+   "par_no_usdt": 0.57,
+   "libro": {
+    "mid": 0.00788,
+    "spread": 0.0025412960609909607,
+    "compras_2pct_usd": 23008,
+    "ventas_2pct_usd": 4665
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3705211497877606,
+   "p_largo": 0.332285161107517,
+   "n_celda": 451,
+   "n_padre": 979,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia en las últimas 72 horas (como listados en Binance, Coinbase o Upbit, alianzas, quemas de tokens ni actualizaciones técnicas) que justifique la subida de ACT. El movimiento del +19% responde principalmente a volatilidad habitual del mercado y rebote especulativo sin un catalizador fundamental específico.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF94Rpuc9XZ3VcxYaEg3xPLvpJrXjYlTL3XD7omzM2rZQJJCgN1CIV8XbH4e3tPZ_zEMbcqEMJU_YIVLkgMnGKOSdfjikvXWdkQWwA9of0mEGfsdJ51ggvLi7XZIfpnPBzaXvWITXfABgGPTHbd5DN2VhL3ZNdQWfZz-csn"
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 50797.16,
+  "r24": -0.09526,
+  "r7": -0.15847761547716988
+ }
+}
