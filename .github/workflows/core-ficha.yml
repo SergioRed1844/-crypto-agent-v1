@@ -1,0 +1,25 @@
+# Ficha rápida para las 7 pruebas (precio, reportes, caja, dilución, correlación con la cartera). Corre con [ficha-run].
+name: core-ficha
+on:
+  workflow_dispatch:
+  push:
+    branches: [rebotes]
+permissions:
+  contents: write
+concurrency:
+  group: core-ficha
+  cancel-in-progress: false
+jobs:
+  run:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[ficha-run]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pandas numpy requests yfinance pytest lxml
+      - run: python -m pytest -q tests/test_core_ficha.py
+      - run: python -m core.ficha out/ficha OUST HSAI AEVA MBLY
+      - name: Publicar
+        run: bash .github/scripts/rb_store_push.sh out "ficha - $(date -u +%FT%TZ)"
