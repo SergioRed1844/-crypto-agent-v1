@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-05T21:42:24Z",
+ "generated_utc": "2026-12-05T22:38:15Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.017,
+ "bias": -0.019,
  "event_risk": 0.009,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.395,
+   "aporte": 0.394,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.258,
+   "aporte": 0.257,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.208,
+   "aporte": 0.207,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.195,
+   "aporte": -0.194,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.193,
+   "aporte": -0.192,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.166,
+   "aporte": 0.163,
    "fuente": "noticia"
   }
  ],
