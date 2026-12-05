@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-05T10:48:22Z",
+ "generated_utc": "2026-12-05T11:47:29Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.048,
+ "bias": -0.051,
  "event_risk": 0.006,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 51,
+ "confidence": 52,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 556 BTC con ≥5 años (556 con ≥10); el input más viejo tenía 13.3 años.",
-  "Stablecoins -4.51% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.53% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.408,
+   "aporte": 0.407,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.3,
+   "aporte": -0.299,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.287,
+   "aporte": 0.286,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.27,
+   "aporte": 0.269,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.208,
+   "aporte": 0.204,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.202,
+   "aporte": -0.201,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.201,
+   "aporte": -0.2,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump pide recortes de tipos a la Fed antes de su reunión",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.176,
+   "aporte": 0.175,
    "fuente": "noticia"
   }
  ],
@@ -194,6 +194,6 @@
    "fear_greed": 9
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.51
+  "stablecoins_30d_pct": -4.53
  }
 }
