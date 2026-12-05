@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-05T18:41:33Z",
+ "generated_utc": "2026-12-05T18:56:02Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.009,
+ "bias": -0.01,
  "event_risk": 0.008,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -73,7 +73,7 @@
    "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.214,
+   "aporte": 0.213,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.177,
+   "aporte": 0.176,
    "fuente": "noticia"
   }
  ],

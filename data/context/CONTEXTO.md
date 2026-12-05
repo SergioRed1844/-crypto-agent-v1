@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-05T18:41:33Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-05T18:56:02Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.01 · riesgo de evento 0.01 · tamaño ×0.0 · VETO a compras
 
@@ -17,10 +17,10 @@ Actualizado 2026-12-05T18:41:33Z UTC. Se recalcula cada hora; el calendario y lo
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.293 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.280 |
 | Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.261 |
-| Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de emp | 2026-12-05 | pro | +0.214 |
+| Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de emp | 2026-12-05 | pro | +0.213 |
 | Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos  | 2026-12-03 | anti | -0.196 |
 | ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dól | 2026-12-03 | anti | -0.195 |
-| El sector privado de EE.UU. añade 76.000 empleos en noviembre | 2026-12-04 | pro | +0.177 |
+| El sector privado de EE.UU. añade 76.000 empleos en noviembre | 2026-12-04 | pro | +0.176 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -29,15 +29,15 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-05T18:41:33Z",
+ "inicio": "2026-12-05T18:56:02Z",
  "onchain": {
   "scanned": [
-   978915,
-   978917
+   978918,
+   978918
   ],
-  "calls": 124,
+  "calls": 35,
   "stopped": null,
-  "nuevas": 0
+  "nuevas": 1
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
