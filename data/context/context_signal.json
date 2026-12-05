@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-05T18:56:02Z",
+ "generated_utc": "2026-12-05T19:40:41Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.01,
+ "bias": -0.012,
  "event_risk": 0.008,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 50,
  "reasons": [
-  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30880); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.5% en 30 días (liquidez saliendo)"
+  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33013); puede ser otro minero temprano, no Satoshi: bloquea ",
+  "Stablecoins -4.51% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.399,
+   "aporte": 0.398,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.293,
+   "aporte": -0.292,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.28,
+   "aporte": 0.279,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.261,
+   "aporte": 0.26,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.213,
+   "aporte": 0.212,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.195,
+   "aporte": -0.194,
    "fuente": "noticia"
   },
   {
@@ -100,26 +100,11 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.176,
+   "aporte": 0.173,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "SATOSHI_ERA-6f892458c3145509e5ac1a4f29355b3dddcca42ef102f027b362b47afe8fc430",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "6f892458c3145509e5ac1a4f29355b3dddcca42ef102f027b362b47afe8fc430",
-   "block_height": 978656,
-   "block_time_utc": "2026-12-03T18:28:10Z",
-   "detected_utc": "2026-12-03T19:22:05Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 30880,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30880); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/6f892458c3145509e5ac1a4f29355b3dddcca42ef102f027b362b47afe8fc430",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "SATOSHI_ERA-b6219e570b628a5384fcd437ca9eb9ca24c8dc76aa4a168104e3dea5a39157c4",
    "type": "SATOSHI_ERA",
@@ -179,6 +164,21 @@
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30393); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/f35e9c5891fbe68e91cb3e39e4b0b53c937e0553ba19855e8b1488d1643b2087",
    "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-1ba09fff10dd717b81dc020567cd8ae9392b577c53d478cb174d3a3d3693ff5f",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "1ba09fff10dd717b81dc020567cd8ae9392b577c53d478cb174d3a3d3693ff5f",
+   "block_height": 978683,
+   "block_time_utc": "2026-12-04T01:13:41Z",
+   "detected_utc": "2026-12-04T01:19:24Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 33736,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33736); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/1ba09fff10dd717b81dc020567cd8ae9392b577c53d478cb174d3a3d3693ff5f",
+   "action": "RISK_OFF_BLOCK"
   }
  ],
  "cause": "onchain",
@@ -192,6 +192,6 @@
    "fear_greed": 9
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.5
+  "stablecoins_30d_pct": -4.51
  }
 }
