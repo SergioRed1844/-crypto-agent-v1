@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-05T12:46:33Z",
+ "updated_utc": "2026-12-05T13:45:45Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12271,6 +12271,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-04T11:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "interest_rates",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
+   "source_url": "https://aa.com.tr/en/economy/eyes-turn-to-fed-rate-decision-after-surprise-us-job-losses/4148756",
+   "source_title": "aa.com.tr",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-eyes-turn-to-fed-rate-decision-after-surprise-us-j-2026-12-05",
+   "date": "2026-12-05",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "12:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-05T12:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "employment",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "EE. UU. pierde 6.000 empleos pero la tasa de desempleo cae ante factores demográficos",
+   "source_url": "https://www.butlereagle.com/20261205/u-s-loses-6000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-marke/",
+   "source_title": "butlereagle.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-u-s-loses-6-000-jobs-but-unemployment-falls-as-ret-2026-12-05",
+   "date": "2026-12-05",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "12:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-05T12:30:00Z"
   }
  ]
 }
