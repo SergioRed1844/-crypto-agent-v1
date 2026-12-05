@@ -1,0 +1,365 @@
+{
+ "generado": "2026-12-05T08:50:18.788666+00:00",
+ "fecha_cdmx": "2026-12-05",
+ "prueba": false,
+ "n_eventos": 3319,
+ "validacion": {
+  "corto": {
+   "n_train": 1902,
+   "n_test": 1417,
+   "tasa_test": 0.414,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1297,
+     "pred": 0.418,
+     "real": 0.419
+    },
+    "0.5-0.6": {
+     "n": 120,
+     "pred": 0.538,
+     "real": 0.358
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1902,
+   "n_test": 1417,
+   "tasa_test": 0.375,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1369,
+     "pred": 0.41,
+     "real": 0.375
+    },
+    "0.5-0.6": {
+     "n": 48,
+     "pred": 0.539,
+     "real": 0.396
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 137,
+    "tasa": 0.496,
+    "prob": 0.495
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 162,
+    "tasa": 0.494,
+    "prob": 0.491
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 61,
+    "tasa": 0.492,
+    "prob": 0.491
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 161,
+    "tasa": 0.484,
+    "prob": 0.485
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 138,
+    "tasa": 0.493,
+    "prob": 0.478
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 50,
+    "tasa": 0.5,
+    "prob": 0.477
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 78,
+    "tasa": 0.526,
+    "prob": 0.513
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 130,
+    "tasa": 0.477,
+    "prob": 0.475
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.469
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 95,
+    "tasa": 0.463,
+    "prob": 0.456
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 67,
+    "tasa": 0.463,
+    "prob": 0.455
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 160,
+    "tasa": 0.444,
+    "prob": 0.442
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "STRKUSDT",
+   "base": "STRK",
+   "nombre": "Starknet",
+   "cap_m": 311.2,
+   "precio": 0.03996,
+   "sube_24h": 0.2919495635305529,
+   "vol24_m": 37.69,
+   "vol_vs_30d": 6.63,
+   "top3_horas": 0.21,
+   "compras_agresivas": 0.49,
+   "prev30": -0.2941579187585577,
+   "rsi_1h": 67.7,
+   "pares_usd": {
+    "TRY": 9.01,
+    "USDC": 6.87,
+    "FDUSD": 0.62,
+    "BTC": 0.34
+   },
+   "par_no_usdt": 0.31,
+   "libro": {
+    "mid": 0.039965,
+    "spread": 0.00075093867334175,
+    "compras_2pct_usd": 129738,
+    "ventas_2pct_usd": 80036
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 4-8x · venía bajando",
+   "p_corto": 0.36986882379631136,
+   "p_largo": 0.47514170886538865,
+   "n_celda": 130,
+   "n_padre": 297,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí hay noticias que explican la subida: StarkWare anunció planes para lanzar una blockchain Layer 1 independiente y resistente a la computación cuántica («Starknet L1») que usará STRK como activo nativo. A esto se sumó la incorporación de Nikita Bier (exjefe de producto de X) como asesor del proyecto, impulsando una fuerte entrada de volumen especu",
+    "fuentes": [
+     {
+      "titulo": "biggo.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9HxrOtWBCfuTqhS_6POOMH1y-IiYr6Wf-LJK8UFHbBGkPtNWwzNFCO58VSSTLPSH_AVNAv4ePo4X-J63oxSt_jOQVuFrMxlDzK-kA6ib25t4CXWeDvBNpMud3ka58zDYhHFA5--cs6aqoQSS6gtyf8u6FZeJtxHA6"
+     },
+     {
+      "titulo": "cointelegraph.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlUjCWkYyd6TjlpdYDV7CGgGr58Lfp0O1FejLNCUun4NN0qEYoQZK79TSe2a2loya_fy9nTTeY6Kzjs-N-MPc87PRnxvgA-rsIljVjN1LRglV-P_NjMUL5xBKWUyWiJelUZZij8cKVUbynCp0kJurL2XbdEm6P49C_X56v6qX4wMV47W1IUtc-Cg=="
+     },
+     {
+      "titulo": "beincrypto.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe7No6OtH_ZPR1qoo_L24L92A6fymrJWHFBCRkxVJ8GiEaJ5iboxZJ86qUUHrusEbr3NbDqKOGEglFo2pp4EpzN2X5aLztXAaSISQf9Z15c5eJ-oMAG2hAublkSu3C85sXVW2UDI4VtK3pN_7D3ShidNUMvFk="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "CKBUSDT",
+   "base": "CKB",
+   "nombre": "Nervos Network",
+   "cap_m": 53.9,
+   "precio": 0.001086,
+   "sube_24h": 0.23972602739726012,
+   "vol24_m": 7.2,
+   "vol_vs_30d": 9.57,
+   "top3_horas": 0.35,
+   "compras_agresivas": 0.51,
+   "prev30": -0.25383304940374773,
+   "rsi_1h": 65.8,
+   "pares_usd": {
+    "TRY": 2.85,
+    "USDC": 0.19
+   },
+   "par_no_usdt": 0.3,
+   "libro": {
+    "mid": 0.0010865,
+    "spread": 0.0027649769585254003,
+    "compras_2pct_usd": 34541,
+    "ventas_2pct_usd": 12938
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.4912406673924289,
+   "p_largo": 0.3984078368068362,
+   "n_celda": 162,
+   "n_padre": 370,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como listados en Binance/Upbit/Coinbase, alianzas, quemas de tokens o actualizaciones) que justifique la subida de CKB. Los análisis de mercado coinciden en que no existe un catalizador específico confirmado y señalan que el movimiento responde a flujos de negociación o rebote técnic",
+    "fuentes": [
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVwMCz1ya5Wtu7rKRekbVRI5Tqgvc_8oe4Eewn1xBteRnhm06XpbcbvgysaWKLe_ZFNVS4oXEWeVqs98ZRZZP_1S6YgdP6dji4yp0BbceFUbvgRoFS2JQ3OYIVtx1fNs7Z8VY="
+     },
+     {
+      "titulo": "tokenpost.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUNZKNjtF4dFRrIogAhhWIXKgaoogIpUwqUhAeXHp4oofuy5ZecFcynCJrNSmrmQFQdICbSgPCiOZH4jB5dhUfygNI5mbSw9ONBwxSMN_e5wr2uujp4ixvJup53760aTAKUO_3"
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAKDjC-yJLjwaRDqKDO_SIsuzwJnXkqFu9JvfkkzaHaxD-z_mMPnE5-pSD4AdcLsFFeH8Bcf84Z6PkU7VVkl8e-1ghohzDp5q2QCesaReQUGWQPFG5SZXRk9QaLbN2diNgk13yw88DFWgRfRfY9vzMffkgXBw="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ACTUSDT",
+   "base": "ACT",
+   "nombre": "Act I The AI Prophecy",
+   "cap_m": 8.6,
+   "precio": 0.00906,
+   "sube_24h": 0.1843137254901961,
+   "vol24_m": 7.89,
+   "vol_vs_30d": 5.75,
+   "top3_horas": 0.29,
+   "compras_agresivas": 0.47,
+   "prev30": -0.09681227863046049,
+   "rsi_1h": 68.0,
+   "pares_usd": {
+    "TRY": 9.63,
+    "EUR": 0.39,
+    "FDUSD": 0.38,
+    "USDC": 0.11
+   },
+   "par_no_usdt": 0.57,
+   "libro": {
+    "mid": 0.009065,
+    "spread": 0.001103752759381793,
+    "compras_2pct_usd": 23358,
+    "ventas_2pct_usd": 17159
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.3609821182461593,
+   "p_largo": 0.4163633186350527,
+   "n_celda": 284,
+   "n_padre": 591,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia en las últimas 72 horas (ni listados en Binance, Upbit o Coinbase, ni alianzas, quemas, hackeos o actualizaciones) que explique la subida. El repunte se debió a factores puramente técnicos del mercado de derivados, motivado por un rebote y un estrangulamiento de posiciones cortas (*short squeeze*) con baja liquidez tr",
+    "fuentes": [
+     {
+      "titulo": "asksurf.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsCokE4O2yPdLze8Cemw6DAH0EvrV1ULna0v8LMpEqne_u_4p4VOG7ih8y47Szmalu-jHtPcU8WA4WYMbJ0hkYahB7m8RSvGFfSirp3KWWAK_QTzoRHLL08uV7QU3jyTjR1sxBcGAewzCR2HEpSJSS"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "MEMEUSDT",
+   "base": "MEME",
+   "nombre": "Memecoin",
+   "cap_m": 28.9,
+   "precio": 0.000448,
+   "sube_24h": 0.157622739018088,
+   "vol24_m": 10.52,
+   "vol_vs_30d": 5.4,
+   "top3_horas": 0.52,
+   "compras_agresivas": 0.5,
+   "prev30": -0.10623556581986149,
+   "rsi_1h": 67.7,
+   "pares_usd": {
+    "TRY": 4.65,
+    "USDC": 0.25,
+    "FDUSD": 0.1,
+    "TUSD": 0.0
+   },
+   "par_no_usdt": 0.32,
+   "libro": {
+    "mid": 0.00044950000000000003,
+    "spread": 0.00222717149220486,
+    "compras_2pct_usd": 18146,
+    "ventas_2pct_usd": 6304
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.3609821182461593,
+   "p_largo": 0.4163633186350527,
+   "n_celda": 284,
+   "n_padre": 591,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, la subida está impulsada por el anuncio del exchange surcoreano Upbit del 2 de diciembre sobre el listado del token de Memeland (bajo el par KRW/USDT con el ticker MEME2). Esto desató un fuerte volumen de negociación y volatilidad alcista en el mercado durante las últimas 72 horas.",
+    "fuentes": [
+     {
+      "titulo": "cryptobriefing.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGiY75jVtfEUq2NYPuU6z6d_rRYcOYRu-6Zywc5S6ESo2i0X80CA8TYlsQA6_5mfJgRwWDPfQ84ee8Zf5gSxBo7TvH0OxbHaOoafk8Uipro8pqaBaVX_Cq1ICBrNfyOid8IxOhgRStGjnGUqK6bwVOddhPsc1sZaA3-g=="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWevj4bvT4TVt8a1FZhGWqYQ9TfS60zuguDdLGG8PbbdCcIDNwp7bJvQjSCoQuL5_JvxzVV3SITQmwX_Kh_IKogu7g_xP82JMD7Dlqvfkx6Uib4R6taOHxDtobEtLcZ_xV2JoahzLGf2Jkuw=="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhP3kCc2ffXpXNm-9fjFyU-Cr1qATa4H3sSDQQU0DccZ_B6hCi8PAcOVocTACV8VUkSwRtntI-8UckbT4bvvLBanWeH2CsyKabPHMadC9SwzHht-DBljvT8BYM12ocWFyQncQv20iAajcYbqE="
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 45150.01,
+  "r24": -0.10801999999999999,
+  "r7": -0.23888263655034392
+ }
+}
