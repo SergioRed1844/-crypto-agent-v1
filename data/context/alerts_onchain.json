@@ -1,21 +1,6 @@
 {
- "updated_utc": "2026-12-05T17:43:23Z",
+ "updated_utc": "2026-12-05T17:46:51Z",
  "alerts": [
-  {
-   "id": "SATOSHI_ERA-c123066c94dab16ce63f845ab05623b98543fa2a8882c013a6ee9c37e7813efb",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "c123066c94dab16ce63f845ab05623b98543fa2a8882c013a6ee9c37e7813efb",
-   "block_height": 978573,
-   "block_time_utc": "2026-12-03T04:27:35Z",
-   "detected_utc": "2026-12-03T05:34:06Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 30692,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30692); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/c123066c94dab16ce63f845ab05623b98543fa2a8882c013a6ee9c37e7813efb",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "SATOSHI_ERA-f6422ad64e4623109e10df6cc803530f808a0b6f544ca35df17526882dd2eb8a",
    "type": "SATOSHI_ERA",
@@ -3005,6 +2990,21 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33346); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/637429e4d4cf1f7db39b17f35f5a80aac37ebd934415a1361b9f86054bf310ae",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-e435b2c34ae537969d4dfd1cd9f010d320d7ad9ea875518657cead69b88078ac",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "e435b2c34ae537969d4dfd1cd9f010d320d7ad9ea875518657cead69b88078ac",
+   "block_height": 978914,
+   "block_time_utc": "2026-12-05T17:42:06Z",
+   "detected_utc": "2026-12-05T17:46:36Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 33556,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33556); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/e435b2c34ae537969d4dfd1cd9f010d320d7ad9ea875518657cead69b88078ac",
    "action": "RISK_OFF_BLOCK"
   }
  ]
