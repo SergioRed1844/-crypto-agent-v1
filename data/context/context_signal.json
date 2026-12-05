@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-05T13:45:45Z",
+ "generated_utc": "2026-12-05T13:50:50Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": 0.004,
- "event_risk": 0.006,
+ "event_risk": 0.007,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 50,
@@ -22,7 +22,7 @@
    "category": "MONETARY_POLICY",
    "status": "proposed",
    "magnitud": 0.115,
-   "riesgo": 0.006,
+   "riesgo": 0.007,
    "ventana": [
     "2026-12-07T18:00:00Z",
     "2026-12-09T02:00:00Z"
@@ -64,7 +64,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.267,
+   "aporte": 0.266,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.223,
+   "aporte": 0.222,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "El sector privado de EE.UU. añade 76.000 empleos en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.196,
+   "aporte": 0.195,
    "fuente": "noticia"
   }
  ],
