@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-06T09:26:35Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-06T09:30:21Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo +0.15 · riesgo de evento 0.02 · tamaño ×0.0 · VETO a compras
 
@@ -14,7 +14,7 @@ Actualizado 2026-12-06T09:26:35Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| EE. UU. pierde empleos inesperadamente en noviembre | 2026-12-06 | pro | +0.431 |
+| EE. UU. pierde empleos inesperadamente en noviembre | 2026-12-06 | pro | +0.430 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.382 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.280 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.268 |
@@ -30,15 +30,15 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-06T09:26:35Z",
+ "inicio": "2026-12-06T09:30:21Z",
  "onchain": {
   "scanned": [
-   978991,
-   978992
+   978993,
+   978993
   ],
-  "calls": 84,
+  "calls": 43,
   "stopped": null,
-  "nuevas": 2
+  "nuevas": 1
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
@@ -46,7 +46,7 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
   "eventos": 1,
   "urgentes": 1,
   "metodo": "gemini",
-  "agregados": 1
+  "agregados": 0
  },
  "gemini": {
   "model": "gemini-3.8-flash",
