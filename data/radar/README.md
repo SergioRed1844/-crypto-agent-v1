@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-06T11:27:13+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-05
+Última corrida: **2026-12-06T12:26:20+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-05
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -41,13 +41,13 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Atención + momentum semanal (cripto) | crypto | 7 d | 44 | 39% | 41% | 40% | 62% | +0.1% |
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 42% | 40% | 75% | -0.1% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 74% | -0.0% |
-| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 29% | 64% | +0.1% |
+| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 29% | 64% | +0.2% |
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 72% | +0.2% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 47% | 72% | +0.2% |
 | Capitulación con miedo extremo | crypto | 7 d | 27 | 39% | 40% | 39% | 86% | +0.0% |
 | Capitulación con miedo extremo | crypto | 30 d | 21 | 28% | 42% | 40% | 90% | -0.0% |
 | Capitulación con miedo extremo | crypto | 90 d | 21 | 38% | 43% | 43% | 88% | -0.0% |
-| Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 39% | 60% | +0.7% |
+| Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 39% | 59% | +0.7% |
 | Capitulación con miedo extremo | us | 30 d | 41 | 54% | 37% | 42% | 73% | +0.3% |
 | Capitulación con miedo extremo | us | 90 d | 41 | 58% | 45% | 48% | 73% | +0.1% |
 | Choque del peso con BMV castigada | bmv | 7 d | 101 | 33% | 28% | 31% | 48% | +0.0% |
@@ -66,7 +66,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Miedo de hogares (FEARS) alto | bmv | 30 d | 3 | 38% | 26% | 26% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 90 d | 3 | 62% | 34% | 35% | 98% | +0.1% |
 | Miedo de hogares (FEARS) alto | us | 7 d | 13 | 39% | 24% | 25% | 92% | +0.1% |
-| Miedo de hogares (FEARS) alto | us | 30 d | 11 | 43% | 32% | 33% | 93% | +0.1% |
+| Miedo de hogares (FEARS) alto | us | 30 d | 11 | 43% | 32% | 33% | 93% | +0.2% |
 | Miedo de hogares (FEARS) alto | us | 90 d | 11 | 48% | 39% | 40% | 93% | +0.1% |
 | Pánico sin daño real | bmv | 7 d | 49 | 38% | 27% | 31% | 61% | +0.4% |
 | Pánico sin daño real | bmv | 30 d | 36 | 49% | 36% | 40% | 67% | +0.1% |
@@ -75,7 +75,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Pánico sin daño real | crypto | 30 d | 19 | 26% | 43% | 40% | 83% | -0.3% |
 | Pánico sin daño real | crypto | 90 d | 19 | 42% | 46% | 45% | 79% | -0.2% |
 | Pánico sin daño real | us | 7 d | 87 | 41% | 26% | 35% | 38% | +0.3% |
-| Pánico sin daño real | us | 30 d | 61 | 48% | 34% | 41% | 46% | +0.8% |
+| Pánico sin daño real | us | 30 d | 61 | 48% | 34% | 41% | 46% | +0.9% |
 | Pánico sin daño real | us | 90 d | 61 | 47% | 41% | 45% | 46% | +0.7% |
 | Retroceso dentro de tendencia alcista | bmv | 7 d | 497 | 36% | 29% | 35% | 17% | +0.5% |
 | Retroceso dentro de tendencia alcista | bmv | 30 d | 223 | 39% | 38% | 39% | 30% | +0.3% |
@@ -150,7 +150,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-06 | binance |
 | ^MXX | sí | 2026-12-04 | yahoo |
 | ^VIX | sí | 2026-12-04 | yahoo |
-| contexto_v42 | sí | 2026-12-06T10:27:56Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-06T11:27:02Z | RISK_OFF |
 | fear_greed | sí | 2026-12-06 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-05 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-05 | wikimedia |
