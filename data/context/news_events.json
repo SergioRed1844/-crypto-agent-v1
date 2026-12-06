@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-06T08:29:32Z",
+ "updated_utc": "2026-12-06T09:26:35Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12313,6 +12313,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-05T12:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "labor_market",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 4,
+   "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
+   "source_url": "https://english.news.cn/20261206/e00701d3ec3b4228a32ed613affa1c4b/c.html",
+   "source_title": "english.news.cn",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-u-s-unexpectedly-sheds-jobs-in-november-xinhua-2026-12-06",
+   "date": "2026-12-06",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "07:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-06T07:30:00Z"
   }
  ]
 }
