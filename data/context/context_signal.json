@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-06T16:22:43Z",
+ "generated_utc": "2026-12-06T17:21:52Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.121,
- "event_risk": 0.03,
+ "bias": 0.117,
+ "event_risk": 0.031,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 54,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33901); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.47% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.45% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "MONETARY_POLICY",
    "status": "proposed",
    "magnitud": 0.115,
-   "riesgo": 0.02,
+   "riesgo": 0.021,
    "ventana": [
     "2026-12-07T18:00:00Z",
     "2026-12-09T02:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MONETARY_POLICY",
    "status": "proposed",
    "magnitud": 0.165,
-   "riesgo": 0.01,
+   "riesgo": 0.011,
    "ventana": [
     "2026-12-08T18:00:00Z",
     "2026-12-10T02:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.374,
+   "aporte": 0.373,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.373,
+   "aporte": 0.365,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.275,
+   "aporte": -0.274,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.239,
+   "aporte": 0.238,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.178,
+   "aporte": 0.177,
    "fuente": "noticia"
   }
  ],
@@ -206,6 +206,6 @@
    "fear_greed": 8
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.47
+  "stablecoins_30d_pct": -4.45
  }
 }
