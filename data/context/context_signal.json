@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T18:11:37Z",
+ "generated_utc": "2026-12-06T18:21:07Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -60,7 +60,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.359,
+   "aporte": 0.358,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Atención puesta en la decisión de tasas de la Fed tras sorpresiva pérdida de empleos en EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.176,
+   "aporte": 0.175,
    "fuente": "noticia"
   }
  ],
