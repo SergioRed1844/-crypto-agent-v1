@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-06T13:25:18Z",
+ "generated_utc": "2026-12-06T13:31:06Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": 0.133,
- "event_risk": 0.026,
+ "event_risk": 0.027,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -51,7 +51,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.397,
+   "aporte": 0.396,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.242,
+   "aporte": 0.241,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.181,
+   "aporte": -0.18,
    "fuente": "noticia"
   }
  ],
