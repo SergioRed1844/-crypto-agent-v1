@@ -1,0 +1,403 @@
+{
+ "generado": "2026-12-06T08:29:53.195548+00:00",
+ "fecha_cdmx": "2026-12-06",
+ "prueba": false,
+ "n_eventos": 3251,
+ "validacion": {
+  "corto": {
+   "n_train": 1855,
+   "n_test": 1396,
+   "tasa_test": 0.415,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1277,
+     "pred": 0.418,
+     "real": 0.421
+    },
+    "0.5-0.6": {
+     "n": 119,
+     "pred": 0.53,
+     "real": 0.353
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1855,
+   "n_test": 1396,
+   "tasa_test": 0.375,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1348,
+     "pred": 0.41,
+     "real": 0.374
+    },
+    "0.5-0.6": {
+     "n": 48,
+     "pred": 0.545,
+     "real": 0.396
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 135,
+    "tasa": 0.504,
+    "prob": 0.502
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 158,
+    "tasa": 0.5,
+    "prob": 0.496
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 61,
+    "tasa": 0.492,
+    "prob": 0.492
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 159,
+    "tasa": 0.484,
+    "prob": 0.485
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 48,
+    "tasa": 0.5,
+    "prob": 0.476
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 134,
+    "tasa": 0.485,
+    "prob": 0.471
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 76,
+    "tasa": 0.526,
+    "prob": 0.514
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 130,
+    "tasa": 0.477,
+    "prob": 0.476
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.471
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 94,
+    "tasa": 0.468,
+    "prob": 0.46
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 157,
+    "tasa": 0.452,
+    "prob": 0.45
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 66,
+    "tasa": 0.455,
+    "prob": 0.447
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "CKBUSDT",
+   "base": "CKB",
+   "nombre": "Nervos Network",
+   "cap_m": 79.2,
+   "precio": 0.001564,
+   "sube_24h": 0.4270072992700731,
+   "vol24_m": 41.27,
+   "vol_vs_30d": 41.8,
+   "top3_horas": 0.34,
+   "compras_agresivas": 0.52,
+   "prev30": -0.04778453518679404,
+   "rsi_1h": 52.8,
+   "pares_usd": {
+    "TRY": 18.76,
+    "USDC": 0.81
+   },
+   "par_no_usdt": 0.32,
+   "libro": {
+    "mid": 0.0015655,
+    "spread": 0.0006389776357826893,
+    "compras_2pct_usd": 97247,
+    "ventas_2pct_usd": 21293
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "35%+ · 8x+ · venía bajando",
+   "p_corto": 0.4851293555589726,
+   "p_largo": 0.40857997585202854,
+   "n_celda": 159,
+   "n_padre": 361,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron noticias ni anuncios oficiales (listados en Binance/Upbit/Coinbase, alianzas, quemas o actualizaciones) en las últimas 72 horas que expliquen el movimiento. Reportes del mercado confirman que la subida ocurrió sin un catalizador específico confirmado, atribuida a flujos de trading especulativo y tracción comunitaria por la narrati",
+    "fuentes": [
+     {
+      "titulo": "pluang.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgfBTx5mMJbAUPtL5sl6H0G1LOMYwjsBbtJQ6nycvQDOu5VtLz1SEeWeZpEwTEJlI7tISlvISZ_BtMtb33FVsIJi4pmlhEk6GFi0RECNdpU5XWRWPcEaA9FOsEYA67zUo8vQkhvK0UZAbX4F5EFZ6_SFvsDHJBTpwOTuPQaIgH913b6ufZ-J-oksI="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaMuqHUkLcWSAP7OJbTZl71fZDZ7NKW-TsLpv9d2nhUwkzMo5uKPQgw8AeofByAAjUPbkqX5sfcwci9D-66VlUbwqZfz05AL7aMIDjdURgVf7ifUIatZR9tyaIJS7diNH52A=="
+     },
+     {
+      "titulo": "reddit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA2ql-RotPPWktueU2qTBF7Pd78u-xKBGxacUk5AGVWv8p3LkZ8iu5nkG_5C5ArNpOGRz4ea4hitl1d4JaPDu6NfXL6NvFX_SH35j-_0Zg3xeTriWIbMILe5rC5oxhfJKemOrJHVBtN-cAbj8OUcbaMqNunGw9dEb1IRHF4FWCJhfl9xIf_w=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "XVGUSDT",
+   "base": "XVG",
+   "nombre": "Verge",
+   "cap_m": 26.3,
+   "precio": 0.001558,
+   "sube_24h": 0.2707993474714516,
+   "vol24_m": 1.87,
+   "vol_vs_30d": 5.08,
+   "top3_horas": 0.71,
+   "compras_agresivas": 0.55,
+   "prev30": -0.4474988733663813,
+   "rsi_1h": 79.9,
+   "pares_usd": {
+    "TRY": 1.97,
+    "ETH": 0.14,
+    "USDC": 0.04,
+    "TUSD": 0.0
+   },
+   "par_no_usdt": 0.54,
+   "libro": {
+    "mid": 0.0015615,
+    "spread": 0.003207184092366866,
+    "compras_2pct_usd": 8846,
+    "ventas_2pct_usd": 3165
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT",
+    "compras agresivas 55%+"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 4-8x · venía bajando",
+   "p_corto": 0.3693149503677608,
+   "p_largo": 0.4755004424522362,
+   "n_celda": 130,
+   "n_padre": 293,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, la subida coincide con la difusión y expectativa en torno a la actualización **Verge Core v27 (VergeQX)**, la cual incorporará criptografía post-cuántica y el mecanismo PQPoS a su red principal. No se encontraron noticias en las últimas 72 horas sobre listados en Binance, Upbit o Coinbase, ni registros de recompras, quemas o hackeos.",
+    "fuentes": [
+     {
+      "titulo": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsdpXqQ7PZM82ToAmFP69hywG-GjiUBcrRA9Z0BxY-VR_QgQeMtjbjzMPcH5teWe7xPh8Vy34jGWoFhMWiWpnv-Vb9Y6eqvWlOgY4LbQrlfTo7DaSC4C0Fv4YkJqwUSAhn6eUT7Po="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo8HzuGk9u7eg83ehe_CGo2dsPwTRBmvxPJPR5y3Uu1Iahxa_WWpiXaiAenrfMtYaSXbtckIsxfXEsn704DYPCqqdhfcfDBKiTHZZtRq1CU7vcXr-wmlQf6wPqAJyeuAwMmcqqTDDh-nzKtg=="
+     },
+     {
+      "titulo": "cryptodiffer.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElTo1LEttQhBDE8KXR7d9YtFYvGr5WwsMWx6JF8uZvEoKYSFu6UfWfHjJYn571ddfoDaPSyizQpnkIEVR8qgqIdPi1dd04ExNF32JtWwkfMzAfAehkyFT9vNSWYofefZg3E91BE4E5IJMp0ZvRhJFmuE3-GdZB_boigfRyv24="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ZKUSDT",
+   "base": "ZK",
+   "nombre": "ZKsync",
+   "cap_m": 70.0,
+   "precio": 0.00606,
+   "sube_24h": 0.18590998043052842,
+   "vol24_m": 10.9,
+   "vol_vs_30d": 8.43,
+   "top3_horas": 0.36,
+   "compras_agresivas": 0.5,
+   "prev30": -0.49455984174085066,
+   "rsi_1h": 55.4,
+   "pares_usd": {
+    "TRY": 4.67,
+    "FDUSD": 0.25,
+    "USDC": 0.18,
+    "BTC": 0.1
+   },
+   "par_no_usdt": 0.32,
+   "libro": {
+    "mid": 0.006070000000000001,
+    "spread": 0.0033003300330032292,
+    "compras_2pct_usd": 90871,
+    "ventas_2pct_usd": 15894
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 8x+ · venía bajando",
+   "p_corto": 0.45989250852214614,
+   "p_largo": 0.3155369007216046,
+   "n_celda": 204,
+   "n_padre": 378,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (listados en Binance, Upbit o Coinbase, alianzas, quemas, hackeos o actualizaciones clave) que justifique la subida. El movimiento responde principalmente a factores técnicos de mercado, rebote tras caídas previas y liquidaciones de posiciones en derivados.",
+    "fuentes": [
+     {
+      "titulo": "bybit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0H3YihOlAyX0UWveTXzzLrA-20id6G7mwng4e0lUfgWgt3zuy5Ity2BeD7aCkqhH148rhuYSdvgmWMbEqonUP4j9vF1ZrzygF7Pk69nrmoSSQyKTJT5X_nk7y6Q=="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnYtuaOtrYXDRoReiYQ2i1MRHUFNazsliq8s7_oLq8D7R86_WbSts-U9vWNkApmXGqAv1_UhWw1vx8HubMjetBv2XZla3MMOp3YxLufNBYjOH1RzYFwJQRYHIr1nLG6LZ9VCDgAqCscsoIADtZ"
+     },
+     {
+      "titulo": "coinglass.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr1ESu-taTsKr5Uh9Dbva4mbFYcXciNEvdFRhIufjYVqOmb5xLhkVAWY_zqgTbNzbqfG8ybU9KqaI7yrl6POwaIh4aTIcFzNgvLGLO0Ac9DNUGZpbEi2TNshebxUw="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ACTUSDT",
+   "base": "ACT",
+   "nombre": "Act I The AI Prophecy",
+   "cap_m": 9.9,
+   "precio": 0.01043,
+   "sube_24h": 0.15631929046563187,
+   "vol24_m": 3.43,
+   "vol_vs_30d": 2.13,
+   "top3_horas": 0.27,
+   "compras_agresivas": 0.44,
+   "prev30": 0.006696428571428603,
+   "rsi_1h": 68.1,
+   "pares_usd": {
+    "TRY": 3.33,
+    "EUR": 0.39,
+    "FDUSD": 0.38,
+    "USDC": 0.03
+   },
+   "par_no_usdt": 0.55,
+   "libro": {
+    "mid": 0.010425,
+    "spread": 0.0009596928982724684,
+    "compras_2pct_usd": 17006,
+    "ventas_2pct_usd": 13336
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · 0-50%",
+   "p_corto": 0.33748541308318336,
+   "p_largo": 0.4317825414652382,
+   "n_celda": 361,
+   "n_padre": 936,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como nuevos listados en Binance, Coinbase o Upbit, alianzas, quemas o hackeos) que justifique el aumento de ACT. La subida del 16% parece estar impulsada únicamente por volatilidad o especulación técnica del mercado.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHADogBEbHZdTyw70waLbhtwzwonRIv1pYc81wz9uRaRZObX7fdZQT1vsuHr35XfF5wCNzNRza7OdWvQnjslS8Xceb9VFQd_4OqnDQ6tnQUSRJINdZY9xYGn8DRaqqwS4vfjk-YLLLDoW5ZTipvxCPTfKTwVIddMocv0fjc"
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZAND-KiRpEVuZl9hQf0iHRRL-YuewGAFohuaUeYWGKax6UnrBOMIZJXnKMOhhyY3ZAxgix6QijenAiZ5DHXRScFCsQpTjvl71oXZLai_cDVl878H_-tM1Lg6j0HwLE3g8Sf1BgCBmBVt8Pd6YXKNzSw=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "PROMUSDT",
+   "base": "PROM",
+   "nombre": "Prom",
+   "cap_m": 81.8,
+   "precio": 4.492,
+   "sube_24h": 0.20042757883484774,
+   "vol24_m": 2.84,
+   "vol_vs_30d": 0.64,
+   "top3_horas": 0.38,
+   "compras_agresivas": 0.51,
+   "prev30": -0.32344964744169225,
+   "rsi_1h": 77.1,
+   "pares_usd": {
+    "BTC": 0.0
+   },
+   "par_no_usdt": 0.0,
+   "libro": {
+    "mid": 4.496,
+    "spread": 0.001335410638771295,
+    "compras_2pct_usd": 22269,
+    "ventas_2pct_usd": 27350
+   },
+   "concentracion": [],
+   "patron_dodo": false,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.41770191508894244,
+   "p_largo": 0.40003909954724587,
+   "n_celda": 91,
+   "n_padre": 244,
+   "senal": null
+  }
+ ],
+ "btc": {
+  "precio": 43948.43,
+  "r24": -0.02458,
+  "r7": -0.26697723260719086
+ }
+}
