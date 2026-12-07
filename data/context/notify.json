@@ -1,0 +1,10 @@
+{
+ "title": "[CryptoAgent contexto] RISK_OFF — 2026-12-07T02:14:40Z",
+ "body": "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30656); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/4c1f7c4f1a2dcff0a5933e0d1356cc5f534dbcda61fe2279dd5a48dc8ccb7766\n\nAlerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30870); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/315217ac7396d3c18fbb9f0ab0b5eee13350921db7c9fd7330f5a6a807a446be\n\nAlerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33280); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/a8c56d4b8d32099a46320e4556083d312ab67fd908a04b01a265065f3b5c0f5e\n\nAlerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31526); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/cd727c23dc1a296edd3523d02eefbd644fac3cbe9ca1584388d545ee91d2b3ff\n\nModo PAPEL: ninguna orden real.",
+ "messages": [
+  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30656); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/4c1f7c4f1a2dcff0a5933e0d1356cc5f534dbcda61fe2279dd5a48dc8ccb7766",
+  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30870); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/315217ac7396d3c18fbb9f0ab0b5eee13350921db7c9fd7330f5a6a807a446be",
+  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33280); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/a8c56d4b8d32099a46320e4556083d312ab67fd908a04b01a265065f3b5c0f5e",
+  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31526); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/cd727c23dc1a296edd3523d02eefbd644fac3cbe9ca1584388d545ee91d2b3ff"
+ ]
+}
