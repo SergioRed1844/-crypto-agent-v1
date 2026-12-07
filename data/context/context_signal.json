@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-07T00:35:54Z",
+ "generated_utc": "2026-12-07T01:15:09Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.09,
- "event_risk": 0.093,
+ "bias": 0.088,
+ "event_risk": 0.095,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 53,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30944); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -4.45% en 30 días (liquidez saliendo)"
+  "Stablecoins -4.01% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.615,
-   "riesgo": 0.05,
+   "riesgo": 0.051,
    "ventana": [
     "2026-12-09T13:00:00Z",
     "2026-12-09T21:00:00Z"
@@ -79,7 +79,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.365,
+   "aporte": 0.364,
    "fuente": "noticia"
   },
   {
@@ -88,7 +88,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.314,
+   "aporte": 0.31,
    "fuente": "noticia"
   },
   {
@@ -115,7 +115,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.231,
+   "aporte": 0.23,
    "fuente": "noticia"
   },
   {
@@ -124,7 +124,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.18,
+   "aporte": -0.179,
    "fuente": "noticia"
   },
   {
@@ -234,6 +234,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -4.45
+  "stablecoins_30d_pct": -4.01
  }
 }
