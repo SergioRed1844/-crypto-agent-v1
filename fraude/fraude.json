@@ -1,10 +1,72 @@
 {
- "generado": "2026-12-07T15:07:10.387753+00:00",
+ "generado": "2026-12-07T15:10:15.264047+00:00",
  "muestras": {
   "A_debilidad": 0,
   "B_tone_at_top": 0,
   "C_investigacion": 0,
   "C2_comite_especial": 0
  },
- "tasas": {}
+ "tasas": {},
+ "diagnostico": [
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22tone+at+the+top%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22tone+at+the+top%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22tone+at+the+top%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22tone+at+the+top%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22independent+investigation%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22independent+investigation%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22independent+investigation%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  },
+  {
+   "url": "https://efts.sec.gov/LATEST/search-index?q=%22material+weakness%22+%22independent+investigation%22&dateRange=custom&startdt=2001-01-01&enddt=2024-12-31&from=0&forms=NT+10-Q%2CNT+10-K",
+   "status": 403,
+   "cuerpo": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclar"
+  }
+ ]
 }
