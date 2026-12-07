@@ -37,6 +37,7 @@ CONSULTAS = {
     "C2_comite_especial": '"material weakness" "special committee"',
 }
 _ultimo = [0.0]
+_diag: list = []
 
 
 def get(url: str, params: dict | None = None, tries: int = 4):
@@ -49,11 +50,15 @@ def get(url: str, params: dict | None = None, tries: int = 4):
             r = requests.get(url, params=params, headers=UA, timeout=30)
             if r.status_code == 200:
                 return r.json()
+            if len(_diag) < 12:
+                _diag.append({"url": r.url[:200], "status": r.status_code, "cuerpo": r.text[:300]})
             if r.status_code in (403, 429, 503):
                 time.sleep(2 * (i + 1))
                 continue
             return None
-        except (requests.RequestException, ValueError):
+        except (requests.RequestException, ValueError) as e:
+            if len(_diag) < 12:
+                _diag.append({"url": url[:200], "error": f"{type(e).__name__}: {str(e)[:200]}"})
             time.sleep(2 * (i + 1))
     return None
 
@@ -161,7 +166,7 @@ def main(out_dir: str) -> None:
     for clave, q in CONSULTAS.items():
         hits = buscar(q)
         res["muestras"][clave] = len(hits)
-        print(clave, len(hits), flush=True)
+        print(clave, len(hits), _diag[-1:] if _diag else "", flush=True)
         for h in hits:
             if not h["cik"] or not h["fecha"]:
                 continue
@@ -201,6 +206,7 @@ def main(out_dir: str) -> None:
         res["tasas"]["B_o_C"] = {"todas": tasas(bc), "grandes_700M": tasas(bc[bc.grande == True]),  # noqa: E712
                                  "mega_10mil_M": tasas(bc[bc.mega == True])}  # noqa: E712
         res["casos_grandes_B_C"] = bc[bc.grande == True].sort_values("flotante", ascending=False).head(60).to_dict("records")  # noqa: E712
+    res["diagnostico"] = _diag
     (out / "fraude.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str))
     print(json.dumps(res["tasas"], default=str)[:3000])
 
