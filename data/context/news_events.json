@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-07T11:06:53Z",
+ "updated_utc": "2026-12-07T12:05:59Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12334,6 +12334,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-06T07:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "FED_PRESSURE",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Trump exige recortes de tasas a la Reserva Federal",
+   "source_url": "https://seekingalpha.com/news/4679883-am-markets-need-to-know-trump-demands-fed-rate-cuts-blue-origin-raises-10b-and-more",
+   "source_title": "seekingalpha.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-am-markets-need-to-know-trump-demands-fed-rate-cut-2026-12-07",
+   "date": "2026-12-07",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "11:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-07T11:45:00Z"
   }
  ]
 }
