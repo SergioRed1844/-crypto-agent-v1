@@ -1,0 +1,632 @@
+{
+ "generado": "2026-12-07T08:09:35.099772+00:00",
+ "fecha_cdmx": "2026-12-07",
+ "prueba": false,
+ "n_eventos": 3321,
+ "validacion": {
+  "corto": {
+   "n_train": 1900,
+   "n_test": 1421,
+   "tasa_test": 0.416,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1303,
+     "pred": 0.416,
+     "real": 0.421
+    },
+    "0.5-0.6": {
+     "n": 118,
+     "pred": 0.538,
+     "real": 0.364
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1900,
+   "n_test": 1421,
+   "tasa_test": 0.371,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1361,
+     "pred": 0.409,
+     "real": 0.37
+    },
+    "0.5-0.6": {
+     "n": 60,
+     "pred": 0.536,
+     "real": 0.383
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 141,
+    "tasa": 0.496,
+    "prob": 0.495
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 167,
+    "tasa": 0.491,
+    "prob": 0.488
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 60,
+    "tasa": 0.483,
+    "prob": 0.485
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 160,
+    "tasa": 0.481,
+    "prob": 0.482
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 50,
+    "tasa": 0.5,
+    "prob": 0.478
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 134,
+    "tasa": 0.493,
+    "prob": 0.477
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 77,
+    "tasa": 0.519,
+    "prob": 0.506
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.489,
+    "prob": 0.469
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 131,
+    "tasa": 0.466,
+    "prob": 0.464
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 64,
+    "tasa": 0.469,
+    "prob": 0.459
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 92,
+    "tasa": 0.457,
+    "prob": 0.449
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 163,
+    "tasa": 0.442,
+    "prob": 0.44
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "SAPIENUSDT",
+   "base": "SAPIEN",
+   "nombre": "Sapien",
+   "cap_m": 9.1,
+   "precio": 0.03631,
+   "sube_24h": 0.4150428682774747,
+   "vol24_m": 2.91,
+   "vol_vs_30d": 4.79,
+   "top3_horas": 0.97,
+   "compras_agresivas": 0.5,
+   "prev30": -0.4758986928104575,
+   "rsi_1h": 93.7,
+   "pares_usd": {
+    "TRY": 1.33,
+    "USDC": 0.09
+   },
+   "par_no_usdt": 0.33,
+   "libro": {
+    "mid": 0.036305000000000004,
+    "spread": 0.001378169790518191,
+    "compras_2pct_usd": 16017,
+    "ventas_2pct_usd": 5105
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "35%+ · 4-8x · venía bajando",
+   "p_corto": 0.4178310862095813,
+   "p_largo": 0.49720274753311955,
+   "n_celda": 26,
+   "n_padre": 71,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, la subida se debe a que el exchange surcoreano Upbit anunció el listado de Sapien (SAPIEN) para operaciones al contado en sus mercados de BTC y USDT (a través de la red Base). El anuncio impulsó inmediatamente una fuerte alza en su precio y en el volumen de negociación.",
+    "fuentes": [
+     {
+      "titulo": "bloomingbit.io",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG4_jLW9iaTAqn5cxjzxw5T6CFrOGZGKB32VtzDqDINE0LdolhhWW7G8ioZhbcVP5Z9Tk8jCq-F3X-cEgEJ2HUL7gvMXPJf_BwpJaGyYMhGASZtMYqA0dWkngvii__Cak="
+     },
+     {
+      "titulo": "pluang.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG02Lt99DsxjD8mDf7_3ORCpmK_vr5hCHcn7z2gMtcR5qnlgVEtST4-WV-uh4MAoM6IAfxBHS-OKimeuN9IEHZFkHqS2SdU7Z-6bPpimJBtTGuD39YZiGa7XwbyUWdMz9JBIU3uLXQyCEI0tfx6ckqk5ggWnf7Jnwd2PJv_3cfC03cZCv3E3ROLz0f6ZcvtUwg_Nst8GQWglgXEJVo="
+     },
+     {
+      "titulo": "pluang.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMudbaDhAL2UzmMjr_-QHv1WZ7mcZKScQ5J0Xq3VzFMqIN63ZOR90SHpAxcfBRx68XzPJbajuTEYNUM4nJOBf9TLEXsFcHXgOVYbAsphRWOkvRVEA_Muo-azOZnWGC4YCVDdFGH2QE8Q1BD6d7FoNxEBrwjOr4m6QLBi-0mcbbeAHhk02ZJLjDYD04"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "GUSDT",
+   "base": "G",
+   "nombre": "Gravity (by Galxe)",
+   "cap_m": 19.4,
+   "precio": 0.00267,
+   "sube_24h": 0.27751196172248815,
+   "vol24_m": 3.58,
+   "vol_vs_30d": 12.86,
+   "top3_horas": 0.95,
+   "compras_agresivas": 0.55,
+   "prev30": -0.3301282051282052,
+   "rsi_1h": 79.6,
+   "pares_usd": {
+    "TRY": 1.54
+   },
+   "par_no_usdt": 0.3,
+   "libro": {
+    "mid": 0.0026750000000000003,
+    "spread": 0.0037453183520599342,
+    "compras_2pct_usd": 38502,
+    "ventas_2pct_usd": 18043
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "compras agresivas 55%+"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.4884500185464959,
+   "p_largo": 0.39309918912126557,
+   "n_celda": 167,
+   "n_padre": 377,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como listados en Binance, Upbit o Coinbase, alianzas, quemas o hackeos) que justifique la subida. El movimiento parece responder a volatilidad técnica y especulación tras el cierre de campañas de Galxe el 5 de diciembre dentro de su transición a Gravity L1.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqoP6DgXDzdVz_8h0qhggAPHmi498F_eHZL30BGlUsV4XiX0VF4QC7yxOYHjfrCEuLSoWIJyOJdEQ-hQcxd2GK0dUBegjjqGcYBRfpQXV7dIuXBoW77GsrqW_ulCq8W4tAiYL53HSqUlKHLecyFe7oAkrwnQ=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "MUBARAKUSDT",
+   "base": "MUBARAK",
+   "nombre": "Mubarak",
+   "cap_m": 28.2,
+   "precio": 0.02769,
+   "sube_24h": 0.2546443135478025,
+   "vol24_m": 5.98,
+   "vol_vs_30d": 3.51,
+   "top3_horas": 0.32,
+   "compras_agresivas": 0.5,
+   "prev30": -0.4671656204732013,
+   "rsi_1h": 73.4,
+   "pares_usd": {
+    "TRY": 5.96,
+    "USDC": 0.09
+   },
+   "par_no_usdt": 0.5,
+   "libro": {
+    "mid": 0.027705,
+    "spread": 0.0010834236186350044,
+    "compras_2pct_usd": 28716,
+    "ventas_2pct_usd": 24573
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.4183743150038666,
+   "p_largo": 0.3993410695186199,
+   "n_celda": 91,
+   "n_padre": 244,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia en las últimas 72 horas sobre listados en exchanges (Binance, Upbit, Coinbase), alianzas, quemas, recompras ni actualizaciones que justifique la subida de MUBARAK. El movimiento alcista parece deberse a la volatilidad especulativa habitual del mercado y al volumen de negociación propio de las memecoins.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP0um_yAb0HZ2aCjPR1AjkWSwQtRpQA-LcJJSpez7Brk3XzYbOUDu5SQdhaep2zvT1Vtzm_UqD9mf-p2gY9rA5bDuGW7sd39UEzjtB-GSSboZCRKMGF5wgiftKR0259FgYtO0UXhfKD977z-aVrw=="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIqu6OzD9sWuaJcFK46T8YwvNL-e1kDPEZqP7ZDxAniXijgrL-6lPZ5IDnSA2Yh-JjCPwZ_B3rlklFNtHgzAtG8llhmzt9UzUgrWrwV7bExUionKyLNsLAW6eYaS3hn3LcN9y_lhiZNTwXuLMctA=="
+     },
+     {
+      "titulo": "gate.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNZ9KrqASGTGQv5_JLn3gFdVBbYVuxBDBgOLbGmb6xHaU4BAmUcs7sg6oiVK5vg-B85ZpEI09aHaGey2XpSu0P9peeXQMjNKmVUmbcyqDBWP6acoVzplYFtR3CvkF3NaJhhwWa6S7gRs36maWDqsSF52Cjh48U6wj3HhuC_qfPkkmWuXWzz1UzhJ0vhN1nAYdRW9QM9Useqyh6fsZGBxUNYYsB5mz325VCtWLXIBbTd6wwEosbU5FLPg=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ESPUSDT",
+   "base": "ESP",
+   "nombre": "Espresso",
+   "cap_m": 77.7,
+   "precio": 0.105,
+   "sube_24h": 0.24806846547010575,
+   "vol24_m": 9.89,
+   "vol_vs_30d": 16.57,
+   "top3_horas": 0.3,
+   "compras_agresivas": 0.53,
+   "prev30": 0.08470861268695185,
+   "rsi_1h": 64.9,
+   "pares_usd": {
+    "TRY": 3.3,
+    "USDC": 0.27
+   },
+   "par_no_usdt": 0.27,
+   "libro": {
+    "mid": 0.10502500000000001,
+    "spread": 0.0002856870774210485,
+    "compras_2pct_usd": 127180,
+    "ventas_2pct_usd": 126677
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · 0-50%",
+   "p_corto": 0.4554106746895887,
+   "p_largo": 0.4399428872441348,
+   "n_celda": 163,
+   "n_padre": 377,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, la subida coincide con la presentación y prueba en *mainnet* de su protocolo **PQSB** (*Practical Quantum Safe Bitcoin*), que permite realizar transacciones resistentes a la computación cuántica en Bitcoin sin alterar sus reglas ni requerir un *hard fork*. Asimismo, en las últimas 48-72 horas diversos *pools* de minería comenzaron a validar con",
+    "fuentes": [
+     {
+      "titulo": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK0Zu5l2iwvKg1hc_XhxGF7rzGVGNZrikafVpHXGBDga8JLC-l9FxxmkIsi7EKg-aUdZUy0qBB5wTfHTxsgOWOl2UNgLKDcPxVG8RFtfTYSeIKy7d4DBYJaQ-eU2V6NXTgm6nDECxuicI81BxL2MNaXTNi1kVXZf-a_fgCngEn3ItOF80jl-Wlj-Bh30k9LzjHzqvZPRmq5Xsi_YX2szV5swhTam84U9SOjAihElFosQtvPUrru3Zo4Nfd2Hsu4uOcgxJ4RKO4o-FrTUYexill"
+     },
+     {
+      "titulo": "biggo.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyyHX54C4ZeX-VmEcKFiJeFCov3vKFyApWbr1ZAFnHNP29hH8xuLYG7U8p8coGTzdiresuw95JW250CkEsVsLoqahc0-3sy29ANz7Oh8NI5b_jGepgypFxsQq35JZj5AgECF0G7dTXzU5gF6agXuYjVULUZgEIilEc"
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt1IBRjYaq36gmX-SiocjJtNunbfa9GaItOrYo2VJ9_IkQdghfWDdbnPP7o3bfWHqWVqx1GBQlSLly_ViJ-4j0xsDadIE_6y6N1e94fYJuAP5hEA-0l9PajhWcsyL1nRP3462bgjM8SZEk06rQlFM="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ERAUSDT",
+   "base": "ERA",
+   "nombre": "Caldera",
+   "cap_m": 8.7,
+   "precio": 0.0499,
+   "sube_24h": 0.2170731707317073,
+   "vol24_m": 7.5,
+   "vol_vs_30d": 2.42,
+   "top3_horas": 0.53,
+   "compras_agresivas": 0.51,
+   "prev30": -0.45333333333333325,
+   "rsi_1h": 53.7,
+   "pares_usd": {
+    "TRY": 5.95,
+    "USDC": 0.52,
+    "FDUSD": 0.04
+   },
+   "par_no_usdt": 0.46,
+   "libro": {
+    "mid": 0.04985,
+    "spread": 0.002008032128514081,
+    "compras_2pct_usd": 27744,
+    "ventas_2pct_usd": 12774
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.4183743150038666,
+   "p_largo": 0.3993410695186199,
+   "n_celda": 91,
+   "n_padre": 244,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como nuevos listados en Binance, Upbit o Coinbase, alianzas, quemas o desbloqueos) que explique la subida. El único reporte reciente vinculado al proyecto fue su asistencia técnica tras un exploit en ApeChain el 3 de diciembre, por lo que el incremento parece responder a pura volatil",
+    "fuentes": [
+     {
+      "titulo": "tokenomist.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgxK-s0QSqh-liJpGRsuRYFyXyVNkFcshE0HrEdKCIpPHiFigXtAL5yEFj0PYrH0fOuDWeywHx06D7CXQ12QEqVzrAaf-zy_MNZEnQIJpvEiRB4w=="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWqt3YShZ_zkGNXTwt71X2pSOD8RDBhBxzNJeB_37UhWiXR9l6LSRHF-dq1DZUBT3IprdfIuV6j6UnfQ8n1FOyG0rVybEi6v0Bg8cjGqaLfPcFhQaAZls0ziiha_C2nxkuP6qus6rVzFyh4w=="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELpDF-cFotvdB5MhX6_gDG1gihE0w51LQ0HGoo5uCvXxaA_Opphb422b9u9sqC1JbCmvQTuxWoWd8BzfK-WGC1_Pmr92c2Jx3yr91Wb1wHUGb9SxurMm9TFJnPxV7k8jjhzHwNoSqDkpwOYTc95Q=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ZKPUSDT",
+   "base": "ZKP",
+   "nombre": "zkPass",
+   "cap_m": 4.7,
+   "precio": 0.0238,
+   "sube_24h": 0.17821782178217838,
+   "vol24_m": 1.24,
+   "vol_vs_30d": 1.94,
+   "top3_horas": 0.79,
+   "compras_agresivas": 0.51,
+   "prev30": -0.4627659574468086,
+   "rsi_1h": 75.6,
+   "pares_usd": {
+    "TRY": 0.33,
+    "USDC": 0.05
+   },
+   "par_no_usdt": 0.24,
+   "libro": {
+    "mid": 0.02375,
+    "spread": 0.0042194092827005925,
+    "compras_2pct_usd": 20621,
+    "ventas_2pct_usd": 13383
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3728717923698841,
+   "p_largo": 0.32928283276483833,
+   "n_celda": 440,
+   "n_padre": 957,
+   "senal": null
+  },
+  {
+   "sym": "AUSDT",
+   "base": "A",
+   "nombre": "Vaulta",
+   "cap_m": 97.7,
+   "precio": 0.0574,
+   "sube_24h": 0.17382413087934556,
+   "vol24_m": 2.48,
+   "vol_vs_30d": 6.68,
+   "top3_horas": 0.91,
+   "compras_agresivas": 0.5,
+   "prev30": -0.39852398523985244,
+   "rsi_1h": 76.7,
+   "pares_usd": {
+    "TRY": 0.38,
+    "ETH": 0.26,
+    "USDC": 0.22,
+    "BTC": 0.19
+   },
+   "par_no_usdt": 0.33,
+   "libro": {
+    "mid": 0.0574,
+    "spread": 0.003490401396160747,
+    "compras_2pct_usd": 22460,
+    "ventas_2pct_usd": 18084
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.3549686504688488,
+   "p_largo": 0.4192704689966239,
+   "n_celda": 289,
+   "n_padre": 590,
+   "senal": null
+  },
+  {
+   "sym": "METUSDT",
+   "base": "MET",
+   "nombre": "Meteora",
+   "cap_m": 91.5,
+   "precio": 0.1608,
+   "sube_24h": 0.17115804806991974,
+   "vol24_m": 3.44,
+   "vol_vs_30d": 2.54,
+   "top3_horas": 0.65,
+   "compras_agresivas": 0.5,
+   "prev30": -0.49927060539752,
+   "rsi_1h": 65.2,
+   "pares_usd": {
+    "TRY": 1.29,
+    "USDC": 0.27
+   },
+   "par_no_usdt": 0.31,
+   "libro": {
+    "mid": 0.16075,
+    "spread": 0.000622277535780924,
+    "compras_2pct_usd": 92473,
+    "ventas_2pct_usd": 80130
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3728717923698841,
+   "p_largo": 0.32928283276483833,
+   "n_celda": 440,
+   "n_padre": 957,
+   "senal": null
+  },
+  {
+   "sym": "OPGUSDT",
+   "base": "OPG",
+   "nombre": "OpenGradient",
+   "cap_m": 31.2,
+   "precio": 0.1252,
+   "sube_24h": 0.15711645101663585,
+   "vol24_m": 1.46,
+   "vol_vs_30d": 0.74,
+   "top3_horas": 0.46,
+   "compras_agresivas": 0.48,
+   "prev30": -0.08537616229923917,
+   "rsi_1h": 60.3,
+   "pares_usd": {
+    "TRY": 0.56,
+    "USDC": 0.12
+   },
+   "par_no_usdt": 0.32,
+   "libro": {
+    "mid": 0.1251,
+    "spread": 0.0016000000000000458,
+    "compras_2pct_usd": 12533,
+    "ventas_2pct_usd": 12873
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3728717923698841,
+   "p_largo": 0.32928283276483833,
+   "n_celda": 440,
+   "n_padre": 957,
+   "senal": null
+  },
+  {
+   "sym": "WOOUSDT",
+   "base": "WOO",
+   "nombre": "WOO",
+   "cap_m": 15.3,
+   "precio": 0.00831,
+   "sube_24h": 0.14462809917355357,
+   "vol24_m": 3.78,
+   "vol_vs_30d": 34.89,
+   "top3_horas": 0.51,
+   "compras_agresivas": 0.46,
+   "prev30": -0.4014839241549877,
+   "rsi_1h": 54.3,
+   "pares_usd": {
+    "BTC": 0.29
+   },
+   "par_no_usdt": 0.07,
+   "libro": {
+    "mid": 0.00831,
+    "spread": 0.00240963855421672,
+    "compras_2pct_usd": 20313,
+    "ventas_2pct_usd": 13531
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 8x+ · venía bajando",
+   "p_corto": 0.4600443936655847,
+   "p_largo": 0.3155897697181371,
+   "n_celda": 213,
+   "n_padre": 390,
+   "senal": null
+  },
+  {
+   "sym": "ACEUSDT",
+   "base": "ACE",
+   "nombre": "Fusionist",
+   "cap_m": 8.7,
+   "precio": 0.0729,
+   "sube_24h": 0.14084507042253525,
+   "vol24_m": 2.14,
+   "vol_vs_30d": 1.03,
+   "top3_horas": 0.55,
+   "compras_agresivas": 0.49,
+   "prev30": -0.5118411000763942,
+   "rsi_1h": 55.2,
+   "pares_usd": {
+    "TRY": 3.86,
+    "BTC": 0.15,
+    "USDC": 0.07,
+    "FDUSD": 0.0
+   },
+   "par_no_usdt": 0.65,
+   "libro": {
+    "mid": 0.07285,
+    "spread": 0.0013736263736263687,
+    "compras_2pct_usd": 18920,
+    "ventas_2pct_usd": 6328
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3728717923698841,
+   "p_largo": 0.32928283276483833,
+   "n_celda": 440,
+   "n_padre": 957,
+   "senal": null
+  }
+ ],
+ "btc": {
+  "precio": 48103.26,
+  "r24": 0.09462,
+  "r7": -0.19289108573399394
+ }
+}
