@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-07T05:11:46Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-07T05:15:34Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo +0.07 · riesgo de evento 0.11 · tamaño ×0.0 · VETO a compras
 
@@ -17,7 +17,7 @@ Actualizado 2026-12-07T05:11:46Z UTC. Se recalcula cada hora; el calendario y lo
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.360 |
-| EE. UU. pierde empleos inesperadamente en noviembre | 2026-12-06 | pro | +0.286 |
+| EE. UU. pierde empleos inesperadamente en noviembre | 2026-12-06 | pro | +0.285 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.264 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.253 |
 | Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.226 |
@@ -32,15 +32,12 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-07T05:11:46Z",
+ "inicio": "2026-12-07T05:15:34Z",
  "onchain": {
-  "scanned": [
-   979113,
-   979116
-  ],
-  "calls": 106,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
-  "nuevas": 3
+  "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
