@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T09:01:16Z",
+ "generated_utc": "2026-12-07T09:11:56Z",
  "fear_greed": {
   "value": 6,
   "label": "Extreme Fear",
@@ -7,7 +7,7 @@
   "avg_30d": 14.4
  },
  "stablecoins": {
-  "total_usd": 278574509637,
+  "total_usd": 278582622756,
   "chg_7d_pct": -0.65,
   "chg_30d_pct": -4.0
  },
@@ -18,19 +18,19 @@
   "fr-presidential-r1-2027": {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "outcomes": {
-    "Yes": 0.356,
-    "No": 0.644
+    "Yes": 0.354,
+    "No": 0.646
    },
-   "volume": 10608856.240654001,
+   "volume": 10608858.390654001,
    "slug": "next-french-presidential-election"
   },
   "fr-presidential-r2-2027": {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "outcomes": {
-    "Yes": 0.356,
-    "No": 0.644
+    "Yes": 0.354,
+    "No": 0.646
    },
-   "volume": 10608856.240654001,
+   "volume": 10608858.390654001,
    "slug": "next-french-presidential-election"
   },
   "us-primaries-2028": {
@@ -39,7 +39,7 @@
     "Yes": 0.0005,
     "No": 0.9995
    },
-   "volume": 54806192.517758,
+   "volume": 54806192.517758004,
    "slug": "democratic-presidential-nominee-2028"
   },
   "us-presidential-2028": {

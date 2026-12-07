@@ -1,9 +1,7 @@
 {
- "title": "[CryptoAgent contexto] RISK_OFF — 2026-12-07T08:56:43Z",
- "body": "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30865); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/e6b70b532da25c69fddc5e03cb7b314f4d85435442bc8722ea7337fc3681f107\n\nAlerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31954); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/1fefb8c69c948891477c4c27009c2b31c38a13d2a783c0a2e18368ec58d95528\n\nAlerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30559); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/65d92b179833d2fac296525a760bec9fddce4d346d86b1dc67924bfdd1e5fe11\n\nModo PAPEL: ninguna orden real.",
+ "title": "[CryptoAgent contexto] RISK_OFF — 2026-12-07T09:08:28Z",
+ "body": "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32548); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/192b46e361ce59dd5b0b377114fc965e33f1a8c5ad61ef7f73f1393735672fe4\n\nModo PAPEL: ninguna orden real.",
  "messages": [
-  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30865); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/e6b70b532da25c69fddc5e03cb7b314f4d85435442bc8722ea7337fc3681f107",
-  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31954); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/1fefb8c69c948891477c4c27009c2b31c38a13d2a783c0a2e18368ec58d95528",
-  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30559); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/65d92b179833d2fac296525a760bec9fddce4d346d86b1dc67924bfdd1e5fe11"
+  "Alerta on-chain ALTA: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32548); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende. https://mempool.space/tx/192b46e361ce59dd5b0b377114fc965e33f1a8c5ad61ef7f73f1393735672fe4"
  ]
 }
