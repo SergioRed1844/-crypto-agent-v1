@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-07T22:57:02Z",
+ "generated_utc": "2026-12-07T23:14:37Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.064,
- "event_risk": 0.24,
+ "bias": 0.063,
+ "event_risk": 0.242,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 52,
@@ -22,7 +22,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.615,
-   "riesgo": 0.126,
+   "riesgo": 0.127,
    "ventana": [
     "2026-12-09T13:00:00Z",
     "2026-12-09T21:00:00Z"
@@ -50,7 +50,7 @@
    "category": "MONETARY_POLICY",
    "status": "proposed",
    "magnitud": 0.165,
-   "riesgo": 0.037,
+   "riesgo": 0.038,
    "ventana": [
     "2026-12-08T18:00:00Z",
     "2026-12-10T02:00:00Z"
@@ -64,7 +64,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.032,
+   "riesgo": 0.033,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -111,7 +111,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.24,
+   "aporte": 0.239,
    "fuente": "noticia"
   },
   {
@@ -129,7 +129,7 @@
    "title_es": "Trump exige recortes de tasas a la Reserva Federal",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.205,
+   "aporte": 0.204,
    "fuente": "noticia"
   },
   {
@@ -138,7 +138,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.197,
+   "aporte": 0.196,
    "fuente": "noticia"
   },
   {
