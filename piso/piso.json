@@ -1,94 +1,94 @@
 {
- "generado": "2026-12-04T14:29:20.884053+00:00",
+ "generado": "2026-12-07T14:37:42.183335+00:00",
  "hoy": {
   "BTC-USD": {
-   "precio": 51837.86,
-   "min_hoy": 50100.0,
-   "max_hoy": 53637.54,
-   "vs_ayer": -0.019209825864716534,
-   "vs_7d": -0.13492693135034728,
-   "mayer": 0.729,
-   "rsi_diario": 17.0,
-   "rsi_sem_cerrado": 34.5,
+   "precio": 46391.7,
+   "min_hoy": 45867.57,
+   "max_hoy": 48766.96,
+   "vs_ayer": -0.0007977817188232761,
+   "vs_7d": -0.2217823835031293,
+   "mayer": 0.657,
+   "rsi_diario": 22.4,
+   "rsi_sem_cerrado": 26.3,
    "rsi_sem_previos": [
-    54.6,
     52.3,
     47.9,
     38.6,
-    35.4
+    35.4,
+    34.5
    ],
-   "rsi_sem_en_curso": 29.0,
-   "cierre_semana": 60013.02,
-   "semana": "2026-11-23",
-   "sma200s": 68357.04854999999,
-   "min_30d": 50100.0,
-   "fecha_min_30d": "2026-12-04",
-   "vol20": 0.554,
-   "volumen_7d_vs_30d": 1.53,
+   "rsi_sem_en_curso": 26.3,
+   "cierre_semana": 46428.74,
+   "semana": "2026-11-30",
+   "sma200s": 68474.52769999999,
+   "min_30d": 40832.87,
+   "fecha_min_30d": "2026-12-05",
+   "vol20": 0.908,
+   "volumen_7d_vs_30d": 2.58,
    "ult_48h": {
-    "min": 50100.0,
-    "max": 60199.28,
-    "hora_min_utc": "2026-12-04 08:00:00"
+    "min": 41987.84,
+    "max": 48766.96,
+    "hora_min_utc": "2026-12-05 15:00:00"
    }
   },
   "ETH-USD": {
-   "precio": 1588.33,
-   "min_hoy": 1534.68,
-   "max_hoy": 1627.41,
-   "vs_ayer": -0.01618497825898446,
-   "vs_7d": -0.04460204032529724,
-   "mayer": 0.761,
-   "rsi_diario": 24.8,
-   "rsi_sem_cerrado": 33.4,
+   "precio": 1447.53,
+   "min_hoy": 1416.83,
+   "max_hoy": 1518.35,
+   "vs_ayer": 0.010873208748847674,
+   "vs_7d": -0.13086839308551834,
+   "mayer": 0.697,
+   "rsi_diario": 29.3,
+   "rsi_sem_cerrado": 29.3,
    "rsi_sem_previos": [
-    50.4,
     48.7,
     44.2,
     37.1,
-    34.8
+    34.8,
+    33.4
    ],
-   "rsi_sem_en_curso": 32.0,
-   "cierre_semana": 1656.21,
-   "semana": "2026-11-23",
-   "sma200s": 2559.9575,
-   "min_30d": 1480.0,
-   "fecha_min_30d": "2026-12-03",
-   "vol20": 0.471,
-   "volumen_7d_vs_30d": 1.15,
+   "rsi_sem_en_curso": 29.9,
+   "cierre_semana": 1431.96,
+   "semana": "2026-11-30",
+   "sma200s": 2558.9722,
+   "min_30d": 1243.2,
+   "fecha_min_30d": "2026-12-05",
+   "vol20": 0.816,
+   "volumen_7d_vs_30d": 2.16,
    "ult_48h": {
-    "min": 1480.0,
-    "max": 1684.4,
-    "hora_min_utc": "2026-12-03 12:00:00"
+    "min": 1273.13,
+    "max": 1518.35,
+    "hora_min_utc": "2026-12-05 16:00:00"
    }
   },
   "DOGE-USD": {
-   "precio": 0.05625,
-   "min_hoy": 0.05467,
-   "max_hoy": 0.0576,
-   "vs_ayer": -0.0031897926634768536,
-   "vs_7d": -0.025974025974025983,
-   "mayer": 0.71,
-   "rsi_diario": 35.9,
-   "rsi_sem_cerrado": 34.7,
+   "precio": 0.04854,
+   "min_hoy": 0.0484,
+   "max_hoy": 0.05081,
+   "vs_ayer": -0.010397553516819591,
+   "vs_7d": -0.1818641496713299,
+   "mayer": 0.62,
+   "rsi_diario": 32.6,
+   "rsi_sem_cerrado": 31.4,
    "rsi_sem_previos": [
-    42.4,
     41.7,
     38.6,
     34.8,
-    33.0
+    33.0,
+    34.7
    ],
-   "rsi_sem_en_curso": 34.2,
-   "cierre_semana": 0.0575,
-   "semana": "2026-11-23",
-   "sma200s": 0.13719810000000002,
-   "min_30d": 0.05077,
-   "fecha_min_30d": "2026-11-21",
-   "vol20": 0.477,
-   "volumen_7d_vs_30d": 0.92,
+   "rsi_sem_en_curso": 31.2,
+   "cierre_semana": 0.04905,
+   "semana": "2026-11-30",
+   "sma200s": 0.1369832,
+   "min_30d": 0.04156,
+   "fecha_min_30d": "2026-12-05",
+   "vol20": 1.003,
+   "volumen_7d_vs_30d": 1.75,
    "ult_48h": {
-    "min": 0.0526,
-    "max": 0.05936,
-    "hora_min_utc": "2026-12-03 12:00:00"
+    "min": 0.04173,
+    "max": 0.05081,
+    "hora_min_utc": "2026-12-05 16:00:00"
    }
   }
  },
@@ -196,11 +196,11 @@
     "rsi": 32.5,
     "dd_max": -0.377,
     "mayer": 0.74,
-    "semanas_futuras": 43,
-    "piso": 55149.56640625,
-    "fecha_piso": "2026-11-22",
-    "caida_extra": -0.284,
-    "semanas_al_piso": 42,
+    "semanas_futuras": 44,
+    "piso": 40863.9296875,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.469,
+    "semanas_al_piso": 44,
     "ret_4s": -0.146,
     "ret_13s": 0.02,
     "ret_26s": -0.175,
@@ -214,8 +214,8 @@
     "toco_200": true,
     "semanas_a_200": 1,
     "toco_200_13s": true,
-    "toco_300": false,
-    "semanas_a_300": null,
+    "toco_300": true,
+    "semanas_a_300": 44,
     "toco_300_13s": false,
     "confirmacion": "2026-05-10",
     "semanas_a_confirmar": 14,
@@ -228,14 +228,14 @@
     "rsi": 34.2,
     "dd_max": -0.488,
     "mayer": 0.81,
-    "semanas_futuras": 25,
-    "piso": 55149.56640625,
-    "fecha_piso": "2026-11-22",
-    "caida_extra": -0.128,
-    "semanas_al_piso": 24,
+    "semanas_futuras": 26,
+    "piso": 40863.9296875,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.354,
+    "semanas_al_piso": 26,
     "ret_4s": 0.005,
     "ret_13s": 0.271,
-    "ret_26s": null,
+    "ret_26s": -0.266,
     "ret_52s": null,
     "toco_100": true,
     "semanas_a_100": 24,
@@ -243,11 +243,11 @@
     "toco_125": true,
     "semanas_a_125": 24,
     "toco_125_13s": false,
-    "toco_200": false,
-    "semanas_a_200": null,
+    "toco_200": true,
+    "semanas_a_200": 26,
     "toco_200_13s": false,
-    "toco_300": false,
-    "semanas_a_300": null,
+    "toco_300": true,
+    "semanas_a_300": 26,
     "toco_300_13s": false,
     "confirmacion": "2026-08-23",
     "semanas_a_confirmar": 11,
@@ -260,24 +260,28 @@
     "rsi": 34.5,
     "dd_max": -0.515,
     "mayer": 0.84,
-    "semanas_futuras": 0,
+    "semanas_futuras": 1,
+    "piso": 40863.9296875,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.318,
+    "semanas_al_piso": 1,
     "ret_4s": null,
     "ret_13s": null,
     "ret_26s": null,
     "ret_52s": null,
-    "toco_100": null,
-    "semanas_a_100": null,
+    "toco_100": true,
+    "semanas_a_100": 1,
     "toco_100_13s": null,
-    "toco_125": null,
-    "semanas_a_125": null,
+    "toco_125": true,
+    "semanas_a_125": 1,
     "toco_125_13s": null,
-    "toco_200": null,
-    "semanas_a_200": null,
+    "toco_200": true,
+    "semanas_a_200": 1,
     "toco_200_13s": null,
-    "toco_300": null,
-    "semanas_a_300": null,
+    "toco_300": true,
+    "semanas_a_300": 1,
     "toco_300_13s": null,
-    "semanas_rsi_bajo_13s": 1
+    "semanas_rsi_bajo_13s": 2
    }
   ],
   "ETH-USD": [
@@ -383,11 +387,11 @@
     "rsi": 34.5,
     "dd_max": -0.525,
     "mayer": 0.62,
-    "semanas_futuras": 43,
-    "piso": 1506.5057373046875,
-    "fecha_piso": "2026-06-07",
-    "caida_extra": -0.336,
-    "semanas_al_piso": 18,
+    "semanas_futuras": 44,
+    "piso": 1245.5218505859375,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.451,
+    "semanas_al_piso": 44,
     "ret_4s": -0.145,
     "ret_13s": 0.024,
     "ret_26s": -0.17,
@@ -415,23 +419,23 @@
     "rsi": 31.7,
     "dd_max": -0.647,
     "mayer": 0.69,
-    "semanas_futuras": 25,
-    "piso": 1510.505859375,
-    "fecha_piso": "2026-06-28",
-    "caida_extra": -0.104,
-    "semanas_al_piso": 3,
+    "semanas_futuras": 26,
+    "piso": 1245.5218505859375,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.261,
+    "semanas_al_piso": 26,
     "ret_4s": 0.057,
     "ret_13s": 0.491,
-    "ret_26s": null,
+    "ret_26s": -0.151,
     "ret_52s": null,
     "toco_100": true,
     "semanas_a_100": 3,
     "toco_100_13s": true,
-    "toco_125": false,
-    "semanas_a_125": null,
+    "toco_125": true,
+    "semanas_a_125": 26,
     "toco_125_13s": false,
-    "toco_200": false,
-    "semanas_a_200": null,
+    "toco_200": true,
+    "semanas_a_200": 26,
     "toco_200_13s": false,
     "toco_300": false,
     "semanas_a_300": null,
@@ -447,28 +451,28 @@
     "rsi": 34.8,
     "dd_max": -0.64,
     "mayer": 0.81,
-    "semanas_futuras": 1,
-    "piso": 1603.605712890625,
-    "fecha_piso": "2026-11-29",
-    "caida_extra": -0.068,
-    "semanas_al_piso": 1,
+    "semanas_futuras": 2,
+    "piso": 1245.5218505859375,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.276,
+    "semanas_al_piso": 2,
     "ret_4s": null,
     "ret_13s": null,
     "ret_26s": null,
     "ret_52s": null,
-    "toco_100": false,
-    "semanas_a_100": null,
+    "toco_100": true,
+    "semanas_a_100": 2,
     "toco_100_13s": null,
-    "toco_125": false,
-    "semanas_a_125": null,
+    "toco_125": true,
+    "semanas_a_125": 2,
     "toco_125_13s": null,
-    "toco_200": false,
-    "semanas_a_200": null,
+    "toco_200": true,
+    "semanas_a_200": 2,
     "toco_200_13s": null,
     "toco_300": false,
     "semanas_a_300": null,
     "toco_300_13s": null,
-    "semanas_rsi_bajo_13s": 2
+    "semanas_rsi_bajo_13s": 3
    }
   ],
   "DOGE-USD": [
@@ -510,11 +514,11 @@
     "rsi": 34.4,
     "dd_max": -0.817,
     "mayer": 0.56,
-    "semanas_futuras": 43,
-    "piso": 0.05113900080323219,
-    "fecha_piso": "2026-11-22",
-    "caida_extra": -0.51,
-    "semanas_al_piso": 42,
+    "semanas_futuras": 44,
+    "piso": 0.04182000085711479,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.599,
+    "semanas_al_piso": 44,
     "ret_4s": -0.119,
     "ret_13s": 0.038,
     "ret_26s": -0.323,
@@ -539,11 +543,11 @@
     "rsi": 32.1,
     "dd_max": -0.872,
     "mayer": 0.7,
-    "semanas_futuras": 22,
-    "piso": 0.05113900080323219,
-    "fecha_piso": "2026-11-22",
-    "caida_extra": -0.3,
-    "semanas_al_piso": 21,
+    "semanas_futuras": 23,
+    "piso": 0.04182000085711479,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.428,
+    "semanas_al_piso": 23,
     "ret_4s": 0.003,
     "ret_13s": 0.328,
     "ret_26s": null,
@@ -568,11 +572,11 @@
     "rsi": 34.8,
     "dd_max": -0.895,
     "mayer": 0.71,
-    "semanas_futuras": 2,
-    "piso": 0.05113900080323219,
-    "fecha_piso": "2026-11-22",
-    "caida_extra": -0.146,
-    "semanas_al_piso": 1,
+    "semanas_futuras": 3,
+    "piso": 0.04182000085711479,
+    "fecha_piso": "2026-12-06",
+    "caida_extra": -0.301,
+    "semanas_al_piso": 3,
     "ret_4s": null,
     "ret_13s": null,
     "ret_26s": null,
@@ -583,13 +587,13 @@
     "toco_125": true,
     "semanas_a_125": 1,
     "toco_125_13s": null,
-    "toco_200": false,
-    "semanas_a_200": null,
+    "toco_200": true,
+    "semanas_a_200": 3,
     "toco_200_13s": null,
-    "toco_300": false,
-    "semanas_a_300": null,
+    "toco_300": true,
+    "semanas_a_300": 3,
     "toco_300_13s": null,
-    "semanas_rsi_bajo_13s": 3
+    "semanas_rsi_bajo_13s": 4
    }
   ]
  },
@@ -597,15 +601,15 @@
   "BTC-USD": {
    "n": 5,
    "caida_extra": {
-    "mediana": -0.204,
+    "mediana": -0.354,
     "min": -0.486,
-    "max": -0.128,
+    "max": -0.152,
     "n": 5
    },
    "semanas_al_piso": {
-    "mediana": 24.0,
+    "mediana": 26.0,
     "min": 1.0,
-    "max": 42.0,
+    "max": 44.0,
     "n": 5
    },
    "ret_13s": {
@@ -615,10 +619,10 @@
     "n": 5
    },
    "ret_26s": {
-    "mediana": 0.37,
+    "mediana": -0.175,
     "min": -0.463,
     "max": 1.163,
-    "n": 4
+    "n": 5
    },
    "ret_52s": {
     "mediana": 0.758,
@@ -633,12 +637,12 @@
     "n": 5
    },
    "ret_13s_positivos": 0.6,
-   "ret_26s_positivos": 0.5,
+   "ret_26s_positivos": 0.4,
    "ret_52s_positivos": 0.67,
    "toco_100": 1.0,
    "toco_125": 1.0,
-   "toco_200": 0.6,
-   "toco_300": 0.2,
+   "toco_200": 0.8,
+   "toco_300": 0.6,
    "toco_100_13s": 0.8,
    "toco_125_13s": 0.8,
    "toco_200_13s": 0.6,
@@ -649,15 +653,15 @@
   "ETH-USD": {
    "n": 5,
    "caida_extra": {
-    "mediana": -0.336,
+    "mediana": -0.451,
     "min": -0.579,
-    "max": -0.104,
+    "max": -0.261,
     "n": 5
    },
    "semanas_al_piso": {
-    "mediana": 4.0,
+    "mediana": 14.0,
     "min": 3.0,
-    "max": 18.0,
+    "max": 44.0,
     "n": 5
    },
    "ret_13s": {
@@ -667,10 +671,10 @@
     "n": 5
    },
    "ret_26s": {
-    "mediana": -0.238,
+    "mediana": -0.17,
     "min": -0.34,
     "max": 1.442,
-    "n": 4
+    "n": 5
    },
    "ret_52s": {
     "mediana": 0.055,
@@ -685,31 +689,31 @@
     "n": 5
    },
    "ret_13s_positivos": 0.6,
-   "ret_26s_positivos": 0.25,
+   "ret_26s_positivos": 0.2,
    "ret_52s_positivos": 0.67,
    "toco_100": 1.0,
-   "toco_125": 0.8,
-   "toco_200": 0.8,
+   "toco_125": 1.0,
+   "toco_200": 1.0,
    "toco_300": 0.6,
    "toco_100_13s": 1.0,
    "toco_125_13s": 0.8,
    "toco_200_13s": 0.8,
    "toco_300_13s": 0.4,
-   "semanas_a_125_mediana": 1.5,
+   "semanas_a_125_mediana": 2.0,
    "confirmacion_mas_cara": 0.6
   },
   "DOGE-USD": {
    "n": 3,
    "caida_extra": {
     "mediana": -0.464,
-    "min": -0.51,
-    "max": -0.3,
+    "min": -0.599,
+    "max": -0.428,
     "n": 3
    },
    "semanas_al_piso": {
-    "mediana": 21.0,
+    "mediana": 23.0,
     "min": 5.0,
-    "max": 42.0,
+    "max": 44.0,
     "n": 3
    },
    "ret_13s": {
@@ -753,80 +757,86 @@
  },
  "parecidas": {
   "BTC-USD": {
-   "n_semanas": 18,
+   "n_semanas": 28,
    "anios": [
-    2015,
+    2020,
     2022,
+    2023,
     2026
    ],
    "rango_dd": [
-    -0.635,
-    -0.395
+    -0.744,
+    -0.504
    ],
    "min_4s": {
-    "mediana": -0.097,
-    "p25": -0.232,
-    "p75": -0.037,
-    "pos": 0.0,
-    "n": 18
+    "mediana": -0.083,
+    "p25": -0.166,
+    "p75": -0.036,
+    "pos": 0.04,
+    "n": 28
    },
    "min_13s": {
-    "mediana": -0.146,
-    "p25": -0.388,
-    "p75": -0.087,
-    "pos": 0.0,
-    "n": 18
+    "mediana": -0.197,
+    "p25": -0.275,
+    "p75": -0.042,
+    "pos": 0.04,
+    "n": 28
    },
    "min_26s": {
-    "mediana": -0.185,
-    "p25": -0.476,
-    "p75": -0.128,
-    "pos": 0.0,
-    "n": 18
+    "mediana": -0.204,
+    "p25": -0.328,
+    "p75": -0.124,
+    "pos": 0.04,
+    "n": 28
    },
    "ret_13s": {
-    "mediana": -0.088,
-    "p25": -0.273,
-    "p75": 0.214,
+    "mediana": -0.118,
+    "p25": -0.194,
+    "p75": 0.337,
     "pos": 0.39,
-    "n": 18
+    "n": 28
    },
    "ret_26s": {
-    "mediana": -0.232,
-    "p25": -0.417,
-    "p75": 0.191,
-    "pos": 0.43,
-    "n": 14
+    "mediana": 0.41,
+    "p25": -0.002,
+    "p75": 0.572,
+    "pos": 0.74,
+    "n": 27
    },
    "ret_52s": {
-    "mediana": -0.07,
-    "p25": -0.134,
-    "p75": 0.145,
-    "pos": 0.3,
-    "n": 10
+    "mediana": 0.366,
+    "p25": 0.21,
+    "p75": 1.401,
+    "pos": 0.81,
+    "n": 27
    },
-   "P_otro_-10_en_13s": 0.67,
-   "P_otro_-20_en_26s": 0.5,
+   "P_otro_-10_en_13s": 0.71,
+   "P_otro_-20_en_26s": 0.54,
    "por_anio": {
-    "2015": {
-     "semanas": 2,
-     "min_26s_med": -0.097,
-     "ret_52s_med": 1.005
+    "2020": {
+     "semanas": 3,
+     "min_26s_med": -0.008,
+     "ret_52s_med": 8.866
     },
     "2022": {
-     "semanas": 8,
-     "min_26s_med": -0.479,
-     "ret_52s_med": -0.105
+     "semanas": 23,
+     "min_26s_med": -0.22,
+     "ret_52s_med": 0.33
+    },
+    "2023": {
+     "semanas": 1,
+     "min_26s_med": 0.0,
+     "ret_52s_med": 1.571
     },
     "2026": {
-     "semanas": 8,
-     "min_26s_med": -0.138,
+     "semanas": 1,
+     "min_26s_med": -0.314,
      "ret_52s_med": null
     }
    }
   },
   "ETH-USD": {
-   "n_semanas": 31,
+   "n_semanas": 26,
    "anios": [
     2018,
     2022,
@@ -834,134 +844,133 @@
     2026
    ],
    "rango_dd": [
-    -0.774,
-    -0.534
+    -0.821,
+    -0.581
    ],
    "min_4s": {
-    "mediana": -0.104,
-    "p25": -0.242,
+    "mediana": -0.093,
+    "p25": -0.261,
     "p75": -0.031,
-    "pos": 0.03,
-    "n": 31
-   },
-   "min_13s": {
-    "mediana": -0.136,
-    "p25": -0.297,
-    "p75": -0.066,
-    "pos": 0.0,
-    "n": 31
-   },
-   "min_26s": {
-    "mediana": -0.232,
-    "p25": -0.297,
-    "p75": -0.117,
-    "pos": 0.0,
-    "n": 31
-   },
-   "ret_13s": {
-    "mediana": 0.134,
-    "p25": -0.128,
-    "p75": 0.51,
-    "pos": 0.65,
-    "n": 31
-   },
-   "ret_26s": {
-    "mediana": 0.29,
-    "p25": -0.076,
-    "p75": 1.205,
-    "pos": 0.69,
+    "pos": 0.04,
     "n": 26
    },
-   "ret_52s": {
-    "mediana": 0.126,
-    "p25": 0.008,
-    "p75": 0.346,
-    "pos": 0.75,
-    "n": 16
+   "min_13s": {
+    "mediana": -0.117,
+    "p25": -0.261,
+    "p75": -0.043,
+    "pos": 0.0,
+    "n": 26
    },
-   "P_otro_-10_en_13s": 0.65,
-   "P_otro_-20_en_26s": 0.61,
+   "min_26s": {
+    "mediana": -0.237,
+    "p25": -0.296,
+    "p75": -0.196,
+    "pos": 0.0,
+    "n": 26
+   },
+   "ret_13s": {
+    "mediana": 0.278,
+    "p25": -0.128,
+    "p75": 0.545,
+    "pos": 0.65,
+    "n": 26
+   },
+   "ret_26s": {
+    "mediana": 0.253,
+    "p25": -0.262,
+    "p75": 1.26,
+    "pos": 0.59,
+    "n": 22
+   },
+   "ret_52s": {
+    "mediana": 0.154,
+    "p25": -0.137,
+    "p75": 0.355,
+    "pos": 0.73,
+    "n": 15
+   },
+   "P_otro_-10_en_13s": 0.58,
+   "P_otro_-20_en_26s": 0.73,
    "por_anio": {
     "2018": {
-     "semanas": 1,
-     "min_26s_med": -0.741,
-     "ret_52s_med": -0.324
+     "semanas": 4,
+     "min_26s_med": -0.722,
+     "ret_52s_med": -0.339
     },
     "2022": {
-     "semanas": 6,
-     "min_26s_med": -0.505,
-     "ret_52s_med": 0.051
+     "semanas": 4,
+     "min_26s_med": -0.348,
+     "ret_52s_med": 0.246
     },
     "2025": {
-     "semanas": 9,
-     "min_26s_med": -0.12,
-     "ret_52s_med": 0.284
+     "semanas": 7,
+     "min_26s_med": -0.035,
+     "ret_52s_med": 0.322
     },
     "2026": {
-     "semanas": 15,
-     "min_26s_med": -0.231,
+     "semanas": 11,
+     "min_26s_med": -0.24,
      "ret_52s_med": null
     }
    }
   },
   "DOGE-USD": {
-   "n_semanas": 56,
+   "n_semanas": 53,
    "anios": [
     2018,
     2019,
     2020,
     2022,
-    2025,
     2026
    ],
    "rango_dd": [
     -1.0,
-    -0.779
+    -0.794
    ],
    "min_4s": {
-    "mediana": -0.078,
+    "mediana": -0.073,
     "p25": -0.131,
-    "p75": -0.027,
+    "p75": -0.025,
     "pos": 0.0,
-    "n": 56
+    "n": 53
    },
    "min_13s": {
-    "mediana": -0.137,
-    "p25": -0.222,
-    "p75": -0.072,
+    "mediana": -0.133,
+    "p25": -0.203,
+    "p75": -0.07,
     "pos": 0.0,
-    "n": 56
+    "n": 53
    },
    "min_26s": {
-    "mediana": -0.256,
-    "p25": -0.339,
-    "p75": -0.127,
+    "mediana": -0.248,
+    "p25": -0.398,
+    "p75": -0.125,
     "pos": 0.0,
-    "n": 56
+    "n": 53
    },
    "ret_13s": {
-    "mediana": 0.052,
-    "p25": -0.125,
-    "p75": 0.263,
-    "pos": 0.54,
-    "n": 56
+    "mediana": 0.06,
+    "p25": -0.109,
+    "p75": 0.328,
+    "pos": 0.57,
+    "n": 53
    },
    "ret_26s": {
-    "mediana": 0.125,
-    "p25": -0.086,
-    "p75": 0.334,
-    "pos": 0.67,
-    "n": 45
+    "mediana": 0.183,
+    "p25": -0.038,
+    "p75": 0.335,
+    "pos": 0.7,
+    "n": 43
    },
    "ret_52s": {
-    "mediana": 0.014,
-    "p25": -0.059,
-    "p75": 0.09,
-    "pos": 0.58,
-    "n": 31
+    "mediana": 0.017,
+    "p25": -0.035,
+    "p75": 0.096,
+    "pos": 0.6,
+    "n": 30
    },
-   "P_otro_-10_en_13s": 0.66,
-   "P_otro_-20_en_26s": 0.59,
+   "P_otro_-10_en_13s": 0.64,
+   "P_otro_-20_en_26s": 0.57,
    "por_anio": {
     "2018": {
      "semanas": 2,
@@ -979,18 +988,13 @@
      "ret_52s_med": 32.064
     },
     "2022": {
-     "semanas": 23,
+     "semanas": 22,
      "min_26s_med": -0.171,
-     "ret_52s_med": -0.007
-    },
-    "2025": {
-     "semanas": 1,
-     "min_26s_med": -0.418,
-     "ret_52s_med": null
+     "ret_52s_med": -0.004
     },
     "2026": {
-     "semanas": 24,
-     "min_26s_med": -0.295,
+     "semanas": 23,
+     "min_26s_med": -0.349,
      "ret_52s_med": null
     }
    }
@@ -999,164 +1003,164 @@
  "prob_tocar": {
   "BTC-USD": {
    "7d": {
-    "vol20_hoy": 0.56,
-    "n_dias": 1455,
-    "precio": 51735.8515625,
-    "caida_min_mediana": -0.043,
-    "p25": -0.076,
-    "p10": -0.125,
+    "vol20_hoy": 0.915,
+    "n_dias": 686,
+    "precio": 46345.1015625,
+    "caida_min_mediana": -0.053,
+    "p25": -0.091,
+    "p10": -0.158,
     "niveles": {
      "57300": 1.0,
      "55130": 1.0,
      "52500": 1.0,
-     "50000": 0.598,
-     "45000": 0.094
+     "50000": 1.0,
+     "45000": 0.706
     }
    },
    "30d": {
-    "vol20_hoy": 0.56,
-    "n_dias": 1440,
-    "precio": 51735.8515625,
-    "caida_min_mediana": -0.086,
-    "p25": -0.16,
-    "p10": -0.253,
+    "vol20_hoy": 0.915,
+    "n_dias": 686,
+    "precio": 46345.1015625,
+    "caida_min_mediana": -0.101,
+    "p25": -0.181,
+    "p10": -0.285,
     "niveles": {
      "57300": 1.0,
      "55130": 1.0,
      "52500": 1.0,
-     "50000": 0.79,
-     "45000": 0.334
+     "50000": 1.0,
+     "45000": 0.853
     }
    },
    "90d": {
-    "vol20_hoy": 0.56,
-    "n_dias": 1421,
-    "precio": 51735.8515625,
-    "caida_min_mediana": -0.173,
-    "p25": -0.304,
-    "p10": -0.482,
+    "vol20_hoy": 0.915,
+    "n_dias": 686,
+    "precio": 46345.1015625,
+    "caida_min_mediana": -0.162,
+    "p25": -0.301,
+    "p10": -0.402,
     "niveles": {
      "57300": 1.0,
      "55130": 1.0,
      "52500": 1.0,
-     "50000": 0.863,
-     "45000": 0.613
+     "50000": 1.0,
+     "45000": 0.918
     }
    }
   },
   "ETH-USD": {
    "7d": {
-    "vol20_hoy": 0.475,
-    "n_dias": 906,
-    "precio": 1585.6400146484375,
-    "caida_min_mediana": -0.039,
-    "p25": -0.078,
-    "p10": -0.137,
+    "vol20_hoy": 0.818,
+    "n_dias": 1523,
+    "precio": 1446.8900146484375,
+    "caida_min_mediana": -0.058,
+    "p25": -0.117,
+    "p10": -0.198,
     "niveles": {
      "1603": 1.0,
-     "1538": 0.604,
-     "1500": 0.376,
-     "1400": 0.135,
-     "1350": 0.088,
-     "1260": 0.05
+     "1538": 1.0,
+     "1500": 1.0,
+     "1400": 0.694,
+     "1350": 0.448,
+     "1260": 0.212
     }
    },
    "30d": {
-    "vol20_hoy": 0.475,
-    "n_dias": 897,
-    "precio": 1585.6400146484375,
-    "caida_min_mediana": -0.084,
-    "p25": -0.168,
-    "p10": -0.312,
+    "vol20_hoy": 0.818,
+    "n_dias": 1507,
+    "precio": 1446.8900146484375,
+    "caida_min_mediana": -0.137,
+    "p25": -0.251,
+    "p10": -0.379,
     "niveles": {
      "1603": 1.0,
-     "1538": 0.778,
-     "1500": 0.623,
-     "1400": 0.376,
-     "1350": 0.311,
-     "1260": 0.191
+     "1538": 1.0,
+     "1500": 1.0,
+     "1400": 0.84,
+     "1350": 0.707,
+     "1260": 0.518
     }
    },
    "90d": {
-    "vol20_hoy": 0.475,
-    "n_dias": 847,
-    "precio": 1585.6400146484375,
-    "caida_min_mediana": -0.132,
-    "p25": -0.315,
-    "p10": -0.433,
+    "vol20_hoy": 0.818,
+    "n_dias": 1507,
+    "precio": 1446.8900146484375,
+    "caida_min_mediana": -0.29,
+    "p25": -0.445,
+    "p10": -0.581,
     "niveles": {
      "1603": 1.0,
-     "1538": 0.83,
-     "1500": 0.712,
-     "1400": 0.536,
-     "1350": 0.468,
-     "1260": 0.36
+     "1538": 1.0,
+     "1500": 1.0,
+     "1400": 0.912,
+     "1350": 0.841,
+     "1260": 0.737
     }
    }
   },
   "DOGE-USD": {
    "7d": {
-    "vol20_hoy": 0.478,
-    "n_dias": 702,
-    "precio": 0.05615999922156334,
-    "caida_min_mediana": -0.042,
-    "p25": -0.077,
-    "p10": -0.126,
+    "vol20_hoy": 1.018,
+    "n_dias": 1128,
+    "precio": 0.048510000109672546,
+    "caida_min_mediana": -0.082,
+    "p25": -0.139,
+    "p10": -0.208,
     "niveles": {
-     "0.0508": 0.184,
-     "0.048": 0.071,
-     "0.0465": 0.048,
-     "0.04": 0.003,
-     "0.035": 0.0
+     "0.0508": 1.0,
+     "0.048": 0.921,
+     "0.0465": 0.735,
+     "0.04": 0.152,
+     "0.035": 0.04
     }
    },
    "30d": {
-    "vol20_hoy": 0.478,
-    "n_dias": 693,
-    "precio": 0.05615999922156334,
-    "caida_min_mediana": -0.087,
-    "p25": -0.172,
-    "p10": -0.27,
+    "vol20_hoy": 1.018,
+    "n_dias": 1128,
+    "precio": 0.048510000109672546,
+    "caida_min_mediana": -0.185,
+    "p25": -0.307,
+    "p10": -0.417,
     "niveles": {
-     "0.0508": 0.472,
-     "0.048": 0.315,
-     "0.0465": 0.251,
-     "0.04": 0.082,
-     "0.035": 0.009
+     "0.0508": 1.0,
+     "0.048": 0.964,
+     "0.0465": 0.864,
+     "0.04": 0.521,
+     "0.035": 0.301
     }
    },
    "90d": {
-    "vol20_hoy": 0.478,
-    "n_dias": 668,
-    "precio": 0.05615999922156334,
-    "caida_min_mediana": -0.174,
-    "p25": -0.269,
-    "p10": -0.386,
+    "vol20_hoy": 1.018,
+    "n_dias": 1107,
+    "precio": 0.048510000109672546,
+    "caida_min_mediana": -0.331,
+    "p25": -0.471,
+    "p10": -0.569,
     "niveles": {
-     "0.0508": 0.674,
-     "0.048": 0.552,
-     "0.0465": 0.504,
-     "0.04": 0.205,
-     "0.035": 0.111
+     "0.0508": 1.0,
+     "0.048": 0.985,
+     "0.0465": 0.947,
+     "0.04": 0.748,
+     "0.035": 0.581
     }
    }
   }
  },
  "ultima_semana_yf": {
   "BTC-USD": {
-   "semana": "2026-11-29",
-   "cierre": 59959.484375,
-   "rsi": 34.5
+   "semana": "2026-12-06",
+   "cierre": 46408.94921875,
+   "rsi": 26.3
   },
   "ETH-USD": {
-   "semana": "2026-11-29",
-   "cierre": 1654.6524658203125,
-   "rsi": 33.4
+   "semana": "2026-12-06",
+   "cierre": 1431.2723388671875,
+   "rsi": 29.3
   },
   "DOGE-USD": {
-   "semana": "2026-11-29",
-   "cierre": 0.0574209988117218,
-   "rsi": 34.7
+   "semana": "2026-12-06",
+   "cierre": 0.04905499890446663,
+   "rsi": 31.4
   }
  },
  "osos_btc": [
@@ -1199,22 +1203,19 @@
   {
    "maximo": 124752.53,
    "fecha_max": "2025-10-06",
-   "piso": 51735.85,
-   "fecha_piso": "2026-12-04",
-   "caida": -0.585,
-   "dias_al_piso": 424,
+   "piso": 43018.34,
+   "fecha_piso": "2026-12-05",
+   "caida": -0.655,
+   "dias_al_piso": 425,
    "abierto": true,
-   "dias_desde_max": 424,
-   "hoy_vs_max": -0.585
+   "dias_desde_max": 427,
+   "hoy_vs_max": -0.629
   }
  ],
  "fear_greed": {
   "hoy": 6.0,
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-07",
   "ult_14": [
-   12.0,
-   11.0,
-   11.0,
    11.0,
    13.0,
    11.0,
@@ -1225,165 +1226,161 @@
    12.0,
    12.0,
    13.0,
+   6.0,
+   9.0,
+   8.0,
    6.0
   ]
  },
  "stablecoins": {
-  "total": 279478062371.26,
-  "cambio_7d": -0.0056022213471509374,
-  "cambio_30d": -0.04474157133274714
+  "total": 278571058979.71,
+  "cambio_7d": -0.00650311491600597,
+  "cambio_30d": -0.04000876628795669
  },
  "dvol": {
-  "hoy": 77.13,
-  "hace_7d": 51.63,
-  "hace_30d": 38.06
+  "hoy": 90.74,
+  "hace_7d": 52.31,
+  "hace_30d": 40.2
  },
  "deribit": {
   "BTC": {
-   "funding_8h": -0.0003159,
-   "open_interest_usd": 912352960,
-   "mark": 51746.67
+   "funding_8h": -3.962e-05,
+   "open_interest_usd": 843183390,
+   "mark": 46291.12
   },
   "ETH": {
-   "funding_8h": -3.8e-05,
-   "open_interest_usd": 277242813,
-   "mark": 1585.06
+   "funding_8h": 0.0,
+   "open_interest_usd": 244177541,
+   "mark": 1445.04
   }
  },
  "bitso": {
   "eth_mxn": {
-   "last": "31357",
-   "bid": "31348.000000000000",
-   "ask": "31350.000000000000",
-   "high": "32612",
-   "low": "30432",
-   "created_at": "2026-12-04T14:29:30+00:00"
+   "last": "28576",
+   "bid": "28588.000000000000",
+   "ask": "28621.000000000000",
+   "high": "29921",
+   "low": "28136",
+   "created_at": "2026-12-07T14:37:51+00:00"
   },
   "doge_usd": {
-   "last": "0.056187",
-   "bid": "0.056130000000",
-   "ask": "0.056193000000",
-   "high": "0.057527",
-   "low": "0.054352",
-   "created_at": "2026-12-04T14:29:31+00:00"
+   "last": "0.048644",
+   "bid": "0.048515000000",
+   "ask": "0.048609000000",
+   "high": "0.0507",
+   "low": "0.048169",
+   "created_at": "2026-12-07T14:37:50+00:00"
   },
   "btc_mxn": {
-   "last": "1022860",
-   "bid": "1022090.000000000000",
-   "ask": "1023470.000000000000",
-   "high": "1081900",
-   "low": "995080",
-   "created_at": "2026-12-04T14:29:31+00:00"
+   "last": "919140",
+   "bid": "915240.000000000000",
+   "ask": "916790.000000000000",
+   "high": "962480",
+   "low": "903420",
+   "created_at": "2026-12-07T14:37:51+00:00"
   },
   "usd_mxn": {
-   "last": "19.768",
-   "bid": "19.766000000000",
-   "ask": "19.767000000000",
-   "high": "19.862",
-   "low": "19.607",
-   "created_at": "2026-12-04T14:29:31+00:00"
+   "last": "19.783",
+   "bid": "19.782000000000",
+   "ask": "19.783000000000",
+   "high": "20.945",
+   "low": "19.764",
+   "created_at": "2026-12-07T14:37:51+00:00"
   }
  },
  "bitso_minimos": {
   "eth_mxn": {
-   "min": 29100.0,
-   "cuando_utc": "2026-12-03 12:00:00",
-   "velas": 111,
+   "min": 25329.0,
+   "cuando_utc": "2026-12-05 13:00:00",
+   "velas": 183,
    "horas_en_o_debajo": {
-    "31280": 26,
-    "30690": 12,
-    "29560": 1,
-    "29000": 0,
-    "26560": 0,
+    "31280": 98,
+    "30690": 84,
+    "29560": 64,
+    "29000": 57,
+    "26560": 12,
     "25100": 0,
     "24790": 0,
     "23430": 0
    }
   },
   "doge_usd": {
-   "min": 0.052927,
-   "cuando_utc": "2026-12-03 12:00:00",
-   "velas": 111,
+   "min": 0.041592,
+   "cuando_utc": "2026-12-05 13:00:00",
+   "velas": 183,
    "horas_en_o_debajo": {
-    "0.048": 0,
-    "0.0465": 0,
+    "0.048": 41,
+    "0.0465": 37,
     "0.04": 0,
     "0.035": 0
    }
   },
   "pepe_usd": {
-   "min": 3.08e-06,
-   "cuando_utc": "2026-12-03 12:00:00",
-   "velas": 111,
+   "min": 2.53e-06,
+   "cuando_utc": "2026-12-04 23:00:00",
+   "velas": 183,
    "horas_en_o_debajo": {
     "2e-06": 0
    }
   },
   "btc_mxn": {
-   "min": 995080.0,
-   "cuando_utc": "2026-12-04 08:00:00",
-   "velas": 111,
+   "min": 834690.0,
+   "cuando_utc": "2026-12-05 13:00:00",
+   "velas": 183,
    "horas_en_o_debajo": {}
   }
  },
  "soxl": {
-  "soxl": 47.619998931884766,
-  "fecha": "2026-12-03",
-  "soxl_vs_max52s": -0.842,
-  "soxx_vs_max52s": -0.325,
+  "soxl": 31.937999725341797,
+  "fecha": "2026-12-07",
+  "soxl_vs_max52s": -0.894,
+  "soxx_vs_max52s": -0.403,
   "soxl_peor_caida_3a": -0.897,
-  "soxl_vol20": 3.2,
-  "soxl_5d": 0.487,
-  "soxl_20d": -0.286,
+  "soxl_vol20": 2.82,
+  "soxl_5d": -0.193,
+  "soxl_20d": -0.305,
   "20d": {
-   "n_dias": 156,
+   "n_dias": 71,
    "anios": [
-    2011,
-    2020,
     2022,
     2023,
     2025,
     2026
    ],
-   "mediana": 0.068,
-   "p10": -0.334,
-   "p90": 0.609,
-   "positivos": 0.54,
-   "caida_min_mediana": -0.154,
-   "P_caer_30": 0.29
+   "mediana": 0.381,
+   "p10": -0.295,
+   "p90": 0.742,
+   "positivos": 0.72,
+   "caida_min_mediana": -0.096,
+   "P_caer_30": 0.18
   },
   "60d": {
-   "n_dias": 152,
+   "n_dias": 69,
    "anios": [
-    2011,
-    2020,
-    2022,
-    2023,
-    2025,
-    2026
-   ],
-   "mediana": 0.149,
-   "p10": -0.286,
-   "p90": 1.197,
-   "positivos": 0.64,
-   "caida_min_mediana": -0.291,
-   "P_caer_30": 0.49
-  },
-  "120d": {
-   "n_dias": 151,
-   "anios": [
-    2011,
-    2020,
     2022,
     2023,
     2025
    ],
-   "mediana": 0.333,
-   "p10": -0.338,
-   "p90": 2.299,
-   "positivos": 0.68,
-   "caida_min_mediana": -0.348,
-   "P_caer_30": 0.57
+   "mediana": 0.479,
+   "p10": -0.15,
+   "p90": 1.8,
+   "positivos": 0.72,
+   "caida_min_mediana": -0.144,
+   "P_caer_30": 0.25
+  },
+  "120d": {
+   "n_dias": 69,
+   "anios": [
+    2022,
+    2023,
+    2025
+   ],
+   "mediana": 0.656,
+   "p10": -0.172,
+   "p90": 2.767,
+   "positivos": 0.83,
+   "caida_min_mediana": -0.148,
+   "P_caer_30": 0.36
   }
  }
 }
