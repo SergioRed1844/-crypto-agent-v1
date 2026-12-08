@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-08T05:51:19Z",
+ "generated_utc": "2026-12-08T06:50:17Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": 0.049,
- "event_risk": 0.336,
+ "bias": 0.046,
+ "event_risk": 0.346,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
  "reasons": [
-  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32432); puede ser otro minero temprano, no Satoshi: bloquea ",
+  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32537); puede ser otro minero temprano, no Satoshi: bloquea ",
   "Stablecoins -3.73% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,10 +22,24 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.615,
-   "riesgo": 0.168,
+   "riesgo": 0.175,
    "ventana": [
     "2026-12-09T13:00:00Z",
     "2026-12-09T21:00:00Z"
+   ],
+   "en_ventana": false
+  },
+  {
+   "id": "us-cr-expiry-2026-12-11",
+   "utc": "2026-12-11T12:00:00Z",
+   "title_es": "Vence la resolución continua (CR) FY2027: riesgo de cierre de gobierno",
+   "category": "FISCAL",
+   "status": "confirmed",
+   "magnitud": 0.544,
+   "riesgo": 0.059,
+   "ventana": [
+    "2026-12-10T12:00:00Z",
+    "2026-12-12T06:00:00Z"
    ],
    "en_ventana": false
   },
@@ -44,27 +58,13 @@
    "en_ventana": true
   },
   {
-   "id": "us-cr-expiry-2026-12-11",
-   "utc": "2026-12-11T12:00:00Z",
-   "title_es": "Vence la resolución continua (CR) FY2027: riesgo de cierre de gobierno",
-   "category": "FISCAL",
-   "status": "confirmed",
-   "magnitud": 0.544,
-   "riesgo": 0.057,
-   "ventana": [
-    "2026-12-10T12:00:00Z",
-    "2026-12-12T06:00:00Z"
-   ],
-   "en_ventana": false
-  },
-  {
    "id": "prop-decision-de-tipos-de-interes-del-banco-de-canada-b-2026-12-09",
    "utc": "2026-12-09T12:00:00Z",
    "title_es": "Decisión de tipos de interés del Banco de Canadá (BoC)",
    "category": "MONETARY_POLICY",
    "status": "proposed",
    "magnitud": 0.165,
-   "riesgo": 0.05,
+   "riesgo": 0.052,
    "ventana": [
     "2026-12-08T18:00:00Z",
     "2026-12-10T02:00:00Z"
@@ -78,7 +78,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.043,
+   "riesgo": 0.045,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -116,7 +116,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.246,
+   "aporte": -0.245,
    "fuente": "noticia"
   },
   {
@@ -125,7 +125,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.235,
+   "aporte": 0.234,
    "fuente": "noticia"
   },
   {
@@ -134,7 +134,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.204,
+   "aporte": 0.203,
    "fuente": "noticia"
   },
   {
@@ -143,7 +143,7 @@
    "title_es": "Trump exige recortes de tasas a la Reserva Federal",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.193,
+   "aporte": 0.192,
    "fuente": "noticia"
   },
   {
@@ -152,7 +152,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.171,
+   "aporte": 0.167,
    "fuente": "noticia"
   },
   {
@@ -161,7 +161,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.165,
+   "aporte": -0.164,
    "fuente": "noticia"
   },
   {
@@ -170,26 +170,11 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.153,
+   "aporte": -0.152,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "SATOSHI_ERA-d60c7709792635149a4bc4f5f5b78b0f73dff1d7be00f1b15f0dc82ef9b8507c",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "d60c7709792635149a4bc4f5f5b78b0f73dff1d7be00f1b15f0dc82ef9b8507c",
-   "block_height": 978979,
-   "block_time_utc": "2026-12-06T06:04:08Z",
-   "detected_utc": "2026-12-06T06:31:45Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 32432,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32432); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/d60c7709792635149a4bc4f5f5b78b0f73dff1d7be00f1b15f0dc82ef9b8507c",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "SATOSHI_ERA-7093c47d15add00277b296fd929832764c36dd76f9382a2b021d75b07028f20c",
    "type": "SATOSHI_ERA",
@@ -248,6 +233,21 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30531); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/0bda61af79950b2cae8ba625805baed7beea5d6fec27f6b5f9c652d2905c5483",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-352d74f9f74fc84bc789072054a7321121119e3b6ab83d02eb7ad6900cb22e93",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "352d74f9f74fc84bc789072054a7321121119e3b6ab83d02eb7ad6900cb22e93",
+   "block_height": 978987,
+   "block_time_utc": "2026-12-06T07:59:08Z",
+   "detected_utc": "2026-12-06T08:30:05Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 33708,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33708); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/352d74f9f74fc84bc789072054a7321121119e3b6ab83d02eb7ad6900cb22e93",
    "action": "RISK_OFF_BLOCK"
   }
  ],
