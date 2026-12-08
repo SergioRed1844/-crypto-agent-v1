@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-08T16:45:49Z",
+ "updated_utc": "2026-12-08T17:41:14Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12355,6 +12355,69 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-07T11:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "interest_rate",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "La Fed se prepara para subir las tasas de interés pese a la presión de Trump",
+   "source_url": "https://www.wptv.com/life/money/fed-poised-to-raise-interest-rates-despite-trumps-demands-for-cuts",
+   "source_title": "wptv.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-poised-to-raise-interest-rates-despite-trump-d-2026-12-08",
+   "date": "2026-12-08",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-08T17:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "interest_rate",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Se anticipa subida de tasas de la Fed este miércoles y más aumentos en 2027",
+   "source_url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+   "source_title": "cbsnews.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-the-fed-is-expected-to-raise-interest-rates-on-wed-2026-12-08",
+   "date": "2026-12-08",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-08T17:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "interest_rate",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Anticipan alza de tasas de la Fed ante la persistencia de la inflación",
+   "source_url": "https://www.abccolumbia.com/2026/12/08/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/",
+   "source_title": "abccolumbia.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-interest-rate-hike-anticipated-with-inflation-2026-12-08",
+   "date": "2026-12-08",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-08T17:15:00Z"
   }
  ]
 }
