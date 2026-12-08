@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-08T08:48:32Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-08T08:51:30Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo +0.04 · riesgo de evento 0.37 · tamaño ×0.0 · VETO a compras
 
@@ -24,7 +24,7 @@ Actualizado 2026-12-08T08:48:32Z UTC. Se recalcula cada hora; el calendario y lo
 | Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.202 |
 | Trump exige recortes de tasas a la Reserva Federal | 2026-12-07 | pro | +0.189 |
 | Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos  | 2026-12-03 | anti | -0.163 |
-| EE. UU. pierde empleos inesperadamente en noviembre | 2026-12-06 | pro | +0.161 |
+| EE. UU. pierde empleos inesperadamente en noviembre | 2026-12-06 | pro | +0.160 |
 | ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dól | 2026-12-03 | anti | -0.151 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -34,13 +34,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-08T08:48:32Z",
+ "inicio": "2026-12-08T08:51:30Z",
  "onchain": {
   "scanned": [
-   979259,
-   979259
+   979260,
+   979261
   ],
-  "calls": 35,
+  "calls": 46,
   "stopped": null,
   "nuevas": 0
  },

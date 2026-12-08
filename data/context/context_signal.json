@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T08:48:32Z",
+ "generated_utc": "2026-12-08T08:51:30Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -161,7 +161,7 @@
    "title_es": "EE. UU. pierde empleos inesperadamente en noviembre",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.161,
+   "aporte": 0.16,
    "fuente": "noticia"
   },
   {
