@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-08T18:40:21Z",
+ "generated_utc": "2026-12-08T19:39:28Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.049,
- "event_risk": 0.495,
+ "bias": -0.051,
+ "event_risk": 0.508,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 51,
+ "confidence": 52,
  "reasons": [
-  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31747); puede ser otro minero temprano, no Satoshi: bloquea ",
+  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30240); puede ser otro minero temprano, no Satoshi: bloquea ",
   "Stablecoins -3.73% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.615,
-   "riesgo": 0.286,
+   "riesgo": 0.298,
    "ventana": [
     "2026-12-09T13:00:00Z",
     "2026-12-09T21:00:00Z"
@@ -36,7 +36,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.097,
+   "riesgo": 0.101,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -64,7 +64,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.074,
+   "riesgo": 0.077,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -92,7 +92,7 @@
    "category": "MONETARY_POLICY",
    "status": "proposed",
    "magnitud": 0.115,
-   "riesgo": 0.022,
+   "riesgo": 0.023,
    "ventana": [
     "2026-12-09T18:00:00Z",
     "2026-12-11T02:00:00Z"
@@ -107,7 +107,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.322,
+   "aporte": 0.321,
    "fuente": "noticia"
   },
   {
@@ -116,7 +116,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.237,
+   "aporte": -0.236,
    "fuente": "noticia"
   },
   {
@@ -125,7 +125,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.226,
+   "aporte": 0.225,
    "fuente": "noticia"
   },
   {
@@ -143,7 +143,7 @@
    "title_es": "Trump exige recortes de tasas a la Reserva Federal",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.174,
+   "aporte": 0.172,
    "fuente": "noticia"
   },
   {
@@ -152,7 +152,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.159,
+   "aporte": -0.158,
    "fuente": "noticia"
   },
   {
@@ -161,7 +161,7 @@
    "title_es": "La Fed se prepara para subir las tasas de interés pese a la presión de Trump",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.148,
+   "aporte": -0.147,
    "fuente": "noticia"
   },
   {
@@ -170,71 +170,11 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.145,
+   "aporte": -0.144,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "SATOSHI_ERA-a68965e44b5756767c5fb7a5d63789e4e51a34dc70aa2c9f486e540d34757cad",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "a68965e44b5756767c5fb7a5d63789e4e51a34dc70aa2c9f486e540d34757cad",
-   "block_height": 979045,
-   "block_time_utc": "2026-12-06T18:42:03Z",
-   "detected_utc": "2026-12-06T19:20:39Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 31747,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31747); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/a68965e44b5756767c5fb7a5d63789e4e51a34dc70aa2c9f486e540d34757cad",
-   "action": "RISK_OFF_BLOCK"
-  },
-  {
-   "id": "SATOSHI_ERA-6f9828c2569e5a406330d3d5cdced5b1c0b56d44ec0627268689d4da592446b7",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "6f9828c2569e5a406330d3d5cdced5b1c0b56d44ec0627268689d4da592446b7",
-   "block_height": 979046,
-   "block_time_utc": "2026-12-06T19:11:06Z",
-   "detected_utc": "2026-12-06T19:20:48Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 31055,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31055); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/6f9828c2569e5a406330d3d5cdced5b1c0b56d44ec0627268689d4da592446b7",
-   "action": "RISK_OFF_BLOCK"
-  },
-  {
-   "id": "SATOSHI_ERA-4af6caa4afdbbda0d9f36b420f5ff9afd888b5125259409e2ba5763c429359cb",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "4af6caa4afdbbda0d9f36b420f5ff9afd888b5125259409e2ba5763c429359cb",
-   "block_height": 979047,
-   "block_time_utc": "2026-12-06T19:16:12Z",
-   "detected_utc": "2026-12-06T19:21:05Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 33821,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33821); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/4af6caa4afdbbda0d9f36b420f5ff9afd888b5125259409e2ba5763c429359cb",
-   "action": "RISK_OFF_BLOCK"
-  },
-  {
-   "id": "SATOSHI_ERA-95898a232e9a4efc5c9506f9398c1934570a8b57ef0c35c626d1094dcebc53fb",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "95898a232e9a4efc5c9506f9398c1934570a8b57ef0c35c626d1094dcebc53fb",
-   "block_height": 979047,
-   "block_time_utc": "2026-12-06T19:16:12Z",
-   "detected_utc": "2026-12-06T19:21:05Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 33067,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33067); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/95898a232e9a4efc5c9506f9398c1934570a8b57ef0c35c626d1094dcebc53fb",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "SATOSHI_ERA-ac6dd3b4f027f95189bade3a19efdfc0b7c75e9747e66f221977d43ef7d70726",
    "type": "SATOSHI_ERA",
@@ -248,6 +188,66 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30240); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/ac6dd3b4f027f95189bade3a19efdfc0b7c75e9747e66f221977d43ef7d70726",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-42f0dc05fc690e19466eda3d2f5630e8080a629f4c833e7655896d7b5c30cff8",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "42f0dc05fc690e19466eda3d2f5630e8080a629f4c833e7655896d7b5c30cff8",
+   "block_height": 979054,
+   "block_time_utc": "2026-12-06T19:44:11Z",
+   "detected_utc": "2026-12-06T20:19:51Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 32674,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32674); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/42f0dc05fc690e19466eda3d2f5630e8080a629f4c833e7655896d7b5c30cff8",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-6ad56448dece97d1b0dfd6bee128ea94440f87e8b6568200af695a4f756bd977",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "6ad56448dece97d1b0dfd6bee128ea94440f87e8b6568200af695a4f756bd977",
+   "block_height": 979055,
+   "block_time_utc": "2026-12-06T19:53:32Z",
+   "detected_utc": "2026-12-06T20:20:01Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 32260,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32260); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/6ad56448dece97d1b0dfd6bee128ea94440f87e8b6568200af695a4f756bd977",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-ae7ddc8c561e973338238cdcb2e4c1ad06737aba8167ee47b159a3761651b521",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "ae7ddc8c561e973338238cdcb2e4c1ad06737aba8167ee47b159a3761651b521",
+   "block_height": 979057,
+   "block_time_utc": "2026-12-06T20:07:54Z",
+   "detected_utc": "2026-12-06T21:19:06Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 32638,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 32638); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/ae7ddc8c561e973338238cdcb2e4c1ad06737aba8167ee47b159a3761651b521",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-de095a5d22fcc0e7cb8267a8d74b4d811036e87f5ea69f4589f6d3b80af4f790",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "de095a5d22fcc0e7cb8267a8d74b4d811036e87f5ea69f4589f6d3b80af4f790",
+   "block_height": 979060,
+   "block_time_utc": "2026-12-06T20:32:17Z",
+   "detected_utc": "2026-12-06T21:19:47Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 33826,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33826); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/de095a5d22fcc0e7cb8267a8d74b4d811036e87f5ea69f4589f6d3b80af4f790",
    "action": "RISK_OFF_BLOCK"
   }
  ],
