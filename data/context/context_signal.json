@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-08T12:45:13Z",
+ "generated_utc": "2026-12-08T12:50:43Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": 0.028,
- "event_risk": 0.415,
+ "event_risk": 0.416,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
@@ -22,7 +22,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.615,
-   "riesgo": 0.224,
+   "riesgo": 0.225,
    "ventana": [
     "2026-12-09T13:00:00Z",
     "2026-12-09T21:00:00Z"
@@ -143,7 +143,7 @@
    "title_es": "Trump exige recortes de tasas a la Reserva Federal",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.183,
+   "aporte": 0.182,
    "fuente": "noticia"
   },
   {
