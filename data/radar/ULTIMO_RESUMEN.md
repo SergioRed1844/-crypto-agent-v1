@@ -1,6 +1,6 @@
-# 📡 Radar EB — resumen 2026-12-07
+# 📡 Radar EB — resumen 2026-12-08
 
-**Sigo vivo:** 33 corridas en 24 h · última 2026-12-07T14:04:42+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 29 corridas en 24 h · última 2026-12-08T14:43:51+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
@@ -8,7 +8,7 @@ Ningún setup disparó en las últimas 24 h. Eso también es información: no ha
 
 ## Clima de mercado
 
-BTC 46,429 (caída desde máximo de 1 año -52%; Fear&Greed 8) · S&P (SPY) -6.5% vs máximo de 1 año; VIX 21.7 · miedo de hogares (Wikipedia, EUA) z=-0.1 · peso 5 días -0.2% (USD/MXN); IPC vs máximo 1 año -0.7% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30650); puede ser otro minero temprano, no Satoshi: bloquea ; Stablecoins -4.0% en 30 días (liquidez saliendo))
+BTC 47,428 (caída desde máximo de 1 año -51%; Fear&Greed 6) · S&P (SPY) -7.4% vs máximo de 1 año; VIX 23.3 · miedo de hogares (Wikipedia, EUA) z=-2.8 · peso 5 días +0.0% (USD/MXN); IPC vs máximo 1 año -1.5% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 30653); puede ser otro minero temprano, no Satoshi: bloquea ; Stablecoins -3.71% en 30 días (liquidez saliendo))
 
 ## Mejor día de compra (día de la semana, encogido)
 
@@ -18,7 +18,7 @@ BTC 46,429 (caída desde máximo de 1 año -52%; Fear&Greed 8) · S&P (SPY) -6.5
 
 ## Seguimiento de alertas pasadas (proceso, no resultado)
 
-1 alertas cerradas: acierto real 100% vs predicho 34% · neto medio +2.1% · 5 en curso. (Con pocas alertas, la diferencia es ruido: se juzga el proceso, no el resultado.)
+4 alertas cerradas: acierto real 25% vs predicho 42% · neto medio -7.0% · 2 en curso. (Con pocas alertas, la diferencia es ruido: se juzga el proceso, no el resultado.)
 
 ## Salud de fuentes
 
