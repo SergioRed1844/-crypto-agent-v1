@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-09T21:33:46Z",
+ "generated_utc": "2026-12-09T21:38:45Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.069,
- "event_risk": 0.53,
+ "event_risk": 0.531,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 52,
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.298,
+   "riesgo": 0.299,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.226,
+   "riesgo": 0.227,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -97,7 +97,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.209,
+   "aporte": 0.208,
    "fuente": "noticia"
   },
   {
