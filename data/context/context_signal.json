@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-09T23:31:54Z",
+ "generated_utc": "2026-12-09T23:36:22Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.072,
- "event_risk": 0.559,
+ "event_risk": 0.56,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 52,
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.324,
+   "riesgo": 0.325,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.245,
+   "riesgo": 0.246,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -115,7 +115,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.172,
+   "aporte": 0.171,
    "fuente": "noticia"
   },
   {
