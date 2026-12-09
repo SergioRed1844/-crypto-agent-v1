@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-09T20:34:39Z",
+ "generated_utc": "2026-12-09T21:33:46Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.067,
- "event_risk": 0.814,
+ "bias": -0.069,
+ "event_risk": 0.53,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 52,
@@ -16,27 +16,13 @@
  ],
  "upcoming": [
   {
-   "id": "fomc-2026-12-09",
-   "utc": "2026-12-09T19:00:00Z",
-   "title_es": "Decisión FOMC (8-9 dic) + SEP/dot plot; conferencia de Warsh 14:30",
-   "category": "MONETARY_POLICY",
-   "status": "confirmed",
-   "magnitud": 0.615,
-   "riesgo": 0.615,
-   "ventana": [
-    "2026-12-09T13:00:00Z",
-    "2026-12-09T21:00:00Z"
-   ],
-   "en_ventana": true
-  },
-  {
    "id": "us-cr-expiry-2026-12-11",
    "utc": "2026-12-11T12:00:00Z",
    "title_es": "Vence la resolución continua (CR) FY2027: riesgo de cierre de gobierno",
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.286,
+   "riesgo": 0.298,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -50,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.217,
+   "riesgo": 0.226,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -93,7 +79,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.298,
+   "aporte": 0.297,
    "fuente": "noticia"
   },
   {
@@ -102,7 +88,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.219,
+   "aporte": -0.218,
    "fuente": "noticia"
   },
   {
@@ -120,7 +106,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.2,
+   "aporte": 0.198,
    "fuente": "noticia"
   },
   {
@@ -129,7 +115,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.174,
+   "aporte": 0.173,
    "fuente": "noticia"
   },
   {
@@ -138,7 +124,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.147,
+   "aporte": -0.146,
    "fuente": "noticia"
   },
   {
@@ -147,7 +133,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.13,
+   "aporte": -0.129,
    "fuente": "noticia"
   },
   {
@@ -156,7 +142,7 @@
    "title_es": "Se anticipa alza de tasas de la Fed mientras sube Wall Street",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.125,
+   "aporte": -0.124,
    "fuente": "noticia"
   }
  ],
