@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-09T14:39:38+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-09
+Última corrida: **2026-12-09T15:38:42+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-09
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -79,51 +79,51 @@ Ninguno.
 | Serie | OK | Último | Nota |
 |---|---|---|---|
 | AAPL | sí | 2026-12-09 | yahoo |
-| AC.MX | sí | 2026-12-08 | yahoo |
+| AC.MX | sí | 2026-12-09 | yahoo |
 | ADA | sí | 2026-12-09 | binance |
-| ALSEA.MX | sí | 2026-12-08 | yahoo |
-| AMXB.MX | sí | 2026-12-08 | yahoo |
+| ALSEA.MX | sí | 2026-12-09 | yahoo |
+| AMXB.MX | sí | 2026-12-09 | yahoo |
 | AMZN | sí | 2026-12-09 | yahoo |
-| ASURB.MX | sí | 2026-12-08 | yahoo |
+| ASURB.MX | sí | 2026-12-09 | yahoo |
 | AVAX | sí | 2026-12-09 | binance |
-| BBAJIOO.MX | sí | 2026-12-08 | yahoo |
+| BBAJIOO.MX | sí | 2026-12-09 | yahoo |
 | BCH | sí | 2026-12-09 | binance |
-| BIMBOA.MX | sí | 2026-12-08 | yahoo |
+| BIMBOA.MX | sí | 2026-12-09 | yahoo |
 | BTC | sí | 2026-12-09 | binance |
-| CEMEXCPO.MX | sí | 2026-12-08 | yahoo |
+| CEMEXCPO.MX | sí | 2026-12-09 | yahoo |
 | DIA | sí | 2026-12-09 | yahoo |
 | DOGE | sí | 2026-12-09 | binance |
 | DOT | sí | 2026-12-09 | binance |
 | ETH | sí | 2026-12-09 | binance |
-| FEMSAUBD.MX | sí | 2026-12-08 | yahoo |
-| GAPB.MX | sí | 2026-12-08 | yahoo |
-| GFNORTEO.MX | sí | 2026-12-08 | yahoo |
+| FEMSAUBD.MX | sí | 2026-12-09 | yahoo |
+| GAPB.MX | sí | 2026-12-09 | yahoo |
+| GFNORTEO.MX | sí | 2026-12-09 | yahoo |
 | GLD | sí | 2026-12-09 | yahoo |
-| GMEXICOB.MX | sí | 2026-12-08 | yahoo |
+| GMEXICOB.MX | sí | 2026-12-09 | yahoo |
 | GOOGL | sí | 2026-12-09 | yahoo |
-| GRUMAB.MX | sí | 2026-12-08 | yahoo |
+| GRUMAB.MX | sí | 2026-12-09 | yahoo |
 | IWM | sí | 2026-12-09 | yahoo |
 | JPM | sí | 2026-12-09 | yahoo |
-| KIMBERA.MX | sí | 2026-12-08 | yahoo |
-| KOFUBL.MX | sí | 2026-12-08 | yahoo |
+| KIMBERA.MX | sí | 2026-12-09 | yahoo |
+| KOFUBL.MX | sí | 2026-12-09 | yahoo |
 | LINK | sí | 2026-12-09 | binance |
-| LIVEPOLC-1.MX | sí | 2026-12-08 | yahoo |
+| LIVEPOLC-1.MX | sí | 2026-12-09 | yahoo |
 | LTC | sí | 2026-12-09 | binance |
 | META | sí | 2026-12-09 | yahoo |
 | MSFT | sí | 2026-12-09 | yahoo |
 | MXN=X | sí | 2026-12-09 | yahoo |
-| NAFTRACISHRS.MX | sí | 2026-12-08 | yahoo |
+| NAFTRACISHRS.MX | sí | 2026-12-09 | yahoo |
 | NVDA | sí | 2026-12-09 | yahoo |
-| OMAB.MX | sí | 2026-12-08 | yahoo |
-| ORBIA.MX | sí | 2026-12-08 | yahoo |
-| PINFRA.MX | sí | 2026-12-08 | yahoo |
+| OMAB.MX | sí | 2026-12-09 | yahoo |
+| ORBIA.MX | sí | 2026-12-09 | yahoo |
+| PINFRA.MX | sí | 2026-12-09 | yahoo |
 | QQQ | sí | 2026-12-09 | yahoo |
 | SMH | sí | 2026-12-09 | yahoo |
 | SOL | sí | 2026-12-09 | binance |
 | SPY | sí | 2026-12-09 | yahoo |
 | TRX | sí | 2026-12-09 | binance |
 | TSLA | sí | 2026-12-09 | yahoo |
-| WALMEX.MX | sí | 2026-12-08 | yahoo |
+| WALMEX.MX | sí | 2026-12-09 | yahoo |
 | WMT | sí | 2026-12-09 | yahoo |
 | XLE | sí | 2026-12-09 | yahoo |
 | XLF | sí | 2026-12-09 | yahoo |
@@ -135,9 +135,9 @@ Ninguno.
 | XLY | sí | 2026-12-09 | yahoo |
 | XOM | sí | 2026-12-09 | yahoo |
 | XRP | sí | 2026-12-09 | binance |
-| ^MXX | sí | 2026-12-08 | yahoo |
+| ^MXX | sí | 2026-12-09 | yahoo |
 | ^VIX | sí | 2026-12-09 | yahoo |
-| contexto_v42 | sí | 2026-12-09T13:40:16Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-09T14:39:42Z | RISK_OFF |
 | fear_greed | sí | 2026-12-09 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-08 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-08 | wikimedia |

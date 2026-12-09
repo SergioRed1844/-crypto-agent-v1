@@ -446,7 +446,6 @@
   }
  },
  "runs": [
-  "2026-12-07T04:12:56+00:00",
   "2026-12-07T05:12:07+00:00",
   "2026-12-07T05:12:46+00:00",
   "2026-12-07T06:11:16+00:00",
@@ -505,9 +504,10 @@
   "2026-12-09T11:42:15+00:00",
   "2026-12-09T12:41:20+00:00",
   "2026-12-09T13:40:27+00:00",
-  "2026-12-09T14:39:38+00:00"
+  "2026-12-09T14:39:38+00:00",
+  "2026-12-09T15:38:42+00:00"
  ],
- "last_scan_utc": "2026-12-09T14:39:38+00:00",
+ "last_scan_utc": "2026-12-09T15:38:42+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -516,7 +516,7 @@
   },
   "AC.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "ADA": {
@@ -526,12 +526,12 @@
   },
   "ALSEA.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "AMXB.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "AMZN": {
@@ -541,7 +541,7 @@
   },
   "ASURB.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "AVAX": {
@@ -551,7 +551,7 @@
   },
   "BBAJIOO.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "BCH": {
@@ -561,7 +561,7 @@
   },
   "BIMBOA.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "BTC": {
@@ -571,7 +571,7 @@
   },
   "CEMEXCPO.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "DIA": {
@@ -596,17 +596,17 @@
   },
   "FEMSAUBD.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "GAPB.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "GFNORTEO.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "GLD": {
@@ -616,7 +616,7 @@
   },
   "GMEXICOB.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "GOOGL": {
@@ -626,7 +626,7 @@
   },
   "GRUMAB.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "IWM": {
@@ -641,12 +641,12 @@
   },
   "KIMBERA.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "KOFUBL.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "LINK": {
@@ -656,7 +656,7 @@
   },
   "LIVEPOLC-1.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "LTC": {
@@ -681,7 +681,7 @@
   },
   "NAFTRACISHRS.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "NVDA": {
@@ -691,17 +691,17 @@
   },
   "OMAB.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "ORBIA.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "PINFRA.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "QQQ": {
@@ -736,7 +736,7 @@
   },
   "WALMEX.MX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "WMT": {
@@ -796,7 +796,7 @@
   },
   "^MXX": {
    "ok": true,
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "nota": "yahoo"
   },
   "^VIX": {
@@ -896,7 +896,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-09T13:40:16Z",
+   "last": "2026-12-09T14:39:42Z",
    "nota": "RISK_OFF"
   }
  },
@@ -908,7 +908,5 @@
   "2026-12": 41
  },
  "last_digest_date": "2026-12-09",
- "notify_log": [
-  "comentario en #41"
- ]
+ "notify_log": []
 }
