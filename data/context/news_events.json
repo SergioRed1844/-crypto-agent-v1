@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09T14:39:42Z",
+ "updated_utc": "2026-12-09T15:38:31Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -12502,6 +12502,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-09T06:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "Fed Independence / Rate Pressu",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "El presidente presiona a la Reserva Federal sobre las tasas de interés",
+   "source_url": "https://wjdx.iheart.com/content/2026-12-09-president-reportedly-pressures-fed-over-interest-rates/",
+   "source_title": "wjdx.iheart.com",
+   "confidence": 0.7,
+   "origin": "gemini/GDELT",
+   "id": "news-president-reportedly-pressures-fed-over-interest-r-2026-12-09",
+   "date": "2026-12-09",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "15:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-09T15:15:00Z"
   }
  ]
 }
