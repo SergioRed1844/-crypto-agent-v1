@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-09T21:38:45Z",
+ "generated_utc": "2026-12-09T22:32:50Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.069,
- "event_risk": 0.531,
+ "bias": -0.071,
+ "event_risk": 0.544,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 52,
  "reasons": [
-  "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 68450).",
+  "Alerta on-chain alta: Ballena dormida movió 2,525 BTC con ≥5 años (2,525 con ≥10); el input más viejo tenía 15.1 años.",
   "Stablecoins -3.37% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.299,
+   "riesgo": 0.311,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.227,
+   "riesgo": 0.236,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -79,7 +79,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.297,
+   "aporte": 0.296,
    "fuente": "noticia"
   },
   {
@@ -106,7 +106,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.198,
+   "aporte": 0.197,
    "fuente": "noticia"
   },
   {
@@ -115,7 +115,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.173,
+   "aporte": 0.172,
    "fuente": "noticia"
   },
   {
@@ -142,26 +142,11 @@
    "title_es": "Se anticipa alza de tasas de la Fed mientras sube Wall Street",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.124,
+   "aporte": -0.123,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "EARLY_MINER-f36f4515cfef3c996010df40302028a31b4dd7af96cf94cdfce682f35284f6d0",
-   "type": "EARLY_MINER",
-   "severity": "alta",
-   "txid": "f36f4515cfef3c996010df40302028a31b4dd7af96cf94cdfce682f35284f6d0",
-   "block_height": 979200,
-   "block_time_utc": "2026-12-07T21:38:04Z",
-   "detected_utc": "2026-12-07T21:58:31Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 68450,
-   "n_inputs": 1,
-   "detail_es": "Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 68450).",
-   "url": "https://mempool.space/tx/f36f4515cfef3c996010df40302028a31b4dd7af96cf94cdfce682f35284f6d0",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "DORMANT_WHALE-df17c4ac24c05aee1e3ab59d8356121e1a63443cbd2e54e28d0095f8ef7bc00e",
    "type": "DORMANT_WHALE",
@@ -224,6 +209,21 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 14646); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/77972c631af041dd05d89a02fcbd10babe4489372b014762ba83c1fab7c02a48",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-fa3725e823f501d43e4db17cf21ff6bad7fd40bc6c16447ba714ebfdee14b9bb",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "fa3725e823f501d43e4db17cf21ff6bad7fd40bc6c16447ba714ebfdee14b9bb",
+   "block_height": 979350,
+   "block_time_utc": "2026-12-09T00:16:54Z",
+   "detected_utc": "2026-12-09T06:06:26Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 29711,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29711); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/fa3725e823f501d43e4db17cf21ff6bad7fd40bc6c16447ba714ebfdee14b9bb",
    "action": "RISK_OFF_BLOCK"
   }
  ],
