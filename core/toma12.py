@@ -70,24 +70,37 @@ def resumen_ops(df: pd.DataFrame, meta=META, ventana=VENTANA) -> dict:
     return out
 
 
-def cartera(P: pd.DataFrame, seed: int, lugares=10, meta=META, stop=None, mantener=False, costo=COSTO, isr=ISR):
-    """Simula 10 lugares con capital 1. Devuelve (serie de valor diario, ventas, valor atrapado al final)."""
+def cartera(P: pd.DataFrame, seed: int, lugares=10, meta=META, stop=None, mantener=False, costo=COSTO, isr=ISR,
+            limite=None, mitad=False, tope2=0.25):
+    """Simula 10 lugares con capital 1. Devuelve (serie de valor diario, ventas, valor atrapado al final).
+
+    meta: vende todo al cerrar >= +meta (o, con mitad=True, vende la mitad y la otra mitad se vende si regresa al
+    costo o llega a +tope2). stop: vende todo si cierra <= stop. limite: días hábiles máximos sin llegar a la meta;
+    al cumplirse se vende como esté. Al vender, todo el dinero del lugar compra otra acción al azar (no repetida).
+    Impuesto: isr sobre la ganancia realizada; las pérdidas realizadas restan impuesto (supuesto de compensación).
+    """
     rng = np.random.default_rng(seed)
     X = P.to_numpy(float)
     T, N = X.shape
     disponible = ~np.isnan(X)
     tk = np.full(lugares, -1)
-    entrada = np.zeros(lugares)
-    base = np.zeros(lugares)
-    acc = np.zeros(lugares)
+    entrada, base, acc, caja = (np.zeros(lugares) for _ in range(4))
+    dia = np.zeros(lugares, dtype=int)
+    medio = np.zeros(lugares, dtype=bool)
 
     def comprar(j, t, dinero):
-        ok = np.flatnonzero(disponible[t])
-        ok = np.setdiff1d(ok, tk[tk >= 0])
+        ok = np.setdiff1d(np.flatnonzero(disponible[t]), tk[tk >= 0])
         k = int(rng.choice(ok))
-        tk[j], entrada[j] = k, X[t, k]
+        tk[j], entrada[j], dia[j], medio[j], caja[j] = k, X[t, k], t, False, 0.0
         acc[j] = dinero * (1 - costo) / X[t, k]
         base[j] = dinero
+
+    def vender(j, p, frac=1.0):
+        bruto = acc[j] * frac * p * (1 - costo)
+        b = base[j] * frac
+        acc[j] -= acc[j] * frac
+        base[j] -= b
+        return bruto - isr * (bruto - b)
 
     for j in range(lugares):
         comprar(j, 0, 1.0 / lugares)
@@ -97,16 +110,41 @@ def cartera(P: pd.DataFrame, seed: int, lugares=10, meta=META, stop=None, manten
         px = np.where(np.isnan(px), entrada, px)  # respaldo; P viene con ffill desde que cotiza
         if not mantener:
             r = px / entrada - 1
-            for j in np.flatnonzero((r >= meta) | ((r <= stop) if stop is not None else False)):
-                bruto = acc[j] * px[j] * (1 - costo)
-                neto = bruto - isr * max(0.0, bruto - base[j])
-                ventas += 1
-                comprar(j, t, neto)
-                px[j] = X[t, tk[j]]
-        valor[t] = float((acc * px).sum())
+            for j in range(lugares):
+                if mitad and medio[j]:
+                    if r[j] <= 0 or r[j] >= tope2:
+                        dinero = vender(j, px[j]) + caja[j]
+                        ventas += 1
+                        comprar(j, t, dinero)
+                elif r[j] >= meta:
+                    ventas += 1
+                    if mitad:
+                        caja[j] += vender(j, px[j], 0.5)
+                        medio[j] = True
+                    else:
+                        comprar(j, t, vender(j, px[j]))
+                elif (stop is not None and r[j] <= stop) or (limite is not None and t - dia[j] >= limite):
+                    ventas += 1
+                    comprar(j, t, vender(j, px[j]))
+                px[j] = X[t, tk[j]] if not np.isnan(X[t, tk[j]]) else px[j]
+        valor[t] = float((acc * px).sum() + caja.sum())
     px = X[-1, tk]
     atrapado = float((acc * px)[(px / entrada - 1) <= -0.20].sum() / valor[-1])
     return pd.Series(valor, index=P.index), ventas, atrapado
+
+
+def historial(tks: list[str], start: str) -> dict:
+    """Cierres y máximos diarios desde `start` (solo precios públicos; los costos se cruzan fuera del repositorio)."""
+    import yfinance as yf
+    out = {}
+    for t in tks:
+        try:
+            d = yf.download(t, start=start, auto_adjust=False, progress=False, threads=False)
+            out[t] = {str(i.date()): [round(float(h), 4), round(float(c), 4)]
+                      for i, h, c in zip(d.index, d["High"].squeeze(), d["Close"].squeeze())}
+        except Exception as e:  # noqa: BLE001
+            out[t] = {"error": type(e).__name__}
+    return out
 
 
 def anuales(v: pd.Series) -> pd.Series:
@@ -159,6 +197,11 @@ def main(out_dir: str) -> None:
     res["cartera"]["regla_12_stop_12"] = resumen_cartera(P, stop=STOP)
     res["cartera"]["mantener_10_iniciales"] = resumen_cartera(P, mantener=True)
     res["cartera"]["regla_12_sin_costos"] = resumen_cartera(P, costo=0.0, isr=0.0)
+    res["cartera"]["regla_12_o_6_meses"] = resumen_cartera(P, limite=126)
+    res["cartera"]["regla_12_o_3_meses"] = resumen_cartera(P, limite=63)
+    res["cartera"]["regla_12_o_6_meses_stop_20"] = resumen_cartera(P, limite=126, stop=-0.20)
+    res["cartera"]["mitad_12_resto_costo_o_25"] = resumen_cartera(P, mitad=True)
+    res["historial"] = historial(POSICIONES + ["NU"], "2026-10-28")
     spy = D["SPY"].dropna()
     spy = spy[spy.index >= P.index[0]]
     yrs = (spy.index[-1] - spy.index[0]).days / 365.25
