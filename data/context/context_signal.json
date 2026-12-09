@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-09T19:35:23Z",
+ "generated_utc": "2026-12-09T19:40:25Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.066,
- "event_risk": 0.808,
+ "event_risk": 0.809,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 52,
@@ -36,7 +36,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.275,
+   "riesgo": 0.276,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -50,7 +50,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.208,
+   "riesgo": 0.209,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -156,7 +156,7 @@
    "title_es": "Se anticipa alza de tasas de la Fed mientras sube Wall Street",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.127,
+   "aporte": -0.126,
    "fuente": "noticia"
   }
  ],
