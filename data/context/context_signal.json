@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T07:25:12Z",
+ "generated_utc": "2026-12-10T07:31:36Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.326,
- "event_risk": 0.658,
+ "event_risk": 0.66,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 63,
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.45,
+   "riesgo": 0.452,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.341,
+   "riesgo": 0.342,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
