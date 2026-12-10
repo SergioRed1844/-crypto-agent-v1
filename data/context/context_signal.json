@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T10:22:45Z",
+ "generated_utc": "2026-12-10T10:46:54Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.321,
- "event_risk": 0.716,
+ "bias": -0.32,
+ "event_risk": 0.724,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 62,
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.509,
+   "riesgo": 0.518,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.386,
+   "riesgo": 0.392,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -74,7 +74,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.282,
+   "aporte": -0.281,
    "fuente": "noticia"
   },
   {
@@ -83,7 +83,7 @@
    "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.213,
+   "aporte": -0.212,
    "fuente": "noticia"
   },
   {
@@ -101,7 +101,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.201,
+   "aporte": 0.2,
    "fuente": "noticia"
   },
   {
