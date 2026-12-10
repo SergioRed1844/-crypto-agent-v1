@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-10T14:19:31Z",
+ "generated_utc": "2026-12-10T15:18:45Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.314,
- "event_risk": 0.744,
+ "bias": -0.256,
+ "event_risk": 0.571,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 62,
+ "confidence": 60,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29764); puede ser otro minero temprano, no Satoshi: bloquea ",
   "Stablecoins -2.88% en 30 días (liquidez saliendo)"
@@ -30,20 +30,6 @@
    "en_ventana": true
   },
   {
-   "id": "cpi-2026-12-10",
-   "utc": "2026-12-10T13:30:00Z",
-   "title_es": "IPC/CPI EE.UU. (nov-2026)",
-   "category": "MACRO_DATA",
-   "status": "confirmed",
-   "magnitud": 0.404,
-   "riesgo": 0.404,
-   "ventana": [
-    "2026-12-10T11:30:00Z",
-    "2026-12-10T14:30:00Z"
-   ],
-   "en_ventana": true
-  },
-  {
    "id": "prop-ch-snb-evaluacion-trimestral-de-politica-monetaria-2026-12-10",
    "utc": "2026-12-10T12:00:00Z",
    "title_es": "CH SNB: Evaluación trimestral de política monetaria",
@@ -60,12 +46,21 @@
  ],
  "recent": [
   {
+   "id": "news-inflation-cooled-a-little-in-november-due-to-a-dec-2026-12-10",
+   "date": "2026-12-10",
+   "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
+   "category": "MACRO_DATA",
+   "stance": "pro",
+   "aporte": 0.375,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-fdic-shutters-6bn-indiana-lender-in-biggest-bank-f-2026-11-28",
    "date": "2026-11-28",
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.283,
+   "aporte": 0.282,
    "fuente": "noticia"
   },
   {
@@ -74,7 +69,16 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.273,
+   "aporte": -0.271,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-november-inflation-holds-at-3-7-as-cheaper-gas-pul-2026-12-10",
+   "date": "2026-12-10",
+   "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.265,
    "fuente": "noticia"
   },
   {
@@ -83,7 +87,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.208,
+   "aporte": -0.207,
    "fuente": "noticia"
   },
   {
@@ -96,21 +100,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-yen-hits-4-month-low-against-dollar-after-fed-rate-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
-   "category": "MACRO_DATA",
-   "stance": "anti",
-   "aporte": -0.197,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
    "date": "2026-12-09",
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.173,
+   "aporte": 0.171,
    "fuente": "noticia"
   },
   {
@@ -120,15 +115,6 @@
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
    "aporte": 0.161,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-bitcoin-falls-sharply-while-us-stocks-swing-in-the-2026-12-03",
-   "date": "2026-12-03",
-   "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
-   "category": "CRYPTO_STRUCTURAL",
-   "stance": "anti",
-   "aporte": -0.139,
    "fuente": "noticia"
   }
  ],
