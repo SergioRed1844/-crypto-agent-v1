@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-10T18:16:08Z",
+ "updated_utc": "2026-12-10T19:15:16Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -13250,6 +13250,27 @@
    "confidence": 0.8,
    "origin": "gemini/GDELT",
    "id": "news-fed-ignores-trump-but-it-firing-at-the-wrong-targe-2026-12-10",
+   "date": "2026-12-10",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "15:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-10T15:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "rate_hike_impact",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Alza de tasas de la Fed impacta en el coste de endeudamiento",
+   "source_url": "https://www.texarkanagazette.com/news/2026/dec/10/fed-rate-hike-will-hit-those-with-credit-card/",
+   "source_title": "texarkanagazette.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-rate-hike-will-hit-those-with-credit-card-debt-2026-12-10",
    "date": "2026-12-10",
    "status": "happened",
    "scheduled": false,
