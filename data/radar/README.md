@@ -1,12 +1,16 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-10T21:14:10+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-10
+Última corrida: **2026-12-10T22:13:08+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-10
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
 ## Candidatos de la última corrida
 
-Ninguno.
+| Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
+|---|---|---|---|---|---|---|---|
+| VIGILANCIA | GFNORTEO.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 37% | 31% | +0.3% |
+| VIGILANCIA | FEMSAUBD.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 33% | 28% | +0.2% |
+| VIGILANCIA | OMAB.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 38% | 32% | +0.3% |
 
 ## Alertas enviadas (últimas 15)
 
@@ -40,37 +44,37 @@ Ninguno.
 | Choque del peso con BMV castigada | bmv | 7 d | 101 | 33% | 28% | 31% | 49% | +0.0% |
 | Choque del peso con BMV castigada | bmv | 30 d | 75 | 45% | 36% | 40% | 54% | +0.4% |
 | Choque del peso con BMV castigada | bmv | 90 d | 74 | 47% | 44% | 46% | 54% | +0.2% |
-| Reversión tras choque político/comercial | bmv | 7 d | 9 | 31% | 25% | 26% | 92% | -0.0% |
+| Reversión tras choque político/comercial | bmv | 7 d | 9 | 31% | 25% | 26% | 92% | -0.1% |
 | Reversión tras choque político/comercial | bmv | 30 d | 9 | 54% | 34% | 36% | 91% | +0.2% |
 | Reversión tras choque político/comercial | bmv | 90 d | 9 | 54% | 42% | 43% | 91% | +0.1% |
 | Reversión tras choque político/comercial | crypto | 7 d | 4 | 38% | 40% | 40% | 96% | -0.0% |
 | Reversión tras choque político/comercial | crypto | 30 d | 4 | 43% | 42% | 42% | 96% | +0.0% |
 | Reversión tras choque político/comercial | crypto | 90 d | 4 | 33% | 45% | 44% | 96% | +0.0% |
-| Reversión tras choque político/comercial | us | 7 d | 10 | 28% | 29% | 29% | 90% | -0.1% |
+| Reversión tras choque político/comercial | us | 7 d | 10 | 28% | 29% | 29% | 90% | -0.2% |
 | Reversión tras choque político/comercial | us | 30 d | 8 | 50% | 36% | 38% | 90% | +0.2% |
-| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 91% | +0.2% |
+| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 90% | +0.2% |
 | Miedo de hogares (FEARS) alto | bmv | 7 d | 3 | 38% | 16% | 16% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 30 d | 3 | 38% | 26% | 26% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 90 d | 3 | 62% | 34% | 35% | 98% | +0.1% |
 | Miedo de hogares (FEARS) alto | us | 7 d | 13 | 39% | 24% | 25% | 93% | +0.0% |
 | Miedo de hogares (FEARS) alto | us | 30 d | 11 | 43% | 32% | 32% | 93% | +0.1% |
-| Miedo de hogares (FEARS) alto | us | 90 d | 11 | 48% | 39% | 40% | 93% | +0.0% |
+| Miedo de hogares (FEARS) alto | us | 90 d | 11 | 48% | 39% | 40% | 93% | +0.1% |
 | Pánico sin daño real | bmv | 7 d | 49 | 38% | 27% | 31% | 63% | +0.3% |
 | Pánico sin daño real | bmv | 30 d | 36 | 49% | 36% | 40% | 68% | +0.1% |
 | Pánico sin daño real | bmv | 90 d | 36 | 47% | 43% | 44% | 68% | +0.0% |
 | Pánico sin daño real | crypto | 7 d | 24 | 43% | 41% | 41% | 76% | -0.0% |
-| Pánico sin daño real | crypto | 30 d | 19 | 26% | 43% | 40% | 84% | -0.1% |
+| Pánico sin daño real | crypto | 30 d | 19 | 26% | 43% | 40% | 84% | -0.2% |
 | Pánico sin daño real | crypto | 90 d | 19 | 42% | 46% | 45% | 80% | -0.1% |
-| Pánico sin daño real | us | 7 d | 87 | 41% | 26% | 35% | 40% | +0.3% |
-| Pánico sin daño real | us | 30 d | 62 | 47% | 34% | 41% | 47% | +0.5% |
+| Pánico sin daño real | us | 7 d | 87 | 41% | 26% | 35% | 39% | +0.3% |
+| Pánico sin daño real | us | 30 d | 62 | 47% | 34% | 41% | 47% | +0.6% |
 | Pánico sin daño real | us | 90 d | 61 | 47% | 41% | 44% | 47% | +0.4% |
 | Retroceso dentro de tendencia alcista | bmv | 7 d | 497 | 36% | 29% | 35% | 18% | +0.5% |
 | Retroceso dentro de tendencia alcista | bmv | 30 d | 223 | 39% | 38% | 39% | 32% | +0.2% |
-| Retroceso dentro de tendencia alcista | bmv | 90 d | 222 | 46% | 45% | 45% | 31% | +0.2% |
+| Retroceso dentro de tendencia alcista | bmv | 90 d | 222 | 46% | 45% | 46% | 31% | +0.2% |
 | Retroceso dentro de tendencia alcista | crypto | 7 d | 80 | 45% | 41% | 43% | 55% | +0.1% |
 | Retroceso dentro de tendencia alcista | crypto | 30 d | 42 | 39% | 42% | 41% | 71% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 40 | 40% | 44% | 43% | 71% | +0.0% |
-| Retroceso dentro de tendencia alcista | us | 7 d | 425 | 38% | 33% | 37% | 20% | +0.2% |
+| Retroceso dentro de tendencia alcista | us | 7 d | 425 | 38% | 33% | 37% | 20% | +0.3% |
 | Retroceso dentro de tendencia alcista | us | 30 d | 201 | 41% | 39% | 40% | 33% | +0.2% |
 | Retroceso dentro de tendencia alcista | us | 90 d | 199 | 48% | 45% | 47% | 33% | +0.3% |
 
@@ -137,7 +141,7 @@ Ninguno.
 | XRP | sí | 2026-12-10 | binance |
 | ^MXX | sí | 2026-12-10 | yahoo |
 | ^VIX | sí | 2026-12-10 | yahoo |
-| contexto_v42 | sí | 2026-12-10T20:14:40Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-10T21:13:46Z | RISK_OFF |
 | fear_greed | sí | 2026-12-10 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-09 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-09 | wikimedia |

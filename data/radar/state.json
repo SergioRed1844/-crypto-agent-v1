@@ -443,10 +443,21 @@
   "BCH|PANICO_SIN_DANO|2026-12-04": {
    "level": "VIGILANCIA",
    "utc": "2026-12-05T00:56:56+00:00"
+  },
+  "GFNORTEO.MX|PULLBACK_TENDENCIA|2026-12-10": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-10T22:13:08+00:00"
+  },
+  "FEMSAUBD.MX|PULLBACK_TENDENCIA|2026-12-10": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-10T22:13:08+00:00"
+  },
+  "OMAB.MX|PULLBACK_TENDENCIA|2026-12-10": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-10T22:13:08+00:00"
   }
  },
  "runs": [
-  "2026-12-08T13:44:49+00:00",
   "2026-12-08T14:43:51+00:00",
   "2026-12-08T15:42:58+00:00",
   "2026-12-08T16:42:03+00:00",
@@ -505,9 +516,10 @@
   "2026-12-10T19:15:25+00:00",
   "2026-12-10T19:16:07+00:00",
   "2026-12-10T20:14:55+00:00",
-  "2026-12-10T21:14:10+00:00"
+  "2026-12-10T21:14:10+00:00",
+  "2026-12-10T22:13:08+00:00"
  ],
- "last_scan_utc": "2026-12-10T21:14:10+00:00",
+ "last_scan_utc": "2026-12-10T22:13:08+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -896,12 +908,55 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-10T20:14:40Z",
+   "last": "2026-12-10T21:13:46Z",
    "nota": "RISK_OFF"
   }
  },
  "skipped": [],
- "last_candidates": [],
+ "last_candidates": [
+  {
+   "sym": "GFNORTEO.MX",
+   "cls": "bmv",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-10",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
+   ],
+   "p": 0.372,
+   "base": 0.313,
+   "ret": 0.0032,
+   "h": 7
+  },
+  {
+   "sym": "FEMSAUBD.MX",
+   "cls": "bmv",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-10",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
+   ],
+   "p": 0.332,
+   "base": 0.276,
+   "ret": 0.002,
+   "h": 7
+  },
+  {
+   "sym": "OMAB.MX",
+   "cls": "bmv",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-10",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
+   ],
+   "p": 0.376,
+   "base": 0.316,
+   "ret": 0.0028,
+   "h": 7
+  }
+ ],
  "digest_issue": {
   "2026-10": 5,
   "2026-11": 11,
