@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T01:30:22Z",
+ "generated_utc": "2026-12-10T02:29:28Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.33,
- "event_risk": 0.588,
+ "bias": -0.328,
+ "event_risk": 0.568,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 63,
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.352,
+   "riesgo": 0.366,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,26 +36,12 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.266,
+   "riesgo": 0.278,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
    ],
    "en_ventana": false
-  },
-  {
-   "id": "prop-decision-de-tipos-de-interes-del-banco-de-canada-b-2026-12-09",
-   "utc": "2026-12-09T12:00:00Z",
-   "title_es": "Decisión de tipos de interés del Banco de Canadá (BoC)",
-   "category": "MONETARY_POLICY",
-   "status": "proposed",
-   "magnitud": 0.165,
-   "riesgo": 0.082,
-   "ventana": [
-    "2026-12-08T18:00:00Z",
-    "2026-12-10T02:00:00Z"
-   ],
-   "en_ventana": true
   },
   {
    "id": "prop-ch-snb-evaluacion-trimestral-de-politica-monetaria-2026-12-10",
@@ -79,7 +65,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.304,
+   "aporte": -0.301,
    "fuente": "noticia"
   },
   {
@@ -88,7 +74,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.294,
+   "aporte": 0.293,
    "fuente": "noticia"
   },
   {
@@ -97,7 +83,7 @@
    "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.257,
+   "aporte": -0.252,
    "fuente": "noticia"
   },
   {
@@ -106,7 +92,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.216,
+   "aporte": -0.215,
    "fuente": "noticia"
   },
   {
@@ -115,7 +101,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.206,
+   "aporte": 0.205,
    "fuente": "noticia"
   },
   {
@@ -124,7 +110,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.192,
+   "aporte": 0.19,
    "fuente": "noticia"
   },
   {
@@ -133,7 +119,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.17,
+   "aporte": 0.169,
    "fuente": "noticia"
   },
   {
@@ -142,7 +128,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.145,
+   "aporte": -0.144,
    "fuente": "noticia"
   }
  ],
