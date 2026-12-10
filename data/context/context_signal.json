@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-10T09:23:48Z",
+ "generated_utc": "2026-12-10T10:22:45Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.323,
- "event_risk": 0.696,
+ "bias": -0.321,
+ "event_risk": 0.716,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 62,
  "reasons": [
-  "Alerta on-chain alta: Ballena dormida movió 2,525 BTC con ≥5 años (2,525 con ≥10); el input más viejo tenía 15.1 años.",
+  "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29764); puede ser otro minero temprano, no Satoshi: bloquea ",
   "Stablecoins -2.88% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.489,
+   "riesgo": 0.509,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.37,
+   "riesgo": 0.386,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -65,7 +65,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.287,
+   "aporte": 0.286,
    "fuente": "noticia"
   },
   {
@@ -74,7 +74,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.284,
+   "aporte": -0.282,
    "fuente": "noticia"
   },
   {
@@ -83,7 +83,7 @@
    "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.218,
+   "aporte": -0.213,
    "fuente": "noticia"
   },
   {
@@ -92,7 +92,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.211,
+   "aporte": -0.21,
    "fuente": "noticia"
   },
   {
@@ -110,7 +110,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.18,
+   "aporte": 0.178,
    "fuente": "noticia"
   },
   {
@@ -119,7 +119,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.165,
+   "aporte": 0.164,
    "fuente": "noticia"
   },
   {
@@ -133,23 +133,6 @@
   }
  ],
  "alerts": [
-  {
-   "id": "DORMANT_WHALE-df17c4ac24c05aee1e3ab59d8356121e1a63443cbd2e54e28d0095f8ef7bc00e",
-   "type": "DORMANT_WHALE",
-   "severity": "alta",
-   "txid": "df17c4ac24c05aee1e3ab59d8356121e1a63443cbd2e54e28d0095f8ef7bc00e",
-   "block_height": 979265,
-   "block_time_utc": "2026-12-08T09:45:09Z",
-   "detected_utc": "2026-12-08T09:49:32Z",
-   "btc_moved": 2524.58063292,
-   "max_age_years": 15.14,
-   "btc_aged_5y": 2524.58063292,
-   "btc_aged_10y": 2524.58063292,
-   "n_inputs": 25,
-   "detail_es": "Ballena dormida movió 2,525 BTC con ≥5 años (2,525 con ≥10); el input más viejo tenía 15.1 años.",
-   "url": "https://mempool.space/tx/df17c4ac24c05aee1e3ab59d8356121e1a63443cbd2e54e28d0095f8ef7bc00e",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "SATOSHI_ERA-c2197a6f160ddb03b19aa7cdcf5477c4a6c8ea0a496fda4af924b3c5201f1a3f",
    "type": "SATOSHI_ERA",
@@ -208,6 +191,21 @@
    "n_inputs": 1,
    "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 14050); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
    "url": "https://mempool.space/tx/c5dd3c690094be81262649865184a20b873ddacc69350ccc3aa33362011553b5",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "SATOSHI_ERA-c98f16b9e8500330143f897fa05886b1d62b129be9177600e8702e7d5f061c4b",
+   "type": "SATOSHI_ERA",
+   "severity": "alta",
+   "txid": "c98f16b9e8500330143f897fa05886b1d62b129be9177600e8702e7d5f061c4b",
+   "block_height": 979351,
+   "block_time_utc": "2026-12-09T00:31:08Z",
+   "detected_utc": "2026-12-09T06:06:40Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 14999,
+   "n_inputs": 1,
+   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 14999); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
+   "url": "https://mempool.space/tx/c98f16b9e8500330143f897fa05886b1d62b129be9177600e8702e7d5f061c4b",
    "action": "RISK_OFF_BLOCK"
   }
  ],
