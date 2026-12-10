@@ -1,7 +1,0 @@
-{
- "title": "[CryptoAgent contexto] RISK_OFF — 2026-12-10T10:46:54Z",
- "body": "Alerta on-chain ALTA: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 68426). https://mempool.space/tx/21d712fe906a718925f30bd3ba94d6f31313457578a78c690f4199fb1316f7d3\n\nModo PAPEL: ninguna orden real.",
- "messages": [
-  "Alerta on-chain ALTA: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 68426). https://mempool.space/tx/21d712fe906a718925f30bd3ba94d6f31313457578a78c690f4199fb1316f7d3"
- ]
-}
