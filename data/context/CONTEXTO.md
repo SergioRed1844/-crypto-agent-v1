@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-10T23:11:58Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-10T23:16:34Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.25 · riesgo de evento 0.57 · tamaño ×0.0 · VETO a compras
 
@@ -17,7 +17,7 @@ Actualizado 2026-12-10T23:11:58Z UTC. Se recalcula cada hora; el calendario y lo
 | Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.318 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.275 |
 | La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.253 |
-| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.225 |
+| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.224 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.202 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.193 |
 | Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.160 |
@@ -30,13 +30,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-10T23:11:58Z",
+ "inicio": "2026-12-10T23:16:34Z",
  "onchain": {
   "scanned": [
-   979604,
-   979611
+   979612,
+   979614
   ],
-  "calls": 146,
+  "calls": 35,
   "stopped": null,
   "nuevas": 0
  },
