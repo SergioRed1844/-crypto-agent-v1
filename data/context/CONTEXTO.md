@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-10T15:23:59Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-10T16:17:58Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.26 · riesgo de evento 0.57 · tamaño ×0.0 · VETO a compras
 
@@ -14,14 +14,14 @@ Actualizado 2026-12-10T15:23:59Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.374 |
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.282 |
-| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.270 |
-| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.264 |
+| Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.367 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.281 |
+| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.268 |
+| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.259 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.207 |
-| Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.198 |
-| Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.171 |
-| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.161 |
+| Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.197 |
+| Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.170 |
+| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.160 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,23 +30,23 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-10T15:23:59Z",
+ "inicio": "2026-12-10T16:17:58Z",
  "onchain": {
   "scanned": [
-   979565,
-   979569
+   979570,
+   979575
   ],
-  "calls": 80,
+  "calls": 110,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
   "titulares": 41,
-  "eventos": 19,
-  "urgentes": 18,
+  "eventos": 21,
+  "urgentes": 17,
   "metodo": "gemini",
-  "agregados": 1
+  "agregados": 0
  },
  "gemini": {
   "model": "gemini-3.8-flash",
