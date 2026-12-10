@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T11:25:29Z",
+ "generated_utc": "2026-12-10T12:21:15Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.319,
- "event_risk": 0.736,
+ "bias": -0.317,
+ "event_risk": 0.744,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 62,
@@ -22,12 +22,12 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.532,
+   "riesgo": 0.544,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
    ],
-   "en_ventana": false
+   "en_ventana": true
   },
   {
    "id": "cpi-2026-12-10",
@@ -36,12 +36,12 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.403,
+   "riesgo": 0.404,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
    ],
-   "en_ventana": false
+   "en_ventana": true
   },
   {
    "id": "prop-ch-snb-evaluacion-trimestral-de-politica-monetaria-2026-12-10",
@@ -65,7 +65,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.285,
+   "aporte": 0.284,
    "fuente": "noticia"
   },
   {
@@ -74,7 +74,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.28,
+   "aporte": -0.277,
    "fuente": "noticia"
   },
   {
@@ -83,7 +83,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.21,
+   "aporte": -0.209,
    "fuente": "noticia"
   },
   {
@@ -92,7 +92,7 @@
    "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.209,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {
@@ -110,7 +110,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.177,
+   "aporte": 0.175,
    "fuente": "noticia"
   },
   {
