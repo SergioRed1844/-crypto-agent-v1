@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-10T03:32:06Z",
+ "generated_utc": "2026-12-10T04:27:53Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.333,
- "event_risk": 0.587,
+ "bias": -0.332,
+ "event_risk": 0.603,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 63,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 2,525 BTC con ≥5 años (2,525 con ≥10); el input más viejo tenía 15.1 años.",
-  "Stablecoins -2.87% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.88% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.383,
+   "riesgo": 0.398,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.29,
+   "riesgo": 0.301,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -65,7 +65,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.299,
+   "aporte": -0.296,
    "fuente": "noticia"
   },
   {
@@ -74,7 +74,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.292,
+   "aporte": 0.291,
    "fuente": "noticia"
   },
   {
@@ -83,7 +83,7 @@
    "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.246,
+   "aporte": -0.241,
    "fuente": "noticia"
   },
   {
@@ -101,7 +101,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.205,
+   "aporte": 0.204,
    "fuente": "noticia"
   },
   {
@@ -110,7 +110,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.189,
+   "aporte": 0.187,
    "fuente": "noticia"
   },
   {
@@ -119,7 +119,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.169,
+   "aporte": 0.168,
    "fuente": "noticia"
   },
   {
@@ -128,7 +128,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.144,
+   "aporte": -0.143,
    "fuente": "noticia"
   }
  ],
@@ -222,6 +222,6 @@
    "fear_greed": 5
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.87
+  "stablecoins_30d_pct": -2.88
  }
 }
