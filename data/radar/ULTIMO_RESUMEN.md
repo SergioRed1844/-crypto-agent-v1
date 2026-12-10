@@ -1,6 +1,6 @@
-# 📡 Radar EB — resumen 2026-12-09
+# 📡 Radar EB — resumen 2026-12-10
 
-**Sigo vivo:** 18 corridas en 24 h · última 2026-12-09T14:39:38+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 33 corridas en 24 h · última 2026-12-10T14:19:42+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
@@ -8,7 +8,7 @@ Ningún setup disparó en las últimas 24 h. Eso también es información: no ha
 
 ## Clima de mercado
 
-BTC 47,328 (caída desde máximo de 1 año -51%; Fear&Greed 7) · S&P (SPY) -7.0% vs máximo de 1 año; VIX 21.8 · miedo de hogares (Wikipedia, EUA) z=-1.4 · peso 5 días +0.6% (USD/MXN); IPC vs máximo 1 año -1.7% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 33581); puede ser otro minero temprano, no Satoshi: bloquea ; Stablecoins -3.38% en 30 días (liquidez saliendo))
+BTC 50,433 (caída desde máximo de 1 año -48%; Fear&Greed 5) · S&P (SPY) -7.0% vs máximo de 1 año; VIX 20.7 · miedo de hogares (Wikipedia, EUA) z=-0.7 · peso 5 días +0.8% (USD/MXN); IPC vs máximo 1 año -1.4% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29764); puede ser otro minero temprano, no Satoshi: bloquea ; Stablecoins -2.88% en 30 días (liquidez saliendo))
 
 ## Mejor día de compra (día de la semana, encogido)
 
