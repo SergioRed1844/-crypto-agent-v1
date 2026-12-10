@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-10T15:18:45Z",
+ "updated_utc": "2026-12-10T15:23:59Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -13229,6 +13229,27 @@
    "confidence": 0.85,
    "origin": "gemini/GDELT",
    "id": "news-gop-leaders-at-odds-on-how-to-fund-government-and-2026-12-10",
+   "date": "2026-12-10",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "15:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-10T15:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "fed_policy",
+   "country": "US",
+   "crypto_stance": "neutral",
+   "prior_tier": 3,
+   "title_es": "La Fed ignora presiones de Trump pero enfrenta críticas por su rumbo",
+   "source_url": "https://www.investorideas.com/news/2026/main/12101-fed-ignores-trump-but-its-firing-at-the-wrong-target.asp",
+   "source_title": "investorideas.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-ignores-trump-but-it-firing-at-the-wrong-targe-2026-12-10",
    "date": "2026-12-10",
    "status": "happened",
    "scheduled": false,
