@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-10T00:31:15Z",
+ "generated_utc": "2026-12-10T01:30:22Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.074,
- "event_risk": 0.573,
+ "bias": -0.33,
+ "event_risk": 0.588,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 52,
+ "confidence": 63,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 2,525 BTC con ≥5 años (2,525 con ≥10); el input más viejo tenía 15.1 años.",
-  "Stablecoins -3.36% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.86% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.338,
+   "riesgo": 0.352,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.256,
+   "riesgo": 0.266,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -74,12 +74,30 @@
  ],
  "recent": [
   {
+   "id": "news-fed-ends-2026-with-rate-hike-and-signals-two-more-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
+   "category": "MONETARY_POLICY",
+   "stance": "anti",
+   "aporte": -0.304,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-fdic-shutters-6bn-indiana-lender-in-biggest-bank-f-2026-11-28",
    "date": "2026-11-28",
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.295,
+   "aporte": 0.294,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-yen-hits-4-month-low-against-dollar-after-fed-rate-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.257,
    "fuente": "noticia"
   },
   {
@@ -97,7 +115,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.207,
+   "aporte": 0.206,
    "fuente": "noticia"
   },
   {
@@ -106,7 +124,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.194,
+   "aporte": 0.192,
    "fuente": "noticia"
   },
   {
@@ -115,7 +133,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.171,
+   "aporte": 0.17,
    "fuente": "noticia"
   },
   {
@@ -125,24 +143,6 @@
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
    "aporte": -0.145,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-u-s-spot-bitcoin-etfs-post-716-million-net-outflow-2026-12-03",
-   "date": "2026-12-03",
-   "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "anti",
-   "aporte": -0.128,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-fed-rate-rise-looms-as-wall-street-rallies-global-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "Se anticipa alza de tasas de la Fed mientras sube Wall Street",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.121,
    "fuente": "noticia"
   }
  ],
@@ -236,6 +236,6 @@
    "fear_greed": 5
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -3.36
+  "stablecoins_30d_pct": -2.86
  }
 }
