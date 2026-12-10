@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-10T03:28:32Z",
+ "generated_utc": "2026-12-10T03:32:06Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.326,
- "event_risk": 0.586,
+ "bias": -0.333,
+ "event_risk": 0.587,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 63,
@@ -22,7 +22,7 @@
    "category": "FISCAL",
    "status": "confirmed",
    "magnitud": 0.544,
-   "riesgo": 0.382,
+   "riesgo": 0.383,
    "ventana": [
     "2026-12-10T12:00:00Z",
     "2026-12-12T06:00:00Z"
@@ -36,7 +36,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.404,
-   "riesgo": 0.289,
+   "riesgo": 0.29,
    "ventana": [
     "2026-12-10T11:30:00Z",
     "2026-12-10T14:30:00Z"
@@ -83,7 +83,7 @@
    "title_es": "El yen cae a mínimo de 4 meses frente al dólar tras alza de la Fed",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.247,
+   "aporte": -0.246,
    "fuente": "noticia"
   },
   {
@@ -92,7 +92,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.215,
+   "aporte": -0.214,
    "fuente": "noticia"
   },
   {
