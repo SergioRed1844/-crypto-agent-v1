@@ -1,16 +1,16 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-10T11:21:51Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-10T11:25:29Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: RISK_OFF** · sesgo -0.32 · riesgo de evento 0.73 · tamaño ×0.0 · VETO a compras
+**Estado: RISK_OFF** · sesgo -0.32 · riesgo de evento 0.74 · tamaño ×0.0 · VETO a compras
 
 - Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29764); puede ser otro minero temprano, no Satoshi: bloquea 
 - Stablecoins -2.88% en 30 días (liquidez saliendo)
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Vence la resolución continua (CR) FY2027: riesgo de cierre de gobierno | 2026-12-11T12:00:00Z | Fiscal / deuda | 0.544 | 0.53 |
-| IPC/CPI EE.UU. (nov-2026) | 2026-12-10T13:30:00Z | Dato macro | 0.404 | 0.402 |
+| Vence la resolución continua (CR) FY2027: riesgo de cierre de gobierno | 2026-12-11T12:00:00Z | Fiscal / deuda | 0.544 | 0.532 |
+| IPC/CPI EE.UU. (nov-2026) | 2026-12-10T13:30:00Z | Dato macro | 0.404 | 0.403 |
 | CH SNB: Evaluación trimestral de política monetaria | 2026-12-10T12:00:00Z | Política monetaria | 0.115 | 0.057 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
@@ -31,13 +31,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-10T11:21:51Z",
+ "inicio": "2026-12-10T11:25:29Z",
  "onchain": {
-  "scanned": [
-   979533,
-   979536
-  ],
-  "calls": 71,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
