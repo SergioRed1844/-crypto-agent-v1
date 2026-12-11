@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-11T20:53:52+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-11
+Última corrida: **2026-12-11T21:53:02+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-11
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -8,9 +8,11 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
 |---|---|---|---|---|---|---|---|
+| VIGILANCIA | XLY | Retroceso dentro de tendencia alcista | 2026-12-11 | 7 d | 28% | 24% | +0.3% |
 | VIGILANCIA | GFNORTEO.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 37% | 31% | +0.3% |
 | VIGILANCIA | FEMSAUBD.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 33% | 28% | +0.2% |
 | VIGILANCIA | OMAB.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 38% | 32% | +0.3% |
+| VIGILANCIA | ALSEA.MX | Retroceso dentro de tendencia alcista | 2026-12-11 | 7 d | 36% | 30% | +0.2% |
 
 ## Alertas enviadas (últimas 15)
 
@@ -141,7 +143,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-11 | binance |
 | ^MXX | sí | 2026-12-11 | yahoo |
 | ^VIX | sí | 2026-12-11 | yahoo |
-| contexto_v42 | sí | 2026-12-11T19:54:33Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-11T20:53:41Z | RISK_OFF |
 | fear_greed | sí | 2026-12-11 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-10 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-10 | wikimedia |

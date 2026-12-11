@@ -455,10 +455,17 @@
   "OMAB.MX|PULLBACK_TENDENCIA|2026-12-10": {
    "level": "VIGILANCIA",
    "utc": "2026-12-10T22:13:08+00:00"
+  },
+  "XLY|PULLBACK_TENDENCIA|2026-12-11": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-11T21:53:02+00:00"
+  },
+  "ALSEA.MX|PULLBACK_TENDENCIA|2026-12-11": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-11T21:53:02+00:00"
   }
  },
  "runs": [
-  "2026-12-10T00:31:28+00:00",
   "2026-12-10T01:30:34+00:00",
   "2026-12-10T02:29:43+00:00",
   "2026-12-10T03:28:50+00:00",
@@ -517,9 +524,10 @@
   "2026-12-11T18:55:28+00:00",
   "2026-12-11T18:56:13+00:00",
   "2026-12-11T19:54:47+00:00",
-  "2026-12-11T20:53:52+00:00"
+  "2026-12-11T20:53:52+00:00",
+  "2026-12-11T21:53:02+00:00"
  ],
- "last_scan_utc": "2026-12-11T20:53:52+00:00",
+ "last_scan_utc": "2026-12-11T21:53:02+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -908,12 +916,27 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-11T19:54:33Z",
+   "last": "2026-12-11T20:53:41Z",
    "nota": "RISK_OFF"
   }
  },
  "skipped": [],
  "last_candidates": [
+  {
+   "sym": "XLY",
+   "cls": "us",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-11",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +3.4 pp < 5 pp"
+   ],
+   "p": 0.276,
+   "base": 0.242,
+   "ret": 0.0026,
+   "h": 7
+  },
   {
    "sym": "GFNORTEO.MX",
    "cls": "bmv",
@@ -954,6 +977,20 @@
    "p": 0.376,
    "base": 0.316,
    "ret": 0.0029,
+   "h": 7
+  },
+  {
+   "sym": "ALSEA.MX",
+   "cls": "bmv",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-11",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
+   ],
+   "p": 0.359,
+   "base": 0.3,
+   "ret": 0.0022,
    "h": 7
   }
  ],
