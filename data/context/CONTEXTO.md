@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-11T08:04:44Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-11T09:03:48Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.24 · riesgo de evento 0.55 · tamaño ×0.0 · VETO a compras
 
@@ -14,14 +14,14 @@ Actualizado 2026-12-11T08:04:44Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.268 |
-| Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.264 |
-| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.235 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.197 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.267 |
+| Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.259 |
+| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.233 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.196 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.188 |
-| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.187 |
-| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.150 |
-| Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.149 |
+| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.183 |
+| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.149 |
+| Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.148 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,13 +30,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-11T08:04:44Z",
+ "inicio": "2026-12-11T09:03:48Z",
  "onchain": {
   "scanned": [
-   979656,
-   979658
+   979659,
+   979666
   ],
-  "calls": 91,
+  "calls": 175,
   "stopped": null,
   "nuevas": 0
  },
