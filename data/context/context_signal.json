@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T14:58:40Z",
+ "generated_utc": "2026-12-11T15:03:29Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -96,7 +96,7 @@
    "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.162,
+   "aporte": -0.161,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.146,
+   "aporte": 0.145,
    "fuente": "noticia"
   },
   {
