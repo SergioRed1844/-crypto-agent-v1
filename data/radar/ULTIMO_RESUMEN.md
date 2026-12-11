@@ -1,14 +1,18 @@
-# 📡 Radar EB — resumen 2026-12-10
+# 📡 Radar EB — resumen 2026-12-11
 
-**Sigo vivo:** 33 corridas en 24 h · última 2026-12-10T14:19:42+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 32 corridas en 24 h · última 2026-12-11T14:58:50+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
-Ningún setup disparó en las últimas 24 h. Eso también es información: no hay pánico ni capitulación medibles.
+| Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. | Motivo |
+|---|---|---|---|---|---|---|---|---|
+| VIGILANCIA | GFNORTEO.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 37% | 31% | +0.3% | neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp) |
+| VIGILANCIA | FEMSAUBD.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 33% | 28% | +0.2% | neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp) |
+| VIGILANCIA | OMAB.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 38% | 32% | +0.3% | neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp) |
 
 ## Clima de mercado
 
-BTC 50,433 (caída desde máximo de 1 año -48%; Fear&Greed 5) · S&P (SPY) -7.0% vs máximo de 1 año; VIX 20.7 · miedo de hogares (Wikipedia, EUA) z=-0.7 · peso 5 días +0.8% (USD/MXN); IPC vs máximo 1 año -1.4% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29764); puede ser otro minero temprano, no Satoshi: bloquea ; Stablecoins -2.88% en 30 días (liquidez saliendo))
+BTC 46,920 (caída desde máximo de 1 año -52%; Fear&Greed 5) · S&P (SPY) -9.7% vs máximo de 1 año; VIX 26.2 · miedo de hogares (Wikipedia, EUA) z=-1.1 · peso 5 días +1.1% (USD/MXN); IPC vs máximo 1 año -3.6% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 14476); puede ser otro minero temprano, no Satoshi: bloquea ; Stablecoins -2.65% en 30 días (liquidez saliendo))
 
 ## Mejor día de compra (día de la semana, encogido)
 
