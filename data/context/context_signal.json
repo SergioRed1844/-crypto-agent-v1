@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-11T15:57:57Z",
+ "generated_utc": "2026-12-11T16:57:04Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.241,
+ "bias": -0.24,
  "event_risk": 0.55,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.012,
+   "riesgo": 0.013,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.262,
+   "aporte": 0.261,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.224,
+   "aporte": 0.22,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.22,
+   "aporte": -0.219,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.184,
+   "aporte": 0.183,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.158,
+   "aporte": -0.155,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.145,
+   "aporte": 0.144,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.139,
+   "aporte": 0.138,
    "fuente": "noticia"
   }
  ],
