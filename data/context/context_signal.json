@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T22:21:17Z",
+ "generated_utc": "2026-12-11T22:52:04Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -60,7 +60,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.209,
+   "aporte": -0.208,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.196,
+   "aporte": 0.194,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.139,
+   "aporte": -0.137,
    "fuente": "noticia"
   },
   {
