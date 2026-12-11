@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T04:42:41Z",
+ "generated_utc": "2026-12-11T05:07:16Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -12,7 +12,7 @@
  "confidence": 60,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29711); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -2.65% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.66% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -51,7 +51,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.284,
+   "aporte": 0.281,
    "fuente": "noticia"
   },
   {
@@ -69,16 +69,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.242,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-november-inflation-holds-at-3-7-as-cheaper-gas-pul-2026-12-10",
-   "date": "2026-12-10",
-   "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
-   "category": "MACRO_DATA",
-   "stance": "anti",
-   "aporte": -0.2,
+   "aporte": -0.241,
    "fuente": "noticia"
   },
   {
@@ -86,6 +77,15 @@
    "date": "2026-12-01",
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
+   "stance": "anti",
+   "aporte": -0.199,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-november-inflation-holds-at-3-7-as-cheaper-gas-pul-2026-12-10",
+   "date": "2026-12-10",
+   "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
+   "category": "MACRO_DATA",
    "stance": "anti",
    "aporte": -0.199,
    "fuente": "noticia"
@@ -206,6 +206,6 @@
    "fear_greed": 5
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.65
+  "stablecoins_30d_pct": -2.66
  }
 }
