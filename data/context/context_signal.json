@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T07:05:20Z",
+ "generated_utc": "2026-12-11T07:09:41Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -87,7 +87,7 @@
    "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.191,
+   "aporte": -0.19,
    "fuente": "noticia"
   },
   {
