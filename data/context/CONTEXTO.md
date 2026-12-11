@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-11T02:09:34Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-11T03:08:41Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.25 · riesgo de evento 0.55 · tamaño ×0.0 · VETO a compras
 
@@ -14,14 +14,14 @@ Actualizado 2026-12-11T02:09:34Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.299 |
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.273 |
-| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.247 |
-| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.211 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.201 |
-| Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.192 |
-| Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.156 |
-| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.154 |
+| Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.293 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.272 |
+| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.245 |
+| Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre | 2026-12-10 | anti | -0.207 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.200 |
+| Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.191 |
+| Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.155 |
+| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.153 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,13 +30,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-11T02:09:34Z",
+ "inicio": "2026-12-11T03:08:41Z",
  "onchain": {
   "scanned": [
-   979622,
-   979628
+   979629,
+   979634
   ],
-  "calls": 95,
+  "calls": 114,
   "stopped": null,
   "nuevas": 0
  },
