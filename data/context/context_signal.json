@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T11:02:02Z",
+ "generated_utc": "2026-12-11T11:06:18Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -12,7 +12,7 @@
  "confidence": 59,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 14659); puede ser otro minero temprano, no Satoshi: bloquea ",
-  "Stablecoins -2.66% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.65% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -60,7 +60,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.249,
+   "aporte": 0.248,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.187,
+   "aporte": 0.186,
    "fuente": "noticia"
   },
   {
@@ -206,6 +206,6 @@
    "fear_greed": 5
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.66
+  "stablecoins_30d_pct": -2.65
  }
 }
