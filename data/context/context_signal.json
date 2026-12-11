@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-11T05:07:16Z",
+ "generated_utc": "2026-12-11T06:06:12Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.251,
+ "bias": -0.244,
  "event_risk": 0.548,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 60,
+ "confidence": 59,
  "reasons": [
   "Alerta on-chain alta: Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 29711); puede ser otro minero temprano, no Satoshi: bloquea ",
   "Stablecoins -2.66% en 30 días (liquidez saliendo)"
@@ -51,7 +51,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.281,
+   "aporte": 0.276,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.271,
+   "aporte": 0.27,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.241,
+   "aporte": -0.239,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.199,
+   "aporte": -0.198,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.199,
+   "aporte": -0.194,
    "fuente": "noticia"
   },
   {
@@ -96,16 +96,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.19,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "pro",
-   "aporte": 0.153,
+   "aporte": 0.189,
    "fuente": "noticia"
   },
   {
@@ -114,7 +105,16 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.152,
+   "aporte": 0.151,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.151,
    "fuente": "noticia"
   }
  ],
