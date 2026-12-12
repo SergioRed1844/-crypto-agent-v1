@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T02:52:39Z",
+ "generated_utc": "2026-12-12T02:54:49Z",
  "fear_greed": {
   "value": 7,
   "label": "Extreme Fear",
@@ -39,7 +39,7 @@
     "Yes": 0.0005,
     "No": 0.9995
    },
-   "volume": 54806231.71775801,
+   "volume": 54806231.717758,
    "slug": "democratic-presidential-nominee-2028"
   },
   "us-presidential-2028": {
