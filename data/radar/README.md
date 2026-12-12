@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-12T12:40:23+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-11
+Última corrida: **2026-12-12T13:39:28+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-11
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -75,9 +75,9 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Retroceso dentro de tendencia alcista | crypto | 7 d | 80 | 45% | 41% | 43% | 55% | +0.1% |
 | Retroceso dentro de tendencia alcista | crypto | 30 d | 42 | 39% | 42% | 41% | 70% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 40 | 40% | 44% | 43% | 71% | +0.0% |
-| Retroceso dentro de tendencia alcista | us | 7 d | 426 | 38% | 33% | 37% | 20% | +0.2% |
-| Retroceso dentro de tendencia alcista | us | 30 d | 202 | 41% | 39% | 40% | 33% | +0.2% |
-| Retroceso dentro de tendencia alcista | us | 90 d | 200 | 48% | 45% | 47% | 33% | +0.3% |
+| Retroceso dentro de tendencia alcista | us | 7 d | 425 | 38% | 33% | 37% | 20% | +0.2% |
+| Retroceso dentro de tendencia alcista | us | 30 d | 201 | 41% | 39% | 41% | 33% | +0.2% |
+| Retroceso dentro de tendencia alcista | us | 90 d | 199 | 48% | 45% | 47% | 33% | +0.3% |
 
 ## Salud de fuentes
 
@@ -142,7 +142,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-12 | binance |
 | ^MXX | sí | 2026-12-11 | yahoo |
 | ^VIX | sí | 2026-12-11 | yahoo |
-| contexto_v42 | sí | 2026-12-12T11:57:31Z | CAUTION |
+| contexto_v42 | sí | 2026-12-12T12:40:08Z | CAUTION |
 | fear_greed | sí | 2026-12-12 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-11 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-11 | wikimedia |
