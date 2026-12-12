@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-12T16:36:37Z",
+ "generated_utc": "2026-12-12T17:35:42Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.241,
- "event_risk": 0.034,
+ "bias": -0.24,
+ "event_risk": 0.036,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.034,
+   "riesgo": 0.036,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -41,21 +41,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-fed-ends-2026-with-rate-hike-and-signals-two-more-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.18,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-usd1-depeg-tests-gate-next-day-redemptions-2026-12-01",
    "date": "2026-12-01",
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.179,
+   "aporte": -0.178,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-fed-ends-2026-with-rate-hike-and-signals-two-more-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
+   "category": "MONETARY_POLICY",
+   "stance": "anti",
+   "aporte": -0.178,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.171,
+   "aporte": 0.17,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.134,
+   "aporte": 0.132,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.131,
+   "aporte": 0.13,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.12,
+   "aporte": -0.119,
    "fuente": "noticia"
   },
   {
