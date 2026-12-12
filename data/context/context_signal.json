@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-12T01:49:24Z",
+ "generated_utc": "2026-12-12T02:48:31Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.237,
+ "bias": -0.236,
  "event_risk": 0.553,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.018,
+   "riesgo": 0.019,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -60,7 +60,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.203,
+   "aporte": -0.201,
    "fuente": "noticia"
   },
   {
@@ -69,7 +69,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.187,
+   "aporte": -0.186,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.183,
+   "aporte": 0.179,
    "fuente": "noticia"
   },
   {
@@ -100,21 +100,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-november-inflation-holds-at-3-7-as-cheaper-gas-pul-2026-12-10",
-   "date": "2026-12-10",
-   "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
-   "category": "MACRO_DATA",
-   "stance": "anti",
-   "aporte": -0.129,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
    "date": "2026-12-09",
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.128,
+   "aporte": 0.127,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-november-inflation-holds-at-3-7-as-cheaper-gas-pul-2026-12-10",
+   "date": "2026-12-10",
+   "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.126,
    "fuente": "noticia"
   }
  ],
