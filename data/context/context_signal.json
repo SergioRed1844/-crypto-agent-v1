@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-11T23:51:14Z",
+ "generated_utc": "2026-12-12T00:50:29Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.238,
- "event_risk": 0.552,
+ "bias": -0.237,
+ "event_risk": 0.553,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 59,
  "reasons": [
   "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 68426).",
-  "Stablecoins -2.66% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.65% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -36,7 +36,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.017,
+   "riesgo": 0.018,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.256,
+   "aporte": 0.255,
    "fuente": "noticia"
   },
   {
@@ -60,16 +60,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.206,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-inflation-cooled-a-little-in-november-due-to-a-dec-2026-12-10",
-   "date": "2026-12-10",
-   "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
-   "category": "MACRO_DATA",
-   "stance": "pro",
-   "aporte": 0.19,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {
@@ -78,7 +69,16 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.188,
+   "aporte": -0.187,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-inflation-cooled-a-little-in-november-due-to-a-dec-2026-12-10",
+   "date": "2026-12-10",
+   "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
+   "category": "MACRO_DATA",
+   "stance": "pro",
+   "aporte": 0.186,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.18,
+   "aporte": 0.179,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Inflación interanual de EE.UU. se sitúa en 3,7% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.134,
+   "aporte": -0.132,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.13,
+   "aporte": 0.129,
    "fuente": "noticia"
   }
  ],
@@ -143,9 +143,9 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 5
+   "fear_greed": 7
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.66
+  "stablecoins_30d_pct": -2.65
  }
 }
