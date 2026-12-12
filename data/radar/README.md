@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-12T04:47:09+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-11
+Última corrida: **2026-12-12T05:46:13+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-11
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -142,7 +142,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-12 | binance |
 | ^MXX | sí | 2026-12-11 | yahoo |
 | ^VIX | sí | 2026-12-11 | yahoo |
-| contexto_v42 | sí | 2026-12-12T03:47:51Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-12T04:46:57Z | RISK_OFF |
 | fear_greed | sí | 2026-12-12 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-11 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-11 | wikimedia |
@@ -150,12 +150,12 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | wiki_en_Dogecoin | sí | 2026-12-11 | wikimedia |
 | wiki_en_Ethereum | sí | 2026-12-11 | wikimedia |
 | wiki_en_Financial_crisis | sí | 2026-12-11 | wikimedia |
-| wiki_en_Inflation | sí | 2026-12-10 | wikimedia |
+| wiki_en_Inflation | sí | 2026-12-11 | wikimedia |
 | wiki_en_Recession | sí | 2026-12-11 | wikimedia |
 | wiki_en_Ripple_Labs | sí | 2026-12-11 | wikimedia |
 | wiki_en_Solana__blockchain_platform_ | sí | 2026-12-11 | wikimedia |
 | wiki_en_Stock_market_crash | sí | 2026-12-11 | wikimedia |
-| wiki_en_Unemployment | sí | 2026-12-10 | wikimedia |
+| wiki_en_Unemployment | sí | 2026-12-11 | wikimedia |
 | wiki_es_Crisis_económica | sí | 2026-12-11 | wikimedia |
 | wiki_es_Desempleo | sí | 2026-12-11 | wikimedia |
 | wiki_es_Devaluación | sí | 2026-12-11 | wikimedia |
