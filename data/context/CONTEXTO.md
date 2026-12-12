@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-12T10:41:46Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-12T10:44:51Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.24 · riesgo de evento 0.03 · tamaño ×0.0 · VETO a compras
 
@@ -14,7 +14,7 @@ Actualizado 2026-12-12T10:41:46Z UTC. Se recalcula cada hora; el calendario y lo
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.248 |
-| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.189 |
+| La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.188 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.182 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.174 |
 | Inflación de EE.UU. se modera levemente en noviembre por caída de energía | 2026-12-10 | pro | +0.152 |
@@ -29,13 +29,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-12T10:41:46Z",
+ "inicio": "2026-12-12T10:44:51Z",
  "onchain": {
   "scanned": [
-   979791,
-   979798
+   979799,
+   979803
   ],
-  "calls": 48,
+  "calls": 27,
   "stopped": null,
   "nuevas": 0
  },
