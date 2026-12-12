@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-12T14:38:14Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-12T14:42:29Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.24 · riesgo de evento 0.03 · tamaño ×0.5 · compras permitidas
 
@@ -9,7 +9,7 @@ Actualizado 2026-12-12T14:38:14Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Cumbre de Líderes del G20 en Miami | 2026-12-14T12:00:00Z | Geopolítica | 0.197 | 0.031 |
+| Cumbre de Líderes del G20 en Miami | 2026-12-14T12:00:00Z | Geopolítica | 0.197 | 0.032 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
@@ -29,13 +29,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-12T14:38:14Z",
+ "inicio": "2026-12-12T14:42:29Z",
  "onchain": {
   "scanned": [
-   979819,
-   979826
+   979827,
+   979831
   ],
-  "calls": 76,
+  "calls": 97,
   "stopped": null,
   "nuevas": 0
  },

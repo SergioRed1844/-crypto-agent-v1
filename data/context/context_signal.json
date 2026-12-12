@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-12T14:38:14Z",
+ "generated_utc": "2026-12-12T14:42:29Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.242,
- "event_risk": 0.031,
+ "event_risk": 0.032,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.031,
+   "riesgo": 0.032,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
