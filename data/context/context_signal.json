@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T11:41:01Z",
+ "generated_utc": "2026-12-12T11:57:31Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -73,7 +73,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.149,
+   "aporte": 0.148,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.134,
+   "aporte": 0.133,
    "fuente": "noticia"
   },
   {
