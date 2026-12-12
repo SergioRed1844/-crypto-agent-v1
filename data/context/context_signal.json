@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T04:46:57Z",
+ "generated_utc": "2026-12-12T05:46:02Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -36,7 +36,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.021,
+   "riesgo": 0.022,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -51,7 +51,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.252,
+   "aporte": 0.251,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.198,
+   "aporte": -0.196,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.177,
+   "aporte": 0.176,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.172,
+   "aporte": 0.168,
    "fuente": "noticia"
   },
   {
@@ -100,21 +100,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "pro",
-   "aporte": 0.125,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-bitcoin-falls-sharply-while-us-stocks-swing-in-the-2026-12-03",
    "date": "2026-12-03",
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
    "aporte": -0.124,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.124,
    "fuente": "noticia"
   }
  ],
