@@ -466,7 +466,6 @@
   }
  },
  "runs": [
-  "2026-12-10T04:28:06+00:00",
   "2026-12-10T05:27:17+00:00",
   "2026-12-10T06:26:17+00:00",
   "2026-12-10T07:06:00+00:00",
@@ -525,13 +524,14 @@
   "2026-12-11T22:52:05+00:00",
   "2026-12-11T22:52:48+00:00",
   "2026-12-11T23:51:26+00:00",
-  "2026-12-12T00:50:31+00:00"
+  "2026-12-12T00:50:31+00:00",
+  "2026-12-12T01:49:39+00:00"
  ],
- "last_scan_utc": "2026-12-12T00:50:31+00:00",
+ "last_scan_utc": "2026-12-12T01:49:39+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -556,7 +556,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -596,7 +596,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -631,7 +631,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -641,7 +641,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -651,12 +651,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -686,12 +686,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -706,7 +706,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -726,12 +726,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "SOL": {
@@ -741,7 +741,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "TRX": {
@@ -751,7 +751,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -761,52 +761,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-10",
    "nota": "yahoo"
   },
   "XRP": {
@@ -916,27 +916,12 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-11T23:51:14Z",
+   "last": "2026-12-12T00:50:29Z",
    "nota": "RISK_OFF"
   }
  },
  "skipped": [],
  "last_candidates": [
-  {
-   "sym": "XLY",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-11",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.4 pp < 5 pp"
-   ],
-   "p": 0.276,
-   "base": 0.242,
-   "ret": 0.0024,
-   "h": 7
-  },
   {
    "sym": "GFNORTEO.MX",
    "cls": "bmv",
@@ -948,7 +933,7 @@
    ],
    "p": 0.372,
    "base": 0.313,
-   "ret": 0.0032,
+   "ret": 0.0031,
    "h": 7
   },
   {
@@ -990,7 +975,7 @@
    ],
    "p": 0.359,
    "base": 0.3,
-   "ret": 0.002,
+   "ret": 0.0019,
    "h": 7
   }
  ],
