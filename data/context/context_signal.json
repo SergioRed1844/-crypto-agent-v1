@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-13T22:14:55Z",
+ "generated_utc": "2026-12-13T23:09:56Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.246,
+ "bias": -0.245,
  "event_risk": 0.099,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
  "reasons": [
-  "Precaución: sesgo -0.25",
-  "Stablecoins -2.03% en 30 días (liquidez saliendo)"
+  "Precaución: sesgo -0.25, alerta on-chain media",
+  "Stablecoins -2.04% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.223,
+   "aporte": 0.222,
    "fuente": "noticia"
   },
   {
@@ -46,7 +46,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.164,
+   "aporte": -0.163,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.14,
+   "aporte": -0.139,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.116,
+   "aporte": 0.115,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.11,
+   "aporte": -0.109,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.089,
+   "aporte": 0.088,
    "fuente": "noticia"
   },
   {
@@ -104,8 +104,26 @@
    "fuente": "noticia"
   }
  ],
- "alerts": [],
- "cause": "bias",
+ "alerts": [
+  {
+   "id": "DORMANT_WHALE-e8f6a5e6923ead9d5887e0f208111befff16f3f99d113fa5f9b82545012042ee",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "e8f6a5e6923ead9d5887e0f208111befff16f3f99d113fa5f9b82545012042ee",
+   "block_height": 980043,
+   "block_time_utc": "2026-12-13T22:27:04Z",
+   "detected_utc": "2026-12-13T23:10:06Z",
+   "btc_moved": 3900.91408533,
+   "max_age_years": 6.56,
+   "btc_aged_5y": 3900.91408533,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 3,901 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.6 años.",
+   "url": "https://mempool.space/tx/e8f6a5e6923ead9d5887e0f208111befff16f3f99d113fa5f9b82545012042ee",
+   "action": "CAUTION"
+  }
+ ],
+ "cause": "onchain",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
@@ -116,6 +134,6 @@
    "fear_greed": 7
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.03
+  "stablecoins_30d_pct": -2.04
  }
 }
