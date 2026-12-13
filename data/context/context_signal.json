@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-13T17:15:01Z",
+ "generated_utc": "2026-12-13T18:14:07Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.249,
- "event_risk": 0.095,
+ "bias": -0.248,
+ "event_risk": 0.099,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -22,12 +22,12 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.095,
+   "riesgo": 0.099,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
    ],
-   "en_ventana": false
+   "en_ventana": true
   }
  ],
  "recent": [
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.159,
+   "aporte": 0.158,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.146,
+   "aporte": -0.145,
    "fuente": "noticia"
   },
   {
