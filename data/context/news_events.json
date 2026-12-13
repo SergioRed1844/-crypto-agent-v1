@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-13T06:24:30Z",
+ "updated_utc": "2026-12-13T06:28:15Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -13279,6 +13279,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-10T15:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "RATE_HIKE",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "La Fed sube los tipos de interés en medio de un nuevo shock petrolero",
+   "source_url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
+   "source_title": "zerohedge.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-every-oil-shock-like-this-one-ended-with-demand-br-2026-12-13",
+   "date": "2026-12-13",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "03:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-13T03:00:00Z"
   }
  ]
 }
