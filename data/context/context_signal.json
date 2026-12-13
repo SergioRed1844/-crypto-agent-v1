@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-13T15:16:51Z",
+ "generated_utc": "2026-12-13T16:15:55Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.25,
- "event_risk": 0.088,
+ "bias": -0.249,
+ "event_risk": 0.092,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 60,
+ "confidence": 59,
  "reasons": [
   "Precaución: sesgo -0.25",
-  "Stablecoins -2.02% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.03% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.088,
+   "riesgo": 0.092,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.228,
+   "aporte": 0.227,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.16,
+   "aporte": 0.159,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.149,
+   "aporte": -0.147,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.094,
+   "aporte": 0.093,
    "fuente": "noticia"
   },
   {
@@ -116,6 +116,6 @@
    "fear_greed": 7
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.02
+  "stablecoins_30d_pct": -2.03
  }
 }
