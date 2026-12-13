@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T14:20:55Z",
+ "generated_utc": "2026-12-13T14:24:35Z",
  "fear_greed": {
   "value": 7,
   "label": "Extreme Fear",
@@ -48,7 +48,7 @@
     "Yes": 0.0005,
     "No": 0.9995
    },
-   "volume": 55197486.95873299,
+   "volume": 55197486.958733,
    "slug": "presidential-election-winner-2028"
   }
  },
