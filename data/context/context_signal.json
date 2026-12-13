@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-12T23:30:41Z",
+ "generated_utc": "2026-12-13T00:29:46Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.236,
- "event_risk": 0.046,
+ "event_risk": 0.048,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
  "reasons": [
   "Precaución: sesgo -0.24",
-  "Stablecoins -2.4% en 30 días (liquidez saliendo)"
+  "Stablecoins -2.41% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
   {
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.046,
+   "riesgo": 0.048,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -55,7 +55,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.169,
+   "aporte": -0.168,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.116,
+   "aporte": 0.114,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.107,
+   "aporte": 0.106,
    "fuente": "noticia"
   }
  ],
@@ -116,6 +116,6 @@
    "fear_greed": 7
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.4
+  "stablecoins_30d_pct": -2.41
  }
 }
