@@ -1,0 +1,267 @@
+{
+ "generado": "2026-12-13T08:22:58.635622+00:00",
+ "fecha_cdmx": "2026-12-13",
+ "prueba": false,
+ "n_eventos": 3344,
+ "validacion": {
+  "corto": {
+   "n_train": 1881,
+   "n_test": 1463,
+   "tasa_test": 0.416,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1342,
+     "pred": 0.416,
+     "real": 0.42
+    },
+    "0.5-0.6": {
+     "n": 121,
+     "pred": 0.538,
+     "real": 0.364
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1881,
+   "n_test": 1463,
+   "tasa_test": 0.374,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1413,
+     "pred": 0.41,
+     "real": 0.372
+    },
+    "0.5-0.6": {
+     "n": 50,
+     "pred": 0.545,
+     "real": 0.42
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 166,
+    "tasa": 0.5,
+    "prob": 0.5
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.5,
+    "prob": 0.499
+   },
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 138,
+    "tasa": 0.493,
+    "prob": 0.493
+   },
+   {
+    "celda": "20-35% · 4-8x · 0-50%",
+    "n": 82,
+    "tasa": 0.5,
+    "prob": 0.485
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 169,
+    "tasa": 0.485,
+    "prob": 0.483
+   },
+   {
+    "celda": "12-20% · 2-4x · ya subió 50%+",
+    "n": 136,
+    "tasa": 0.485,
+    "prob": 0.471
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 78,
+    "tasa": 0.526,
+    "prob": 0.512
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 133,
+    "tasa": 0.481,
+    "prob": 0.478
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 44,
+    "tasa": 0.5,
+    "prob": 0.478
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 66,
+    "tasa": 0.47,
+    "prob": 0.46
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 96,
+    "tasa": 0.469,
+    "prob": 0.46
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 163,
+    "tasa": 0.448,
+    "prob": 0.446
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "PORTOUSDT",
+   "base": "PORTO",
+   "nombre": "FC Porto",
+   "cap_m": 4.7,
+   "precio": 0.414,
+   "sube_24h": 0.6046511627906976,
+   "vol24_m": 7.85,
+   "vol_vs_30d": 26.58,
+   "top3_horas": 0.38,
+   "compras_agresivas": 0.49,
+   "prev30": -0.2793296089385474,
+   "rsi_1h": 60.1,
+   "pares_usd": {
+    "TRY": 11.42,
+    "EUR": 0.0,
+    "BTC": 0.0
+   },
+   "par_no_usdt": 0.59,
+   "libro": {
+    "mid": 0.4165,
+    "spread": 0.0072289156626506035,
+    "compras_2pct_usd": 4443,
+    "ventas_2pct_usd": 2656
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "35%+ · 8x+ · venía bajando",
+   "p_corto": 0.49969375846036657,
+   "p_largo": 0.3926875864913429,
+   "n_celda": 166,
+   "n_padre": 369,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia oficial en las últimas 72 horas (como nuevos listados, alianzas, quemas de tokens o hackeos) que justifique la subida del +60% de FC Porto (PORTO). El movimiento responde a volatilidad especulativa y baja liquidez del mercado, posiblemente acentuada por reacomodos y liquidaciones previas a la eliminación de sus pares ",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwkxHNyieIkHgiKeilGUzUctnrLvw6ANLRWIOnpPKfz0TBRJZHssLdW8FHJ72h-AdBk62yOLjkCaYx9-0HN9ONXvq-sd0p8KceBTuJqmLzijMjhaeEtizpL_1H3RZ6Fm6c9YjQ3sH8Q-2i4THS6io="
+     },
+     {
+      "titulo": "coingecko.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGls-UcNeyGieDSYscmfAAAtaIsZKncyW0JF1NMT2fnWe618f0nq_bOpJ-PV5Quj0gtaCU91Vz8ud9_gy9YnPjlDNnSL959rBjP1EDR_tUdWk9kJQ95zux2yY36JzPWmuH1"
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR42Mm2BsNnoL7DqiUverskoWzw3TMysR7zeDohfbZ30AjfLUKGjK2KvVr6i7I67T2Prm_J_zAUkLU_MtsTdNZhOaVYSO4__xZ-1rAyq_uiMGEirTKwteh4sJxzcofhHUB-NhV3d_CCg8ING4h9MqdOtmhm_Ksv0qTZq0Ry0U7XaYjYV1nDziFAy26XSE="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "TNSRUSDT",
+   "base": "TNSR",
+   "nombre": "Tensor",
+   "cap_m": 12.3,
+   "precio": 0.0167,
+   "sube_24h": 0.14383561643835607,
+   "vol24_m": 6.85,
+   "vol_vs_30d": 18.48,
+   "top3_horas": 0.45,
+   "compras_agresivas": 0.51,
+   "prev30": -0.4065040650406504,
+   "rsi_1h": 51.6,
+   "pares_usd": {
+    "TRY": 5.58,
+    "USDC": 0.34,
+    "BTC": 0.23,
+    "FDUSD": 0.18
+   },
+   "par_no_usdt": 0.48,
+   "libro": {
+    "mid": 0.01675,
+    "spread": 0.0059880239520957446,
+    "compras_2pct_usd": 12328,
+    "ventas_2pct_usd": 21246
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 8x+ · venía bajando",
+   "p_corto": 0.464317143002043,
+   "p_largo": 0.3131823090359946,
+   "n_celda": 215,
+   "n_padre": 389,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como listados, alianzas, quemas de tokens o anuncios de Binance, Coinbase o Upbit) que explique la subida de Tensor (TNSR). El repunte parece responder a un incremento repentino en el volumen de negociación y a factores técnicos o especulativos dentro del mercado.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeJMbZLabqBwmAzrFiOrWxmDnimpP_G_-iYU5OG3-OocN3P02XC6drYPkWBLk1baX1u_LGc1Brc54WX6zPjf1l_k0lXOaZelSCfZq_pt4kyD49juQ4z5EQvzvpqgg7n6toRY5mmHrcwlCVOF8p"
+     },
+     {
+      "titulo": "coindcx.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHidEK4H6lmFHM2BaSZW7PA4AwJ2KrvEHcwnmpgG7KtDhebR2ylmJ1XNRbOnIwlkYhcqcp4AXAu6CtlpyhvNxj9AtHVSfiw2njaTLNWAEOfs3NBnzZ1MJqx9dwhPhuMzpiHFpVqW_PtHD25htiw6U-qQdFFQrwUGvY="
+     },
+     {
+      "titulo": "coingecko.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZnnnTOQbj8mFgpXZX9gtJHKs192uHIfd-xO4Wxaw9sayaMz9A9gpOWQRQb-W34J-6UYWh5YnF85ZEJ8n0agUpISQnpNZpMGgxxS05OMq9KEpyPNeVmaOjz55ag7AycQ=="
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 48417.82,
+  "r24": 0.01871,
+  "r7": 0.042983720859105734
+ }
+}
