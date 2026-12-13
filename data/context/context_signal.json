@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-13T04:52:31Z",
+ "generated_utc": "2026-12-13T05:25:23Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.241,
- "event_risk": 0.057,
+ "event_risk": 0.058,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 59,
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.057,
+   "riesgo": 0.058,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.235,
+   "aporte": 0.234,
    "fuente": "noticia"
   },
   {
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.165,
+   "aporte": 0.164,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.162,
+   "aporte": -0.161,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.116,
+   "aporte": -0.115,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.104,
+   "aporte": 0.103,
    "fuente": "noticia"
   },
   {
