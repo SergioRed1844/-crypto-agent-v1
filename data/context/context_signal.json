@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-13T07:23:46Z",
+ "generated_utc": "2026-12-13T08:22:49Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.255,
- "event_risk": 0.063,
+ "event_risk": 0.066,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 60,
  "reasons": [
-  "Precaución: sesgo -0.26",
+  "Precaución: sesgo -0.25",
   "Stablecoins -2.03% en 30 días (liquidez saliendo)"
  ],
  "upcoming": [
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.063,
+   "riesgo": 0.066,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -37,7 +37,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.233,
+   "aporte": 0.232,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.159,
+   "aporte": -0.157,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.123,
+   "aporte": 0.122,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.115,
+   "aporte": -0.114,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.1,
+   "aporte": 0.099,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.099,
+   "aporte": 0.097,
    "fuente": "noticia"
   }
  ],
