@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-13T02:27:57Z",
+ "generated_utc": "2026-12-13T02:31:48Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -100,7 +100,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.105,
+   "aporte": 0.104,
    "fuente": "noticia"
   }
  ],
