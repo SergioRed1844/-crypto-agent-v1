@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-13T11:20:17Z",
+ "generated_utc": "2026-12-13T12:19:21Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.253,
- "event_risk": 0.075,
+ "bias": -0.252,
+ "event_risk": 0.078,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 60,
@@ -22,7 +22,7 @@
    "category": "GEOPOLITICAL",
    "status": "proposed",
    "magnitud": 0.197,
-   "riesgo": 0.075,
+   "riesgo": 0.078,
    "ventana": [
     "2026-12-13T18:00:00Z",
     "2026-12-15T06:00:00Z"
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.162,
+   "aporte": 0.161,
    "fuente": "noticia"
   },
   {
@@ -64,7 +64,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.154,
+   "aporte": -0.152,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.121,
+   "aporte": 0.12,
    "fuente": "noticia"
   },
   {
@@ -91,16 +91,16 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.097,
+   "aporte": 0.096,
    "fuente": "noticia"
   },
   {
-   "id": "news-inflation-cooled-a-little-in-november-due-to-a-dec-2026-12-10",
-   "date": "2026-12-10",
-   "title_es": "Inflación de EE.UU. se modera levemente en noviembre por caída de energía",
-   "category": "MACRO_DATA",
-   "stance": "pro",
-   "aporte": 0.091,
+   "id": "news-u-s-spot-bitcoin-etfs-post-716-million-net-outflow-2026-12-03",
+   "date": "2026-12-03",
+   "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
+   "category": "INSTITUTIONAL_ADOPTION",
+   "stance": "anti",
+   "aporte": -0.09,
    "fuente": "noticia"
   }
  ],
