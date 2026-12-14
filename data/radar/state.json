@@ -470,7 +470,6 @@
   }
  },
  "runs": [
-  "2026-12-12T01:49:39+00:00",
   "2026-12-12T02:48:42+00:00",
   "2026-12-12T02:49:21+00:00",
   "2026-12-12T03:48:01+00:00",
@@ -529,9 +528,10 @@
   "2026-12-13T21:11:49+00:00",
   "2026-12-13T22:11:02+00:00",
   "2026-12-13T22:11:37+00:00",
-  "2026-12-13T23:10:04+00:00"
+  "2026-12-13T23:10:04+00:00",
+  "2026-12-14T00:09:11+00:00"
  ],
- "last_scan_utc": "2026-12-13T23:10:04+00:00",
+ "last_scan_utc": "2026-12-14T00:09:11+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -545,7 +545,7 @@
   },
   "ADA": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "ALSEA.MX": {
@@ -570,7 +570,7 @@
   },
   "AVAX": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "BBAJIOO.MX": {
@@ -580,7 +580,7 @@
   },
   "BCH": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "BIMBOA.MX": {
@@ -590,7 +590,7 @@
   },
   "BTC": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "CEMEXCPO.MX": {
@@ -605,17 +605,17 @@
   },
   "DOGE": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "DOT": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "ETH": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "FEMSAUBD.MX": {
@@ -675,7 +675,7 @@
   },
   "LINK": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "LIVEPOLC-1.MX": {
@@ -685,7 +685,7 @@
   },
   "LTC": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "META": {
@@ -700,7 +700,7 @@
   },
   "MXN=X": {
    "ok": true,
-   "last": "2026-12-11",
+   "last": "2026-12-14",
    "nota": "yahoo"
   },
   "NAFTRACISHRS.MX": {
@@ -740,7 +740,7 @@
   },
   "SOL": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "SPY": {
@@ -750,7 +750,7 @@
   },
   "TRX": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "TSLA": {
@@ -815,7 +815,7 @@
   },
   "XRP": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "binance"
   },
   "^MXX": {
@@ -830,7 +830,7 @@
   },
   "fear_greed": {
    "ok": true,
-   "last": "2026-12-13",
+   "last": "2026-12-14",
    "nota": "alternative.me"
   },
   "wiki_en_Recession": {
@@ -920,7 +920,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-13T22:14:55Z",
+   "last": "2026-12-13T23:09:56Z",
    "nota": "CAUTION"
   }
  },
@@ -934,7 +934,7 @@
    "level": "VIGILANCIA",
    "why": [
     "contexto v4.2 en CAUTION: exigencia +5 pp",
-    "la ventaja no es creíble: cota baja 33% vs día cualquiera 44%",
+    "la ventaja no es creíble: cota baja 32% vs día cualquiera 44%",
     "neto esperado solo +0.0 pp sobre un día cualquiera (< 1 pp)",
     "ventaja vs día cualquiera -0.8 pp < 5 pp"
    ],
@@ -953,7 +953,7 @@
     "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
     "ventaja vs día cualquiera +3.5 pp < 5 pp"
    ],
-   "p": 0.276,
+   "p": 0.277,
    "base": 0.242,
    "ret": 0.0018,
    "h": 7
