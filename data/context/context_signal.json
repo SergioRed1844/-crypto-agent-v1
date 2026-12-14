@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T14:00:08Z",
+ "generated_utc": "2026-12-14T14:56:21Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.136,
- "event_risk": 0.115,
+ "bias": -0.135,
+ "event_risk": 0.116,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -64,7 +64,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.213,
+   "aporte": 0.212,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.123,
+   "aporte": -0.122,
    "fuente": "noticia"
   },
   {
@@ -109,7 +109,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.105,
+   "aporte": -0.104,
    "fuente": "noticia"
   },
   {
@@ -127,7 +127,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.078,
+   "aporte": 0.077,
    "fuente": "noticia"
   }
  ],
