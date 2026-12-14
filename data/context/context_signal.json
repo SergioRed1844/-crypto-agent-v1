@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T05:04:54Z",
+ "generated_utc": "2026-12-14T06:03:50Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -63,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.132,
+   "aporte": -0.131,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.108,
+   "aporte": -0.107,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.084,
+   "aporte": 0.083,
    "fuente": "noticia"
   }
  ],
