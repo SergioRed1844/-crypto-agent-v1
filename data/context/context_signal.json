@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T20:51:17Z",
+ "generated_utc": "2026-12-14T21:50:20Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.132,
- "event_risk": 0.128,
+ "bias": -0.131,
+ "event_risk": 0.129,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.165,
-   "riesgo": 0.014,
+   "riesgo": 0.015,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -105,7 +105,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.116,
+   "aporte": -0.115,
    "fuente": "noticia"
   },
   {
@@ -123,7 +123,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.103,
+   "aporte": -0.102,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.079,
+   "aporte": -0.078,
    "fuente": "noticia"
   },
   {
