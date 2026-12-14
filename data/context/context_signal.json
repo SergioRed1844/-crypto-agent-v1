@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T15:55:35Z",
+ "generated_utc": "2026-12-14T16:54:34Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.135,
- "event_risk": 0.117,
+ "bias": -0.134,
+ "event_risk": 0.118,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -91,7 +91,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.121,
+   "aporte": -0.12,
    "fuente": "noticia"
   },
   {
@@ -178,6 +178,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.79
+  "stablecoins_30d_pct": -1.78
  }
 }
