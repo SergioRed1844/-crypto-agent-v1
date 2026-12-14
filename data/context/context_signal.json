@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14T02:11:02Z",
+ "generated_utc": "2026-12-14T03:06:33Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -45,7 +45,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.162,
+   "aporte": -0.161,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.155,
+   "aporte": 0.154,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.136,
+   "aporte": -0.135,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.114,
+   "aporte": 0.113,
    "fuente": "noticia"
   },
   {
@@ -85,21 +85,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "pro",
-   "aporte": 0.086,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-u-s-spot-bitcoin-etfs-post-716-million-net-outflow-2026-12-03",
    "date": "2026-12-03",
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
    "aporte": -0.085,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-trump-demands-rate-cut-in-reported-email-appeal-to-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.085,
    "fuente": "noticia"
   }
  ],
