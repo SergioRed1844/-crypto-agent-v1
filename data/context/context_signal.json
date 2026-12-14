@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-14T08:02:14Z",
+ "generated_utc": "2026-12-14T09:01:16Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.14,
+ "bias": -0.139,
  "event_risk": 0.099,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.152,
+   "aporte": 0.151,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.129,
+   "aporte": -0.128,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.107,
+   "aporte": -0.106,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.082,
+   "aporte": 0.081,
    "fuente": "noticia"
   }
  ],
