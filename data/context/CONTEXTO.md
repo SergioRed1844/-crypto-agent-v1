@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-14T09:01:16Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-14T09:08:28Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.14 · riesgo de evento 0.10 · tamaño ×0.5 · compras permitidas
 
@@ -16,7 +16,7 @@ Actualizado 2026-12-14T09:01:16Z UTC. Se recalcula cada hora; el calendario y lo
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.159 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.151 |
 | La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027 | 2026-12-09 | anti | -0.128 |
-| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.111 |
+| Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario na | 2026-12-01 | pro | +0.110 |
 | Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos  | 2026-12-03 | anti | -0.106 |
 | ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dól | 2026-12-03 | anti | -0.083 |
 | Trump exige recortes de tasas en correos a gobernadores de la Fed | 2026-12-09 | pro | +0.081 |
@@ -28,13 +28,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-14T09:01:16Z",
+ "inicio": "2026-12-14T09:08:28Z",
  "onchain": {
   "scanned": [
-   980104,
-   980108
+   980109,
+   980110
   ],
-  "calls": 138,
+  "calls": 44,
   "stopped": null,
   "nuevas": 0
  },
