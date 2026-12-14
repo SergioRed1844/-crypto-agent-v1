@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-14T10:59:49Z",
+ "generated_utc": "2026-12-14T11:58:51Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.138,
+ "bias": -0.137,
  "event_risk": 0.099,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.215,
+   "aporte": 0.214,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.158,
+   "aporte": -0.157,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.151,
+   "aporte": 0.15,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.126,
+   "aporte": -0.125,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.11,
+   "aporte": 0.109,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.106,
+   "aporte": -0.105,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.08,
+   "aporte": 0.079,
    "fuente": "noticia"
   }
  ],
