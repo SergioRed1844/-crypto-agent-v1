@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-14T09:08:28Z",
+ "generated_utc": "2026-12-14T10:00:26Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.139,
+ "bias": -0.138,
  "event_risk": 0.099,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.216,
+   "aporte": 0.215,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.159,
+   "aporte": -0.158,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.128,
+   "aporte": -0.127,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.083,
+   "aporte": -0.082,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.081,
+   "aporte": 0.08,
    "fuente": "noticia"
   }
  ],
