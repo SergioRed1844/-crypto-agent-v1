@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T11:58:51Z",
+ "generated_utc": "2026-12-14T12:57:57Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.137,
- "event_risk": 0.099,
+ "event_risk": 0.105,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -27,6 +27,20 @@
     "2026-12-15T06:00:00Z"
    ],
    "en_ventana": true
+  },
+  {
+   "id": "boe-2026-12-17",
+   "utc": "2026-12-17T12:00:00Z",
+   "title_es": "Decisión del MPC del Banco de Inglaterra",
+   "category": "MONETARY_POLICY",
+   "status": "confirmed",
+   "magnitud": 0.115,
+   "riesgo": 0.008,
+   "ventana": [
+    "2026-12-17T06:00:00Z",
+    "2026-12-17T14:00:00Z"
+   ],
+   "en_ventana": false
   }
  ],
  "recent": [
@@ -36,7 +50,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.214,
+   "aporte": 0.213,
    "fuente": "noticia"
   },
   {
@@ -63,7 +77,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.125,
+   "aporte": -0.124,
    "fuente": "noticia"
   },
   {
@@ -90,7 +104,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.082,
+   "aporte": -0.081,
    "fuente": "noticia"
   },
   {
@@ -99,7 +113,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.079,
+   "aporte": 0.078,
    "fuente": "noticia"
   }
  ],
