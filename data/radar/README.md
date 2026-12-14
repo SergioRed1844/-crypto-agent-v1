@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-14T20:51:27+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-14
+Última corrida: **2026-12-14T21:50:32+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-14
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -9,10 +9,10 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
 |---|---|---|---|---|---|---|---|
 | VIGILANCIA | BTC | Atención + momentum semanal (cripto) | 2026-12-12 | 7 d | 38% | 39% | +0.5% |
+| VIGILANCIA | XLV | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 24% | 21% | +0.1% |
 | VIGILANCIA | XLY | Retroceso dentro de tendencia alcista | 2026-12-11 | 7 d | 28% | 24% | +0.2% |
-| VIGILANCIA | GFNORTEO.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 37% | 31% | +0.2% |
-| VIGILANCIA | FEMSAUBD.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 33% | 28% | +0.1% |
-| VIGILANCIA | OMAB.MX | Retroceso dentro de tendencia alcista | 2026-12-10 | 7 d | 38% | 32% | +0.1% |
+| VIGILANCIA | PINFRA.MX | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 31% | 25% | +0.1% |
+| VIGILANCIA | ALSEA.MX | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 36% | 30% | +0.1% |
 
 ## Alertas enviadas (últimas 15)
 
@@ -48,7 +48,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Choque del peso con BMV castigada | bmv | 90 d | 74 | 47% | 44% | 46% | 53% | +0.1% |
 | Reversión tras choque político/comercial | bmv | 7 d | 9 | 31% | 25% | 26% | 92% | -0.0% |
 | Reversión tras choque político/comercial | bmv | 30 d | 9 | 54% | 34% | 36% | 90% | +0.1% |
-| Reversión tras choque político/comercial | bmv | 90 d | 9 | 54% | 42% | 43% | 90% | +0.0% |
+| Reversión tras choque político/comercial | bmv | 90 d | 9 | 54% | 42% | 44% | 90% | +0.0% |
 | Reversión tras choque político/comercial | crypto | 7 d | 4 | 38% | 40% | 40% | 96% | -0.0% |
 | Reversión tras choque político/comercial | crypto | 30 d | 4 | 43% | 42% | 42% | 96% | +0.0% |
 | Reversión tras choque político/comercial | crypto | 90 d | 4 | 33% | 44% | 44% | 96% | +0.0% |
@@ -78,7 +78,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 41 | 39% | 44% | 42% | 70% | +0.0% |
 | Retroceso dentro de tendencia alcista | us | 7 d | 425 | 38% | 33% | 37% | 19% | +0.2% |
 | Retroceso dentro de tendencia alcista | us | 30 d | 201 | 41% | 39% | 41% | 32% | +0.1% |
-| Retroceso dentro de tendencia alcista | us | 90 d | 199 | 48% | 45% | 47% | 32% | +0.1% |
+| Retroceso dentro de tendencia alcista | us | 90 d | 200 | 48% | 45% | 47% | 32% | +0.1% |
 
 ## Salud de fuentes
 
@@ -143,7 +143,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-14 | binance |
 | ^MXX | sí | 2026-12-14 | yahoo |
 | ^VIX | sí | 2026-12-14 | yahoo |
-| contexto_v42 | sí | 2026-12-14T19:52:11Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-14T20:51:17Z | RISK_OFF |
 | fear_greed | sí | 2026-12-14 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-13 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-13 | wikimedia |

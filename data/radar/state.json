@@ -467,10 +467,21 @@
   "BTC|ATENCION_MOMENTUM|2026-12-12": {
    "level": "VIGILANCIA",
    "utc": "2026-12-13T00:29:56+00:00"
+  },
+  "XLV|PULLBACK_TENDENCIA|2026-12-14": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-14T21:50:32+00:00"
+  },
+  "PINFRA.MX|PULLBACK_TENDENCIA|2026-12-14": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-14T21:50:32+00:00"
+  },
+  "ALSEA.MX|PULLBACK_TENDENCIA|2026-12-14": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-14T21:50:32+00:00"
   }
  },
  "runs": [
-  "2026-12-12T20:33:24+00:00",
   "2026-12-12T21:32:33+00:00",
   "2026-12-12T22:31:32+00:00",
   "2026-12-12T22:32:12+00:00",
@@ -529,9 +540,10 @@
   "2026-12-14T17:54:40+00:00",
   "2026-12-14T18:53:11+00:00",
   "2026-12-14T19:52:21+00:00",
-  "2026-12-14T20:51:27+00:00"
+  "2026-12-14T20:51:27+00:00",
+  "2026-12-14T21:50:32+00:00"
  ],
- "last_scan_utc": "2026-12-14T20:51:27+00:00",
+ "last_scan_utc": "2026-12-14T21:50:32+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -920,7 +932,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-14T19:52:11Z",
+   "last": "2026-12-14T20:51:17Z",
    "nota": "RISK_OFF"
   }
  },
@@ -933,7 +945,7 @@
    "date": "2026-12-12",
    "level": "VIGILANCIA",
    "why": [
-    "la ventaja no es creíble: cota baja 33% vs día cualquiera 39%",
+    "la ventaja no es creíble: cota baja 32% vs día cualquiera 39%",
     "neto esperado solo +0.0 pp sobre un día cualquiera (< 1 pp)",
     "ventaja vs día cualquiera -0.8 pp < 5 pp",
     "contexto v4.2 en RISK_OFF: confianza máxima Media (decides tú)"
@@ -941,6 +953,21 @@
    "p": 0.38,
    "base": 0.388,
    "ret": 0.0048,
+   "h": 7
+  },
+  {
+   "sym": "XLV",
+   "cls": "us",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-14",
+   "level": "VIGILANCIA",
+   "why": [
+    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +3.3 pp < 5 pp"
+   ],
+   "p": 0.243,
+   "base": 0.21,
+   "ret": 0.0014,
    "h": 7
   },
   {
@@ -959,45 +986,31 @@
    "h": 7
   },
   {
-   "sym": "GFNORTEO.MX",
+   "sym": "PINFRA.MX",
    "cls": "bmv",
    "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "level": "VIGILANCIA",
    "why": [
     "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)"
    ],
-   "p": 0.373,
-   "base": 0.313,
-   "ret": 0.0017,
+   "p": 0.307,
+   "base": 0.253,
+   "ret": 0.0014,
    "h": 7
   },
   {
-   "sym": "FEMSAUBD.MX",
+   "sym": "ALSEA.MX",
    "cls": "bmv",
    "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "level": "VIGILANCIA",
    "why": [
     "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)"
    ],
-   "p": 0.333,
-   "base": 0.276,
+   "p": 0.359,
+   "base": 0.3,
    "ret": 0.0005,
-   "h": 7
-  },
-  {
-   "sym": "OMAB.MX",
-   "cls": "bmv",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-10",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)"
-   ],
-   "p": 0.377,
-   "base": 0.316,
-   "ret": 0.0013,
    "h": 7
   }
  ],
