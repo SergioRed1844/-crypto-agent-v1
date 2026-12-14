@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-14T06:08:20Z",
+ "generated_utc": "2026-12-14T07:03:07Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.141,
+ "bias": -0.14,
  "event_risk": 0.099,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.218,
+   "aporte": 0.217,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.153,
+   "aporte": 0.152,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.131,
+   "aporte": -0.13,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.112,
+   "aporte": 0.111,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.084,
+   "aporte": -0.083,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.083,
+   "aporte": 0.082,
    "fuente": "noticia"
   }
  ],
