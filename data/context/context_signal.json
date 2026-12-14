@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-14T18:53:04Z",
+ "generated_utc": "2026-12-14T19:52:11Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.133,
- "event_risk": 0.119,
+ "event_risk": 0.127,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.165,
-   "riesgo": 0.013,
+   "riesgo": 0.014,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -55,6 +55,20 @@
     "2026-12-17T14:00:00Z"
    ],
    "en_ventana": false
+  },
+  {
+   "id": "banxico-2026-12-17",
+   "utc": "2026-12-17T19:00:00Z",
+   "title_es": "Anuncio de política monetaria de Banxico (tasa objetivo 6.50% tras sep-2026)",
+   "category": "MONETARY_POLICY",
+   "status": "confirmed",
+   "magnitud": 0.115,
+   "riesgo": 0.008,
+   "ventana": [
+    "2026-12-17T13:00:00Z",
+    "2026-12-17T21:00:00Z"
+   ],
+   "en_ventana": false
   }
  ],
  "recent": [
@@ -64,7 +78,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.21,
+   "aporte": 0.209,
    "fuente": "noticia"
   },
   {
@@ -91,7 +105,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.118,
+   "aporte": -0.117,
    "fuente": "noticia"
   },
   {
@@ -127,7 +141,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.075,
+   "aporte": 0.074,
    "fuente": "noticia"
   }
  ],
