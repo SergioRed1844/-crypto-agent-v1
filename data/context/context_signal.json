@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-14T22:49:38Z",
+ "generated_utc": "2026-12-14T23:48:44Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.137,
- "event_risk": 0.13,
+ "event_risk": 0.132,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
  "reasons": [
-  "Alerta on-chain alta: Ballena dormida movió 3,901 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.6 años."
+  "Alerta on-chain alta: Ballena dormida movió 700 BTC con ≥5 años (700 con ≥10); el input más viejo tenía 13.6 años."
  ],
  "upcoming": [
   {
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.115,
-   "riesgo": 0.011,
+   "riesgo": 0.012,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -105,7 +105,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.114,
+   "aporte": -0.113,
    "fuente": "noticia"
   },
   {
@@ -147,23 +147,6 @@
  ],
  "alerts": [
   {
-   "id": "DORMANT_WHALE-e8f6a5e6923ead9d5887e0f208111befff16f3f99d113fa5f9b82545012042ee",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "e8f6a5e6923ead9d5887e0f208111befff16f3f99d113fa5f9b82545012042ee",
-   "block_height": 980043,
-   "block_time_utc": "2026-12-13T22:27:04Z",
-   "detected_utc": "2026-12-13T23:10:06Z",
-   "btc_moved": 3900.91408533,
-   "max_age_years": 6.56,
-   "btc_aged_5y": 3900.91408533,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 3,901 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.6 años.",
-   "url": "https://mempool.space/tx/e8f6a5e6923ead9d5887e0f208111befff16f3f99d113fa5f9b82545012042ee",
-   "action": "CAUTION"
-  },
-  {
    "id": "DORMANT_WHALE-8af33a78f24d41daeb8731f91e8c21f2adc8ffbb443cc0ade7dba149c3f485f0",
    "type": "DORMANT_WHALE",
    "severity": "alta",
@@ -192,6 +175,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.79
+  "stablecoins_30d_pct": -1.8
  }
 }
