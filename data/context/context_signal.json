@@ -1,18 +1,17 @@
 {
- "generated_utc": "2026-12-14T00:09:01Z",
+ "generated_utc": "2026-12-14T01:08:10Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.244,
+ "bias": -0.144,
  "event_risk": 0.099,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 59,
+ "confidence": 55,
  "reasons": [
-  "Precaución: sesgo -0.24, alerta on-chain media",
-  "Stablecoins -2.03% en 30 días (liquidez saliendo)"
+  "Precaución: alerta on-chain media"
  ],
  "upcoming": [
   {
@@ -37,7 +36,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.222,
+   "aporte": 0.221,
    "fuente": "noticia"
   },
   {
@@ -46,7 +45,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.163,
+   "aporte": -0.162,
    "fuente": "noticia"
   },
   {
@@ -64,7 +63,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.138,
+   "aporte": -0.137,
    "fuente": "noticia"
   },
   {
@@ -73,7 +72,7 @@
    "title_es": "Fireblocks solicita aprobación de la OCC para convertirse en banco fiduciario nacional",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.115,
+   "aporte": 0.114,
    "fuente": "noticia"
   },
   {
@@ -100,7 +99,7 @@
    "title_es": "ETFs spot de Bitcoin en EE. UU. registraron salidas netas de 716 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.086,
+   "aporte": -0.085,
    "fuente": "noticia"
   }
  ],
@@ -134,6 +133,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.03
+  "stablecoins_30d_pct": -1.79
  }
 }
