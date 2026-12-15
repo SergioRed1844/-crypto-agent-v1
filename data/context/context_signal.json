@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-15T01:47:07Z",
+ "generated_utc": "2026-12-15T01:52:24Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.149,
+ "bias": -0.148,
  "event_risk": 0.144,
  "extra_confluence": 0,
  "vote": "FLAT",
