@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-15T02:46:24+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-14
+Última corrida: **2026-12-15T03:45:31+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-14
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -35,7 +35,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Atención + momentum semanal (cripto) | crypto | 7 d | 44 | 39% | 41% | 40% | 61% | +0.1% |
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 41% | 40% | 74% | -0.1% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 73% | -0.0% |
-| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 62% | +0.1% |
+| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 62% | +0.2% |
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 39% | 71% | +0.2% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.1% |
 | Capitulación con miedo extremo | crypto | 7 d | 28 | 39% | 40% | 39% | 85% | +0.0% |
@@ -55,7 +55,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Reversión tras choque político/comercial | crypto | 90 d | 4 | 33% | 44% | 44% | 96% | +0.0% |
 | Reversión tras choque político/comercial | us | 7 d | 10 | 28% | 29% | 29% | 89% | -0.2% |
 | Reversión tras choque político/comercial | us | 30 d | 8 | 50% | 36% | 38% | 89% | +0.3% |
-| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 89% | +0.2% |
+| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 90% | +0.3% |
 | Miedo de hogares (FEARS) alto | bmv | 7 d | 3 | 38% | 16% | 16% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 30 d | 3 | 38% | 26% | 26% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 90 d | 3 | 62% | 34% | 35% | 98% | +0.1% |
@@ -77,9 +77,9 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Retroceso dentro de tendencia alcista | crypto | 7 d | 80 | 45% | 41% | 43% | 52% | +0.2% |
 | Retroceso dentro de tendencia alcista | crypto | 30 d | 42 | 39% | 42% | 41% | 68% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 41 | 39% | 44% | 42% | 69% | +0.0% |
-| Retroceso dentro de tendencia alcista | us | 7 d | 425 | 38% | 33% | 37% | 18% | +0.3% |
-| Retroceso dentro de tendencia alcista | us | 30 d | 201 | 41% | 39% | 41% | 31% | +0.2% |
-| Retroceso dentro de tendencia alcista | us | 90 d | 200 | 48% | 45% | 47% | 30% | +0.3% |
+| Retroceso dentro de tendencia alcista | us | 7 d | 426 | 38% | 33% | 37% | 18% | +0.3% |
+| Retroceso dentro de tendencia alcista | us | 30 d | 202 | 41% | 39% | 41% | 31% | +0.2% |
+| Retroceso dentro de tendencia alcista | us | 90 d | 201 | 48% | 45% | 47% | 30% | +0.4% |
 
 ## Salud de fuentes
 
@@ -144,24 +144,24 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-15 | binance |
 | ^MXX | sí | 2026-12-14 | yahoo |
 | ^VIX | sí | 2026-12-14 | yahoo |
-| contexto_v42 | sí | 2026-12-15T01:52:24Z | RISK_OFF |
+| contexto_v42 | sí | 2026-12-15T02:46:14Z | RISK_OFF |
 | fear_greed | sí | 2026-12-15 | alternative.me |
-| wiki_en_Bankruptcy | sí | 2026-12-13 | wikimedia |
+| wiki_en_Bankruptcy | sí | 2026-12-14 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-13 | wikimedia |
-| wiki_en_Cryptocurrency | sí | 2026-12-13 | wikimedia |
-| wiki_en_Dogecoin | sí | 2026-12-13 | wikimedia |
-| wiki_en_Ethereum | sí | 2026-12-13 | wikimedia |
-| wiki_en_Financial_crisis | sí | 2026-12-13 | wikimedia |
-| wiki_en_Inflation | sí | 2026-12-13 | wikimedia |
-| wiki_en_Recession | sí | 2026-12-13 | wikimedia |
-| wiki_en_Ripple_Labs | sí | 2026-12-13 | wikimedia |
-| wiki_en_Solana__blockchain_platform_ | sí | 2026-12-13 | wikimedia |
-| wiki_en_Stock_market_crash | sí | 2026-12-13 | wikimedia |
-| wiki_en_Unemployment | sí | 2026-12-13 | wikimedia |
-| wiki_es_Crisis_económica | sí | 2026-12-13 | wikimedia |
-| wiki_es_Desempleo | sí | 2026-12-13 | wikimedia |
-| wiki_es_Devaluación | sí | 2026-12-13 | wikimedia |
-| wiki_es_Inflación | sí | 2026-12-13 | wikimedia |
-| wiki_es_Recesión | sí | 2026-12-13 | wikimedia |
+| wiki_en_Cryptocurrency | sí | 2026-12-14 | wikimedia |
+| wiki_en_Dogecoin | sí | 2026-12-14 | wikimedia |
+| wiki_en_Ethereum | sí | 2026-12-14 | wikimedia |
+| wiki_en_Financial_crisis | sí | 2026-12-14 | wikimedia |
+| wiki_en_Inflation | sí | 2026-12-14 | wikimedia |
+| wiki_en_Recession | sí | 2026-12-14 | wikimedia |
+| wiki_en_Ripple_Labs | sí | 2026-12-14 | wikimedia |
+| wiki_en_Solana__blockchain_platform_ | sí | 2026-12-14 | wikimedia |
+| wiki_en_Stock_market_crash | sí | 2026-12-14 | wikimedia |
+| wiki_en_Unemployment | sí | 2026-12-14 | wikimedia |
+| wiki_es_Crisis_económica | sí | 2026-12-14 | wikimedia |
+| wiki_es_Desempleo | sí | 2026-12-14 | wikimedia |
+| wiki_es_Devaluación | sí | 2026-12-14 | wikimedia |
+| wiki_es_Inflación | sí | 2026-12-14 | wikimedia |
+| wiki_es_Recesión | sí | 2026-12-14 | wikimedia |
 
 _Señal estadística para que TÚ la revises. No es asesoría financiera ni una orden; el Radar no opera y no tiene llaves de ningún exchange. Probabilidades históricas encogidas, no garantías._
