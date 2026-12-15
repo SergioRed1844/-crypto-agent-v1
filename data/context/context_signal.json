@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-15T09:40:09Z",
+ "generated_utc": "2026-12-15T09:45:02Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.115,
-   "riesgo": 0.013,
+   "riesgo": 0.014,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
