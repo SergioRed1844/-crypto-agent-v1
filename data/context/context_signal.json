@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-15T13:40:06Z",
+ "generated_utc": "2026-12-15T14:36:16Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.141,
- "event_risk": 0.082,
+ "bias": -0.14,
+ "event_risk": 0.085,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.165,
-   "riesgo": 0.029,
+   "riesgo": 0.03,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.115,
-   "riesgo": 0.021,
+   "riesgo": 0.022,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.115,
-   "riesgo": 0.016,
+   "riesgo": 0.017,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -87,7 +87,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.146,
+   "aporte": -0.145,
    "fuente": "noticia"
   },
   {
@@ -105,16 +105,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.101,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-bitcoin-falls-sharply-while-us-stocks-swing-in-the-2026-12-03",
-   "date": "2026-12-03",
-   "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
-   "category": "CRYPTO_STRUCTURAL",
-   "stance": "anti",
-   "aporte": -0.098,
+   "aporte": -0.1,
    "fuente": "noticia"
   },
   {
@@ -124,6 +115,15 @@
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
    "aporte": 0.098,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-bitcoin-falls-sharply-while-us-stocks-swing-in-the-2026-12-03",
+   "date": "2026-12-03",
+   "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
+   "category": "CRYPTO_STRUCTURAL",
+   "stance": "anti",
+   "aporte": -0.097,
    "fuente": "noticia"
   },
   {
@@ -141,7 +141,7 @@
    "title_es": "Trump exige recortes de tasas en correos a gobernadores de la Fed",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.064,
+   "aporte": 0.063,
    "fuente": "noticia"
   }
  ],
