@@ -1,68 +1,68 @@
 {
- "generado": "2026-12-11T17:08:03.148065+00:00",
+ "generado": "2026-12-15T17:11:23.382485+00:00",
  "faltan": [],
  "APP": {
   "stats": {
-   "ultimo": 448.6199951171875,
-   "ret_1a": -0.3621033209691613,
-   "vs_max52s": -0.3884678161843341,
-   "vol_1a": 0.8088730920176604,
+   "ultimo": 438.489990234375,
+   "ret_1a": -0.346191120211331,
+   "vs_max52s": -0.4022764383489158,
+   "vol_1a": 0.807046409350664,
    "caida_max_3a": -0.6885223451411737,
-   "beta_spy_1a": 1.3672532580771672
+   "beta_spy_1a": 1.3452489795977682
   },
   "inicio_datos": "2021-04-15",
   "max_hist": 733.5999755859375,
   "fecha_max": "2025-12-22",
-  "vs_max_hist": -0.3884678161843341,
+  "vs_max_hist": -0.4022764383489158,
   "min_52s": 228.5,
-  "ret_5d": 0.15775892648436618,
-  "ret_20d": 0.1395549773001865,
+  "ret_5d": 0.01179100395493382,
+  "ret_20d": 0.05604255321338214,
   "parecidos": {
-   "dd_hoy": -0.388,
+   "dd_hoy": -0.402,
    "20d": {
-    "n_dias": 136,
+    "n_dias": 137,
     "anios": [
      2022,
      2023,
      2025,
      2026
     ],
-    "mediana": -0.018,
-    "p10": -0.269,
-    "p90": 0.216,
-    "positivos": 0.48,
-    "caida_min_mediana": -0.136,
-    "P_caer_20": 0.3
+    "mediana": 0.008,
+    "p10": -0.257,
+    "p90": 0.265,
+    "positivos": 0.51,
+    "caida_min_mediana": -0.139,
+    "P_caer_20": 0.28
    },
    "60d": {
-    "n_dias": 136,
+    "n_dias": 133,
     "anios": [
      2022,
      2023,
      2025,
      2026
     ],
-    "mediana": 0.058,
-    "p10": -0.381,
-    "p90": 0.649,
-    "positivos": 0.54,
-    "caida_min_mediana": -0.184,
-    "P_caer_20": 0.46
+    "mediana": 0.136,
+    "p10": -0.387,
+    "p90": 0.657,
+    "positivos": 0.59,
+    "caida_min_mediana": -0.159,
+    "P_caer_20": 0.41
    },
    "120d": {
-    "n_dias": 121,
+    "n_dias": 119,
     "anios": [
      2022,
      2023,
      2025,
      2026
     ],
-    "mediana": -0.18,
-    "p10": -0.484,
-    "p90": 0.909,
-    "positivos": 0.4,
-    "caida_min_mediana": -0.325,
-    "P_caer_20": 0.7
+    "mediana": -0.094,
+    "p10": -0.459,
+    "p90": 0.868,
+    "positivos": 0.44,
+    "caida_min_mediana": -0.301,
+    "P_caer_20": 0.65
    }
   },
   "reportes": {
@@ -147,10 +147,10 @@
    "positivos": 0.7
   },
   "fund": {
-   "marketCap": 148588019712,
-   "trailingPE": 30.199999,
-   "forwardPE": 21.371101,
-   "priceToBook": 45.045197,
+   "marketCap": 145281417216,
+   "trailingPE": 29.527945,
+   "forwardPE": 20.89552,
+   "priceToBook": 44.042786,
    "returnOnEquity": 2.1008599,
    "returnOnAssets": 0.49565,
    "revenueGrowth": 0.555,
@@ -162,11 +162,11 @@
    "targetMeanPrice": 470.22455,
    "targetLowPrice": 347.0,
    "targetHighPrice": 655.0,
-   "recommendationMean": 1.54286,
+   "recommendationMean": 1.51429,
    "numberOfAnalystOpinions": 33,
    "sharesOutstanding": 301258338,
-   "heldPercentInstitutions": 0.73834,
-   "shortPercentOfFloat": 0.0432,
+   "heldPercentInstitutions": 0.73831004,
+   "shortPercentOfFloat": 0.0427,
    "fiftyTwoWeekHigh": 738.01,
    "fiftyTwoWeekLow": 225.19,
    "bookValue": 9.956,
@@ -189,7 +189,7 @@
     }
    },
    "objetivos": {
-    "current": 448.47,
+    "current": 438.49,
     "high": 655.0,
     "low": 347.0,
     "mean": 470.22455,
@@ -300,41 +300,41 @@
    "HWM": 0.01,
    "LLY": -0.12,
    "GOOG": 0.21,
-   "VRT": 0.07,
+   "VRT": 0.06,
    "NVDA": 0.17,
-   "AVGO": 0.18,
+   "AVGO": 0.17,
    "MSFT": 0.26,
    "META": 0.31,
    "GLD": 0.25,
    "SPCE": 0.15,
    "SPY": 0.26,
-   "SMH": 0.14,
-   "IWM": 0.24
+   "SMH": 0.13,
+   "IWM": 0.23
   },
-  "corr_factor_ia": 0.14,
-  "beta_smh_1a": 0.23,
-  "beta_iwm_1a": 1.01
+  "corr_factor_ia": 0.13,
+  "beta_smh_1a": 0.22,
+  "beta_iwm_1a": 0.98
  },
  "AFRM": {
   "stats": {
-   "ultimo": 66.86000061035156,
-   "ret_1a": -0.056449336234068004,
-   "vs_max52s": -0.22056421588002728,
-   "vol_1a": 0.5863420246680152,
+   "ultimo": 64.52999877929688,
+   "ret_1a": -0.04044611480599447,
+   "vs_max52s": -0.24772674635580338,
+   "vol_1a": 0.5841578447856832,
    "caida_max_3a": -0.5585329894044879,
-   "beta_spy_1a": 2.0931629683292354
+   "beta_spy_1a": 2.0756679892863787
   },
   "inicio_datos": "2021-01-13",
   "max_hist": 168.52000427246094,
   "fecha_max": "2021-11-04",
-  "vs_max_hist": -0.6032518459811265,
+  "vs_max_hist": -0.6170781085729999,
   "min_52s": 42.529998779296875,
-  "ret_5d": 0.06295705863923384,
-  "ret_20d": 0.01549216781887841,
+  "ret_5d": 0.016861010246784325,
+  "ret_20d": 0.029022480009489593,
   "parecidos": {
-   "dd_hoy": -0.221,
+   "dd_hoy": -0.248,
    "20d": {
-    "n_dias": 268,
+    "n_dias": 231,
     "anios": [
      2021,
      2023,
@@ -342,15 +342,15 @@
      2025,
      2026
     ],
-    "mediana": 0.017,
-    "p10": -0.19,
-    "p90": 0.286,
-    "positivos": 0.52,
-    "caida_min_mediana": -0.074,
+    "mediana": 0.041,
+    "p10": -0.185,
+    "p90": 0.28,
+    "positivos": 0.62,
+    "caida_min_mediana": -0.065,
     "P_caer_20": 0.12
    },
    "60d": {
-    "n_dias": 250,
+    "n_dias": 221,
     "anios": [
      2021,
      2023,
@@ -358,15 +358,15 @@
      2025,
      2026
     ],
-    "mediana": -0.062,
-    "p10": -0.322,
-    "p90": 0.63,
-    "positivos": 0.41,
-    "caida_min_mediana": -0.176,
-    "P_caer_20": 0.46
+    "mediana": -0.058,
+    "p10": -0.294,
+    "p90": 0.699,
+    "positivos": 0.43,
+    "caida_min_mediana": -0.157,
+    "P_caer_20": 0.45
    },
    "120d": {
-    "n_dias": 219,
+    "n_dias": 199,
     "anios": [
      2021,
      2023,
@@ -374,12 +374,12 @@
      2025,
      2026
     ],
-    "mediana": 0.024,
-    "p10": -0.425,
-    "p90": 0.599,
-    "positivos": 0.52,
-    "caida_min_mediana": -0.365,
-    "P_caer_20": 0.68
+    "mediana": 0.045,
+    "p10": -0.388,
+    "p90": 0.611,
+    "positivos": 0.55,
+    "caida_min_mediana": -0.352,
+    "P_caer_20": 0.64
    }
   },
   "reportes": {
@@ -464,25 +464,25 @@
    "positivos": 0.46
   },
   "fund": {
-   "marketCap": 22642741248,
-   "trailingPE": 11.779541,
-   "forwardPE": 13.678236,
-   "priceToBook": 3.936001,
+   "marketCap": 21876570112,
+   "trailingPE": 11.183708,
+   "forwardPE": 13.215399,
+   "priceToBook": 3.8028169,
    "returnOnEquity": 0.44491002,
    "returnOnAssets": 0.02416,
    "revenueGrowth": 0.352,
    "earningsGrowth": 1.014,
    "earningsQuarterlyGrowth": 1.034,
    "profitMargins": 0.43862,
-   "trailingEps": 5.67,
+   "trailingEps": 5.77,
    "forwardEps": 4.88294,
-   "targetMeanPrice": 95.89818,
+   "targetMeanPrice": 96.08,
    "targetLowPrice": 66.0,
    "targetHighPrice": 115.0,
-   "recommendationMean": 1.45714,
+   "recommendationMean": 1.42857,
    "numberOfAnalystOpinions": 33,
    "sharesOutstanding": 298484548,
-   "heldPercentInstitutions": 0.89700997,
+   "heldPercentInstitutions": 0.89706004,
    "shortPercentOfFloat": 0.0583,
    "fiftyTwoWeekHigh": 90.44,
    "fiftyTwoWeekLow": 42.095,
@@ -506,11 +506,11 @@
     }
    },
    "objetivos": {
-    "current": 66.79,
+    "current": 64.53,
     "high": 115.0,
     "low": 66.0,
-    "mean": 95.89818,
-    "median": 98.0
+    "mean": 96.08,
+    "median": 97.0
    }
   },
   "balance": {
@@ -622,14 +622,14 @@
    "dilucion_anual": 0.026896301173441106
   },
   "corr_1a": {
-   "UBER": 0.38,
+   "UBER": 0.39,
    "HWM": 0.14,
    "LLY": 0.08,
    "GOOG": 0.3,
-   "VRT": 0.17,
+   "VRT": 0.16,
    "NVDA": 0.3,
    "AVGO": 0.27,
-   "MSFT": 0.38,
+   "MSFT": 0.39,
    "META": 0.35,
    "GLD": 0.22,
    "SPCE": 0.22,
@@ -638,65 +638,65 @@
    "IWM": 0.55
   },
   "corr_factor_ia": 0.28,
-  "beta_smh_1a": 0.39,
-  "beta_iwm_1a": 1.69
+  "beta_smh_1a": 0.38,
+  "beta_iwm_1a": 1.68
  },
  "NOW": {
   "stats": {
-   "ultimo": 77.16999816894531,
-   "ret_1a": -0.547952132066928,
-   "vs_max52s": -0.5552110244482038,
-   "vol_1a": 0.6534352385842274,
-   "caida_max_3a": -0.6703235793064858,
-   "beta_spy_1a": 0.8145448317067634
+   "ultimo": 77.83000183105469,
+   "ret_1a": -0.5501467829029447,
+   "vs_max52s": -0.5103799789644509,
+   "vol_1a": 0.6554117703920582,
+   "caida_max_3a": -0.6772443283598435,
+   "beta_spy_1a": 0.8030559650444372
   },
   "inicio_datos": "2019-01-02",
   "max_hist": 234.0780029296875,
   "fecha_max": "2025-01-28",
-  "vs_max_hist": -0.6703235793064858,
-  "min_52s": 77.16999816894531,
-  "ret_5d": -0.08631305937188383,
-  "ret_20d": -0.233359871235592,
+  "vs_max_hist": -0.6675039907340916,
+  "min_52s": 75.55000305175781,
+  "ret_5d": -0.0967853837195074,
+  "ret_20d": -0.2167656266495197,
   "parecidos": {
-   "dd_hoy": -0.555,
+   "dd_hoy": -0.51,
    "20d": {
-    "n_dias": 60,
+    "n_dias": 103,
     "anios": [
      2022,
      2026
     ],
-    "mediana": 0.096,
-    "p10": -0.085,
-    "p90": 0.286,
-    "positivos": 0.72,
-    "caida_min_mediana": -0.054,
-    "P_caer_20": 0.0
+    "mediana": 0.055,
+    "p10": -0.097,
+    "p90": 0.201,
+    "positivos": 0.63,
+    "caida_min_mediana": -0.08,
+    "P_caer_20": 0.07
    },
    "60d": {
-    "n_dias": 60,
+    "n_dias": 103,
     "anios": [
      2022,
      2026
     ],
-    "mediana": 0.225,
-    "p10": -0.03,
-    "p90": 0.467,
-    "positivos": 0.88,
-    "caida_min_mediana": -0.072,
-    "P_caer_20": 0.0
+    "mediana": 0.177,
+    "p10": -0.136,
+    "p90": 0.392,
+    "positivos": 0.7,
+    "caida_min_mediana": -0.131,
+    "P_caer_20": 0.22
    },
    "120d": {
-    "n_dias": 53,
+    "n_dias": 84,
     "anios": [
      2022,
      2026
     ],
-    "mediana": 0.324,
-    "p10": -0.113,
-    "p90": 0.678,
-    "positivos": 0.81,
-    "caida_min_mediana": -0.121,
-    "P_caer_20": 0.0
+    "mediana": 0.18,
+    "p10": -0.15,
+    "p90": 0.377,
+    "positivos": 0.76,
+    "caida_min_mediana": -0.17,
+    "P_caer_20": 0.29
    }
   },
   "reportes": {
@@ -781,10 +781,10 @@
    "positivos": 0.62
   },
   "fund": {
-   "marketCap": 80127188992,
-   "trailingPE": 55.539566,
-   "forwardPE": 16.065962,
-   "priceToBook": 6.1182437,
+   "marketCap": 80770703360,
+   "trailingPE": 55.98561,
+   "forwardPE": 16.194988,
+   "priceToBook": 6.16738,
    "returnOnEquity": 0.11846,
    "returnOnAssets": 0.045879997,
    "revenueGrowth": 0.205,
@@ -793,16 +793,16 @@
    "profitMargins": 0.09364,
    "trailingEps": 1.39,
    "forwardEps": 4.80519,
-   "targetMeanPrice": 152.60652,
+   "targetMeanPrice": 150.32391,
    "targetLowPrice": 72.0,
    "targetHighPrice": 266.0,
-   "recommendationMean": 1.44898,
+   "recommendationMean": 1.42857,
    "numberOfAnalystOpinions": 46,
    "sharesOutstanding": 1037917000,
-   "heldPercentInstitutions": 0.85289,
+   "heldPercentInstitutions": 0.85297996,
    "shortPercentOfFloat": 0.025,
-   "fiftyTwoWeekHigh": 174.926,
-   "fiftyTwoWeekLow": 77.1,
+   "fiftyTwoWeekHigh": 161.932,
+   "fiftyTwoWeekLow": 75.48,
    "bookValue": 12.618,
    "trimestres": {
     "Net Income": {
@@ -821,11 +821,11 @@
     }
    },
    "objetivos": {
-    "current": 77.2,
+    "current": 77.82,
     "high": 266.0,
     "low": 72.0,
-    "mean": 152.60652,
-    "median": 155.0
+    "mean": 150.32391,
+    "median": 154.5
    }
   },
   "balance": {
@@ -928,43 +928,43 @@
   "corr_1a": {
    "UBER": 0.26,
    "HWM": -0.18,
-   "LLY": 0.02,
+   "LLY": 0.01,
    "GOOG": 0.24,
    "VRT": -0.17,
    "NVDA": 0.1,
-   "AVGO": 0.04,
+   "AVGO": 0.03,
    "MSFT": 0.48,
-   "META": 0.09,
+   "META": 0.08,
    "GLD": 0.03,
    "SPCE": 0.22,
    "SPY": 0.19,
-   "SMH": -0.05,
-   "IWM": 0.07
+   "SMH": -0.06,
+   "IWM": 0.06
   },
-  "corr_factor_ia": -0.07,
-  "beta_smh_1a": -0.07,
+  "corr_factor_ia": -0.08,
+  "beta_smh_1a": -0.08,
   "beta_iwm_1a": 0.22
  },
  "TEAM": {
   "stats": {
-   "ultimo": 125.05500030517578,
-   "ret_1a": -0.22676681129793874,
-   "vs_max52s": -0.45057334928240245,
-   "vol_1a": 0.8088288906447839,
+   "ultimo": 123.9000015258789,
+   "ret_1a": -0.23537394063517203,
+   "vs_max52s": -0.455647813392941,
+   "vol_1a": 0.8099215211300365,
    "caida_max_3a": -0.8230321388065013,
-   "beta_spy_1a": 0.7739371996949034
+   "beta_spy_1a": 0.768147864478289
   },
   "inicio_datos": "2019-01-02",
   "max_hist": 458.1300048828125,
   "fecha_max": "2021-10-29",
-  "vs_max_hist": -0.7270316308202422,
+  "vs_max_hist": -0.7295527465886633,
   "min_52s": 57.150001525878906,
-  "ret_5d": -0.08351042065166714,
-  "ret_20d": -0.1788363922886652,
+  "ret_5d": -0.11201890195771369,
+  "ret_20d": -0.17366947106529018,
   "parecidos": {
-   "dd_hoy": -0.451,
+   "dd_hoy": -0.456,
    "20d": {
-    "n_dias": 217,
+    "n_dias": 227,
     "anios": [
      2022,
      2023,
@@ -972,15 +972,15 @@
      2025,
      2026
     ],
-    "mediana": -0.066,
-    "p10": -0.22,
-    "p90": 0.153,
-    "positivos": 0.35,
-    "caida_min_mediana": -0.118,
-    "P_caer_20": 0.17
+    "mediana": -0.067,
+    "p10": -0.229,
+    "p90": 0.157,
+    "positivos": 0.36,
+    "caida_min_mediana": -0.117,
+    "P_caer_20": 0.18
    },
    "60d": {
-    "n_dias": 217,
+    "n_dias": 227,
     "anios": [
      2022,
      2023,
@@ -988,15 +988,15 @@
      2025,
      2026
     ],
-    "mediana": -0.098,
-    "p10": -0.487,
-    "p90": 0.258,
-    "positivos": 0.36,
-    "caida_min_mediana": -0.202,
+    "mediana": -0.102,
+    "p10": -0.497,
+    "p90": 0.265,
+    "positivos": 0.37,
+    "caida_min_mediana": -0.207,
     "P_caer_20": 0.52
    },
    "120d": {
-    "n_dias": 212,
+    "n_dias": 220,
     "anios": [
      2022,
      2023,
@@ -1004,11 +1004,11 @@
      2025,
      2026
     ],
-    "mediana": -0.154,
-    "p10": -0.553,
-    "p90": 0.399,
-    "positivos": 0.42,
-    "caida_min_mediana": -0.334,
+    "mediana": -0.157,
+    "p10": -0.555,
+    "p90": 0.329,
+    "positivos": 0.41,
+    "caida_min_mediana": -0.337,
     "P_caer_20": 0.71
    }
   },
@@ -1062,25 +1062,25 @@
      "fecha": "2025-01-30",
      "dia_siguiente": 0.149,
      "5d": 0.195,
-     "sorpresa_upa_pct": 33.33
+     "sorpresa_upa_pct": 27.07
     },
     {
      "fecha": "2024-10-31",
      "dia_siguiente": 0.19,
      "5d": 0.241,
-     "sorpresa_upa_pct": 19.01
+     "sorpresa_upa_pct": 32.76
     },
     {
      "fecha": "2024-08-01",
      "dia_siguiente": -0.171,
      "5d": -0.199,
-     "sorpresa_upa_pct": 8.2
+     "sorpresa_upa_pct": 9.29
     },
     {
      "fecha": "2024-04-25",
      "dia_siguiente": -0.096,
      "5d": -0.075,
-     "sorpresa_upa_pct": 41.87
+     "sorpresa_upa_pct": 45.9
     },
     {
      "fecha": "2024-02-01",
@@ -1094,23 +1094,23 @@
    "positivos": 0.5
   },
   "fund": {
-   "marketCap": 31458955264,
-   "trailingPE": 416.36667,
-   "forwardPE": 18.652054,
-   "priceToBook": 34.58195,
+   "marketCap": 31161769984,
+   "trailingPE": 374.9394,
+   "forwardPE": 18.475851,
+   "priceToBook": 34.25526,
    "returnOnEquity": 0.07754,
    "returnOnAssets": 0.05845,
    "revenueGrowth": 0.237,
    "profitMargins": 0.01284,
-   "trailingEps": 0.3,
+   "trailingEps": 0.33,
    "forwardEps": 6.69685,
-   "targetMeanPrice": 218.47562,
+   "targetMeanPrice": 216.44438,
    "targetLowPrice": 150.0,
    "targetHighPrice": 480.0,
    "recommendationMean": 1.52941,
    "numberOfAnalystOpinions": 32,
    "sharesOutstanding": 157719357,
-   "heldPercentInstitutions": 0.96861,
+   "heldPercentInstitutions": 0.96917,
    "shortPercentOfFloat": 0.03,
    "fiftyTwoWeekHigh": 229.96,
    "fiftyTwoWeekLow": 56.01,
@@ -1134,11 +1134,11 @@
     }
    },
    "objetivos": {
-    "current": 124.91,
+    "current": 123.73,
     "high": 480.0,
     "low": 150.0,
-    "mean": 218.47562,
-    "median": 206.61
+    "mean": 216.44438,
+    "median": 202.0
    }
   },
   "balance": {
@@ -1258,11 +1258,11 @@
    "NVDA": 0.04,
    "AVGO": 0.02,
    "MSFT": 0.41,
-   "META": 0.12,
+   "META": 0.11,
    "GLD": 0.01,
    "SPCE": 0.19,
    "SPY": 0.15,
-   "SMH": -0.06,
+   "SMH": -0.07,
    "IWM": 0.05
   },
   "corr_factor_ia": -0.09,
@@ -1271,55 +1271,23 @@
  },
  "MELI": {
   "stats": {
-   "ultimo": 1473.9300537109375,
-   "ret_1a": -0.2520892926384799,
-   "vs_max52s": -0.35776468247889437,
-   "vol_1a": 0.4158424923775314,
+   "ultimo": 1422.0150146484375,
+   "ret_1a": -0.2945969252710293,
+   "vs_max52s": -0.38038561453227127,
+   "vol_1a": 0.4145974132078702,
    "caida_max_3a": -0.48156393186708646,
-   "beta_spy_1a": 1.13007546667014
+   "beta_spy_1a": 1.1279297521612563
   },
   "inicio_datos": "2019-01-02",
   "max_hist": 2613.6298828125,
   "fecha_max": "2025-06-30",
-  "vs_max_hist": -0.4360601463108248,
+  "vs_max_hist": -0.45592334094442555,
   "min_52s": 1355.0,
-  "ret_5d": -0.0037917090470340753,
-  "ret_20d": -0.0007863331296745768,
+  "ret_5d": -0.03861390820673671,
+  "ret_20d": -0.02742933589765706,
   "parecidos": {
-   "dd_hoy": -0.358,
+   "dd_hoy": -0.38,
    "20d": {
-    "n_dias": 189,
-    "anios": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2026
-    ],
-    "mediana": 0.043,
-    "p10": -0.143,
-    "p90": 0.256,
-    "positivos": 0.59,
-    "caida_min_mediana": -0.054,
-    "P_caer_20": 0.09
-   },
-   "60d": {
-    "n_dias": 180,
-    "anios": [
-     2020,
-     2021,
-     2022,
-     2023,
-     2026
-    ],
-    "mediana": 0.14,
-    "p10": -0.271,
-    "p90": 0.538,
-    "positivos": 0.64,
-    "caida_min_mediana": -0.066,
-    "P_caer_20": 0.23
-   },
-   "120d": {
     "n_dias": 175,
     "anios": [
      2020,
@@ -1328,12 +1296,44 @@
      2023,
      2026
     ],
-    "mediana": 0.056,
-    "p10": -0.367,
-    "p90": 0.474,
+    "mediana": 0.023,
+    "p10": -0.174,
+    "p90": 0.253,
     "positivos": 0.57,
-    "caida_min_mediana": -0.109,
-    "P_caer_20": 0.24
+    "caida_min_mediana": -0.066,
+    "P_caer_20": 0.15
+   },
+   "60d": {
+    "n_dias": 167,
+    "anios": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2026
+    ],
+    "mediana": 0.09,
+    "p10": -0.395,
+    "p90": 0.493,
+    "positivos": 0.57,
+    "caida_min_mediana": -0.074,
+    "P_caer_20": 0.35
+   },
+   "120d": {
+    "n_dias": 164,
+    "anios": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2026
+    ],
+    "mediana": -0.051,
+    "p10": -0.37,
+    "p90": 0.465,
+    "positivos": 0.44,
+    "caida_min_mediana": -0.139,
+    "P_caer_20": 0.36
    }
   },
   "reportes": {
@@ -1418,10 +1418,10 @@
    "positivos": 0.58
   },
   "fund": {
-   "marketCap": 74723540992,
-   "trailingPE": 39.210697,
-   "forwardPE": 27.82851,
-   "priceToBook": 9.112621,
+   "marketCap": 72091607040,
+   "trailingPE": 37.82961,
+   "forwardPE": 26.84833,
+   "priceToBook": 8.791655,
    "returnOnEquity": 0.26217,
    "returnOnAssets": 0.038039997,
    "revenueGrowth": 0.451,
@@ -1436,7 +1436,7 @@
    "recommendationMean": 1.52,
    "numberOfAnalystOpinions": 26,
    "sharesOutstanding": 50696802,
-   "heldPercentInstitutions": 0.81375,
+   "heldPercentInstitutions": 0.81396,
    "shortPercentOfFloat": 0.026800001,
    "fiftyTwoWeekHigh": 2342.0,
    "fiftyTwoWeekLow": 1333.54,
@@ -1458,7 +1458,7 @@
     }
    },
    "objetivos": {
-    "current": 1473.93,
+    "current": 1422.015,
     "high": 2700.0,
     "low": 1600.0,
     "mean": 2129.6824,
@@ -1563,11 +1563,11 @@
   },
   "corr_1a": {
    "UBER": 0.39,
-   "HWM": 0.17,
+   "HWM": 0.16,
    "LLY": 0.1,
-   "GOOG": 0.27,
-   "VRT": 0.06,
-   "NVDA": 0.22,
+   "GOOG": 0.28,
+   "VRT": 0.07,
+   "NVDA": 0.23,
    "AVGO": 0.14,
    "MSFT": 0.31,
    "META": 0.33,
@@ -1583,24 +1583,24 @@
  },
  "SE": {
   "stats": {
-   "ultimo": 73.2750015258789,
-   "ret_1a": -0.4101191369682057,
-   "vs_max52s": -0.48719293275336617,
-   "vol_1a": 0.5108746258867928,
+   "ultimo": 73.28500366210938,
+   "ret_1a": -0.41381374476165644,
+   "vs_max52s": -0.48712293389919037,
+   "vol_1a": 0.5103798508754892,
    "caida_max_3a": -0.6812722591953424,
-   "beta_spy_1a": 1.2573195125665062
+   "beta_spy_1a": 1.2366005987140674
   },
   "inicio_datos": "2019-01-02",
   "max_hist": 366.989990234375,
   "fecha_max": "2021-10-19",
-  "vs_max_hist": -0.8003351495252433,
+  "vs_max_hist": -0.8003078950046933,
   "min_52s": 62.630001068115234,
-  "ret_5d": 0.06164887119333051,
-  "ret_20d": -0.016706859544703634,
+  "ret_5d": -0.0015667283566607182,
+  "ret_20d": 0.023104934694276213,
   "parecidos": {
    "dd_hoy": -0.487,
    "20d": {
-    "n_dias": 160,
+    "n_dias": 162,
     "anios": [
      2021,
      2022,
@@ -1608,15 +1608,15 @@
      2024,
      2026
     ],
-    "mediana": -0.081,
+    "mediana": -0.079,
     "p10": -0.22,
-    "p90": 0.254,
+    "p90": 0.25,
     "positivos": 0.36,
     "caida_min_mediana": -0.136,
     "P_caer_20": 0.27
    },
    "60d": {
-    "n_dias": 123,
+    "n_dias": 125,
     "anios": [
      2021,
      2022,
@@ -1624,15 +1624,15 @@
      2024,
      2026
     ],
-    "mediana": -0.095,
+    "mediana": -0.096,
     "p10": -0.336,
     "p90": 0.503,
     "positivos": 0.28,
-    "caida_min_mediana": -0.176,
-    "P_caer_20": 0.48
+    "caida_min_mediana": -0.182,
+    "P_caer_20": 0.49
    },
    "120d": {
-    "n_dias": 93,
+    "n_dias": 94,
     "anios": [
      2021,
      2022,
@@ -1640,10 +1640,10 @@
      2024,
      2026
     ],
-    "mediana": 0.221,
-    "p10": -0.583,
+    "mediana": 0.22,
+    "p10": -0.582,
     "p90": 0.533,
-    "positivos": 0.68,
+    "positivos": 0.67,
     "caida_min_mediana": -0.228,
     "P_caer_20": 0.65
    }
@@ -1730,10 +1730,10 @@
    "positivos": 0.46
   },
   "fund": {
-   "marketCap": 44913491968,
-   "trailingPE": 26.377699,
-   "forwardPE": 15.5161295,
-   "priceToBook": 3.4191263,
+   "marketCap": 44888993792,
+   "trailingPE": 26.36331,
+   "forwardPE": 15.507666,
+   "priceToBook": 3.4172611,
    "returnOnEquity": 0.15234,
    "returnOnAssets": 0.05156,
    "revenueGrowth": 0.434,
@@ -1742,13 +1742,13 @@
    "profitMargins": 0.057940003,
    "trailingEps": 2.78,
    "forwardEps": 4.72605,
-   "targetMeanPrice": 128.41447,
+   "targetMeanPrice": 128.48344,
    "targetLowPrice": 70.0,
    "targetHighPrice": 170.0,
-   "recommendationMean": 1.31034,
+   "recommendationMean": 1.27586,
    "numberOfAnalystOpinions": 29,
    "sharesOutstanding": 566956729,
-   "heldPercentInstitutions": 0.69781,
+   "heldPercentInstitutions": 0.69784,
    "shortPercentOfFloat": 0.0315,
    "fiftyTwoWeekHigh": 148.26,
    "fiftyTwoWeekLow": 62.39,
@@ -1772,10 +1772,10 @@
     }
    },
    "objetivos": {
-    "current": 73.33,
+    "current": 73.29,
     "high": 170.0,
     "low": 70.0,
-    "mean": 128.41447,
+    "mean": 128.48344,
     "median": 130.0
    }
   },
@@ -1872,37 +1872,37 @@
    "GOOG": 0.24,
    "VRT": 0.2,
    "NVDA": 0.23,
-   "AVGO": 0.21,
+   "AVGO": 0.22,
    "MSFT": 0.25,
    "META": 0.33,
    "GLD": 0.28,
-   "SPCE": 0.21,
-   "SPY": 0.38,
+   "SPCE": 0.2,
+   "SPY": 0.37,
    "SMH": 0.23,
-   "IWM": 0.33
+   "IWM": 0.32
   },
-  "corr_factor_ia": 0.27,
+  "corr_factor_ia": 0.28,
   "beta_smh_1a": 0.24,
-  "beta_iwm_1a": 0.87
+  "beta_iwm_1a": 0.85
  },
  "DASH": {
   "stats": {
-   "ultimo": 173.53509521484375,
-   "ret_1a": -0.21227828955557027,
-   "vs_max52s": -0.26756805563104913,
-   "vol_1a": 0.4760799044314562,
+   "ultimo": 168.64010620117188,
+   "ret_1a": -0.2586922408499418,
+   "vs_max52s": -0.2882281204813877,
+   "vol_1a": 0.475346195083488,
    "caida_max_3a": -0.47966206010882084,
-   "beta_spy_1a": 1.2843952602598898
+   "beta_spy_1a": 1.28349108510626
   },
   "inicio_datos": "2020-12-09",
   "max_hist": 281.739990234375,
   "fecha_max": "2025-10-06",
-  "vs_max_hist": -0.3840594121179508,
+  "vs_max_hist": -0.4014335484966729,
   "min_52s": 146.60000610351562,
-  "ret_5d": 0.012515875096763995,
-  "ret_20d": 0.005534206592047841,
+  "ret_5d": -0.03102670244351924,
+  "ret_20d": -0.006713939134884717,
   "parecidos": {
-   "dd_hoy": -0.268,
+   "dd_hoy": -0.288,
    "20d": {
     "n_dias": 135,
     "anios": [
@@ -1912,15 +1912,15 @@
      2025,
      2026
     ],
-    "mediana": -0.002,
+    "mediana": -0.001,
     "p10": -0.156,
-    "p90": 0.203,
+    "p90": 0.215,
     "positivos": 0.5,
-    "caida_min_mediana": -0.08,
-    "P_caer_20": 0.14
+    "caida_min_mediana": -0.1,
+    "P_caer_20": 0.16
    },
    "60d": {
-    "n_dias": 113,
+    "n_dias": 103,
     "anios": [
      2021,
      2023,
@@ -1928,15 +1928,15 @@
      2025,
      2026
     ],
-    "mediana": -0.101,
-    "p10": -0.238,
-    "p90": 0.434,
-    "positivos": 0.39,
-    "caida_min_mediana": -0.16,
-    "P_caer_20": 0.44
+    "mediana": -0.1,
+    "p10": -0.232,
+    "p90": 0.408,
+    "positivos": 0.31,
+    "caida_min_mediana": -0.154,
+    "P_caer_20": 0.43
    },
    "120d": {
-    "n_dias": 85,
+    "n_dias": 68,
     "anios": [
      2021,
      2023,
@@ -1944,12 +1944,12 @@
      2025,
      2026
     ],
-    "mediana": -0.012,
-    "p10": -0.269,
-    "p90": 0.657,
-    "positivos": 0.47,
-    "caida_min_mediana": -0.188,
-    "P_caer_20": 0.49
+    "mediana": -0.09,
+    "p10": -0.538,
+    "p90": 0.65,
+    "positivos": 0.4,
+    "caida_min_mediana": -0.252,
+    "P_caer_20": 0.6
    }
   },
   "reportes": {
@@ -2034,10 +2034,10 @@
    "positivos": 0.62
   },
   "fund": {
-   "marketCap": 75607015424,
-   "trailingPE": 71.9585,
-   "forwardPE": 22.739103,
-   "priceToBook": 7.0544686,
+   "marketCap": 73475088384,
+   "trailingPE": 69.92946,
+   "forwardPE": 22.097918,
+   "priceToBook": 6.8555503,
    "returnOnEquity": 0.104770005,
    "returnOnAssets": 0.03421,
    "revenueGrowth": 0.34,
@@ -2052,7 +2052,7 @@
    "recommendationMean": 1.47619,
    "numberOfAnalystOpinions": 39,
    "sharesOutstanding": 411998576,
-   "heldPercentInstitutions": 0.92997,
+   "heldPercentInstitutions": 0.93005997,
    "shortPercentOfFloat": 0.0364,
    "fiftyTwoWeekHigh": 239.0,
    "fiftyTwoWeekLow": 143.3,
@@ -2076,7 +2076,7 @@
     }
    },
    "objetivos": {
-    "current": 173.42,
+    "current": 168.53,
     "high": 340.0,
     "low": 185.0,
     "mean": 248.71436,
@@ -2179,18 +2179,18 @@
   },
   "corr_1a": {
    "UBER": 0.56,
-   "HWM": 0.14,
-   "LLY": 0.1,
+   "HWM": 0.13,
+   "LLY": 0.09,
    "GOOG": 0.25,
-   "VRT": -0.0,
+   "VRT": 0.0,
    "NVDA": 0.18,
-   "AVGO": 0.14,
+   "AVGO": 0.15,
    "MSFT": 0.42,
-   "META": 0.33,
-   "GLD": 0.21,
+   "META": 0.32,
+   "GLD": 0.2,
    "SPCE": 0.15,
    "SPY": 0.42,
-   "SMH": 0.11,
+   "SMH": 0.12,
    "IWM": 0.37
   },
   "corr_factor_ia": 0.13,
