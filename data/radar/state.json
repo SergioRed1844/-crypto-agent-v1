@@ -479,10 +479,17 @@
   "ALSEA.MX|PULLBACK_TENDENCIA|2026-12-14": {
    "level": "VIGILANCIA",
    "utc": "2026-12-14T21:50:32+00:00"
+  },
+  "XRP|CAPITULACION|2026-12-14": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-15T00:48:02+00:00"
+  },
+  "ADA|CAPITULACION|2026-12-14": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-15T00:48:02+00:00"
   }
  },
  "runs": [
-  "2026-12-13T00:29:56+00:00",
   "2026-12-13T00:30:36+00:00",
   "2026-12-13T01:29:01+00:00",
   "2026-12-13T02:28:10+00:00",
@@ -541,9 +548,10 @@
   "2026-12-14T21:51:17+00:00",
   "2026-12-14T22:49:49+00:00",
   "2026-12-14T23:18:39+00:00",
-  "2026-12-14T23:49:02+00:00"
+  "2026-12-14T23:49:02+00:00",
+  "2026-12-15T00:48:02+00:00"
  ],
- "last_scan_utc": "2026-12-14T23:49:02+00:00",
+ "last_scan_utc": "2026-12-15T00:48:02+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -557,7 +565,7 @@
   },
   "ADA": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "ALSEA.MX": {
@@ -582,7 +590,7 @@
   },
   "AVAX": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "BBAJIOO.MX": {
@@ -592,7 +600,7 @@
   },
   "BCH": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "BIMBOA.MX": {
@@ -602,7 +610,7 @@
   },
   "BTC": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "CEMEXCPO.MX": {
@@ -617,17 +625,17 @@
   },
   "DOGE": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "DOT": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "ETH": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "FEMSAUBD.MX": {
@@ -687,7 +695,7 @@
   },
   "LINK": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "LIVEPOLC-1.MX": {
@@ -697,7 +705,7 @@
   },
   "LTC": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "META": {
@@ -712,7 +720,7 @@
   },
   "MXN=X": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "yahoo"
   },
   "NAFTRACISHRS.MX": {
@@ -752,7 +760,7 @@
   },
   "SOL": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "SPY": {
@@ -762,7 +770,7 @@
   },
   "TRX": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "TSLA": {
@@ -827,7 +835,7 @@
   },
   "XRP": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "binance"
   },
   "^MXX": {
@@ -842,7 +850,7 @@
   },
   "fear_greed": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "alternative.me"
   },
   "wiki_en_Recession": {
@@ -932,27 +940,44 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-14T22:49:38Z",
+   "last": "2026-12-14T23:48:44Z",
    "nota": "RISK_OFF"
   }
  },
  "skipped": [],
  "last_candidates": [
   {
-   "sym": "BTC",
+   "sym": "XRP",
    "cls": "crypto",
-   "sid": "ATENCION_MOMENTUM",
-   "date": "2026-12-12",
+   "sid": "CAPITULACION",
+   "date": "2026-12-14",
    "level": "VIGILANCIA",
    "why": [
-    "la ventaja no es creíble: cota baja 32% vs día cualquiera 39%",
+    "la ventaja no es creíble: cota baja 31% vs día cualquiera 36%",
     "neto esperado solo +0.0 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera -0.8 pp < 5 pp",
+    "ventaja vs día cualquiera -0.1 pp < 5 pp",
     "contexto v4.2 en RISK_OFF: confianza máxima Media (decides tú)"
    ],
-   "p": 0.38,
-   "base": 0.388,
-   "ret": 0.0048,
+   "p": 0.356,
+   "base": 0.357,
+   "ret": 0.0061,
+   "h": 7
+  },
+  {
+   "sym": "ADA",
+   "cls": "crypto",
+   "sid": "CAPITULACION",
+   "date": "2026-12-14",
+   "level": "VIGILANCIA",
+   "why": [
+    "la ventaja no es creíble: cota baja 33% vs día cualquiera 38%",
+    "neto esperado solo +0.0 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera -0.1 pp < 5 pp",
+    "contexto v4.2 en RISK_OFF: confianza máxima Media (decides tú)"
+   ],
+   "p": 0.378,
+   "base": 0.378,
+   "ret": 0.0072,
    "h": 7
   },
   {
@@ -962,12 +987,12 @@
    "date": "2026-12-14",
    "level": "VIGILANCIA",
    "why": [
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.3 pp < 5 pp"
+    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +3.4 pp < 5 pp"
    ],
-   "p": 0.243,
+   "p": 0.244,
    "base": 0.21,
-   "ret": 0.0014,
+   "ret": 0.0023,
    "h": 7
   },
   {
@@ -977,12 +1002,12 @@
    "date": "2026-12-11",
    "level": "VIGILANCIA",
    "why": [
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
+    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
     "ventaja vs día cualquiera +3.5 pp < 5 pp"
    ],
    "p": 0.277,
    "base": 0.242,
-   "ret": 0.0018,
+   "ret": 0.0027,
    "h": 7
   },
   {
@@ -992,11 +1017,11 @@
    "date": "2026-12-14",
    "level": "VIGILANCIA",
    "why": [
-    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)"
+    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
    ],
-   "p": 0.307,
+   "p": 0.308,
    "base": 0.253,
-   "ret": 0.0014,
+   "ret": 0.0031,
    "h": 7
   },
   {
@@ -1006,11 +1031,11 @@
    "date": "2026-12-14",
    "level": "VIGILANCIA",
    "why": [
-    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)"
+    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
    ],
-   "p": 0.359,
+   "p": 0.36,
    "base": 0.3,
-   "ret": 0.0005,
+   "ret": 0.0023,
    "h": 7
   }
  ],
