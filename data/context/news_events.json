@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-15T05:43:40Z",
+ "updated_utc": "2026-12-15T05:48:13Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -13300,6 +13300,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-13T03:00:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "cybercrime",
+   "country": "US",
+   "crypto_stance": "neutral",
+   "prior_tier": 3,
+   "title_es": "El FBI desmantela una red de ransomware de 400 millones de dólares",
+   "source_url": "https://www.fox13now.com/science-and-tech/data-privacy-and-cybersecurity/fbi-shuts-down-400-million-akira-ransomware-operation",
+   "source_title": "fox13now.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-fbi-shuts-down-400-million-ransomware-operation-2026-12-15",
+   "date": "2026-12-15",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "04:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-15T04:30:00Z"
   }
  ]
 }
