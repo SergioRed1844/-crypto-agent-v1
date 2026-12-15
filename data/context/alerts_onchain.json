@@ -1,21 +1,6 @@
 {
- "updated_utc": "2026-12-15T07:42:24Z",
+ "updated_utc": "2026-12-15T08:42:33Z",
  "alerts": [
-  {
-   "id": "SATOSHI_ERA-b078e0cd5f52df6ed233cfdaeda03d8a88ff5744a83511b534155ef306554fbd",
-   "type": "SATOSHI_ERA",
-   "severity": "alta",
-   "txid": "b078e0cd5f52df6ed233cfdaeda03d8a88ff5744a83511b534155ef306554fbd",
-   "block_height": 978973,
-   "block_time_utc": "2026-12-06T05:02:06Z",
-   "detected_utc": "2026-12-06T05:32:21Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 31040,
-   "n_inputs": 1,
-   "detail_es": "Se gastaron 50.00 BTC P2PK de coinbase de 2009-2010 (bloque 31040); puede ser otro minero temprano, no Satoshi: bloquea compras, no vende.",
-   "url": "https://mempool.space/tx/b078e0cd5f52df6ed233cfdaeda03d8a88ff5744a83511b534155ef306554fbd",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "SATOSHI_ERA-13ef248fa30df41602f0c3390d7cc2e2dec5d9168c3337cb548a28be1a02382a",
    "type": "SATOSHI_ERA",
@@ -3061,6 +3046,23 @@
    "n_inputs": 1,
    "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
    "url": "https://mempool.space/tx/81dc32f12f28d9c56ae25768c4214fdaed88d8c9554a6d79e02a7ce870f0645b",
+   "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
+   "block_height": 980249,
+   "block_time_utc": "2026-12-15T07:41:57Z",
+   "detected_utc": "2026-12-15T08:41:07Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.79,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
    "action": "CAUTION"
   }
  ]
