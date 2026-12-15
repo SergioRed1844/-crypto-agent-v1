@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-15T20:30:57Z",
+ "generated_utc": "2026-12-15T21:30:03Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.137,
- "event_risk": 0.108,
+ "bias": -0.136,
+ "event_risk": 0.113,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.165,
-   "riesgo": 0.039,
+   "riesgo": 0.04,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.115,
-   "riesgo": 0.028,
+   "riesgo": 0.03,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.165,
-   "riesgo": 0.025,
+   "riesgo": 0.026,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.115,
-   "riesgo": 0.021,
+   "riesgo": 0.022,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -87,7 +87,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.143,
+   "aporte": -0.142,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Bitcoin cae con fuerza mientras las acciones de EE.UU. oscilan tras movimientos de Nvidia",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.096,
+   "aporte": -0.095,
    "fuente": "noticia"
   },
   {
@@ -243,6 +243,6 @@
    "fear_greed": 5
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.93
+  "stablecoins_30d_pct": -1.94
  }
 }
