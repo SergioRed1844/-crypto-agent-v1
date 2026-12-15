@@ -490,7 +490,6 @@
   }
  },
  "runs": [
-  "2026-12-13T00:30:36+00:00",
   "2026-12-13T01:29:01+00:00",
   "2026-12-13T02:28:10+00:00",
   "2026-12-13T02:28:48+00:00",
@@ -549,13 +548,14 @@
   "2026-12-14T22:49:49+00:00",
   "2026-12-14T23:18:39+00:00",
   "2026-12-14T23:49:02+00:00",
-  "2026-12-15T00:48:02+00:00"
+  "2026-12-15T00:48:02+00:00",
+  "2026-12-15T01:47:09+00:00"
  ],
- "last_scan_utc": "2026-12-15T00:48:02+00:00",
+ "last_scan_utc": "2026-12-15T01:47:09+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -580,7 +580,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -620,7 +620,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -655,7 +655,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -665,7 +665,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -675,12 +675,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -710,12 +710,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -730,7 +730,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -750,12 +750,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "SOL": {
@@ -765,7 +765,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "TRX": {
@@ -775,7 +775,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -785,52 +785,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-11",
    "nota": "yahoo"
   },
   "XRP": {
@@ -940,7 +940,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-14T23:48:44Z",
+   "last": "2026-12-15T00:47:51Z",
    "nota": "RISK_OFF"
   }
  },
@@ -960,7 +960,7 @@
    ],
    "p": 0.356,
    "base": 0.357,
-   "ret": 0.0061,
+   "ret": 0.0062,
    "h": 7
   },
   {
@@ -978,21 +978,6 @@
    "p": 0.378,
    "base": 0.378,
    "ret": 0.0072,
-   "h": 7
-  },
-  {
-   "sym": "XLV",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-14",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.4 pp < 5 pp"
-   ],
-   "p": 0.244,
-   "base": 0.21,
-   "ret": 0.0023,
    "h": 7
   },
   {
