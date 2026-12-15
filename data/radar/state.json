@@ -487,10 +487,17 @@
   "ADA|CAPITULACION|2026-12-14": {
    "level": "VIGILANCIA",
    "utc": "2026-12-15T00:48:02+00:00"
+  },
+  "XLP|PULLBACK_TENDENCIA|2026-12-15": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-15T21:30:13+00:00"
+  },
+  "WMT|PULLBACK_TENDENCIA|2026-12-15": {
+   "level": "VIGILANCIA",
+   "utc": "2026-12-15T21:30:13+00:00"
   }
  },
  "runs": [
-  "2026-12-13T22:11:02+00:00",
   "2026-12-13T22:11:37+00:00",
   "2026-12-13T23:10:04+00:00",
   "2026-12-14T00:09:11+00:00",
@@ -549,9 +556,10 @@
   "2026-12-15T17:34:22+00:00",
   "2026-12-15T18:33:09+00:00",
   "2026-12-15T19:32:01+00:00",
-  "2026-12-15T20:31:09+00:00"
+  "2026-12-15T20:31:09+00:00",
+  "2026-12-15T21:30:13+00:00"
  ],
- "last_scan_utc": "2026-12-15T20:31:09+00:00",
+ "last_scan_utc": "2026-12-15T21:30:13+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -940,7 +948,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-15T19:31:50Z",
+   "last": "2026-12-15T20:30:57Z",
    "nota": "RISK_OFF"
   }
  },
@@ -996,18 +1004,34 @@
    "h": 7
   },
   {
-   "sym": "XLY",
+   "sym": "XLP",
    "cls": "us",
    "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-11",
+   "date": "2026-12-15",
+   "level": "VIGILANCIA",
+   "why": [
+    "la ventaja no es creíble: cota baja 17% vs día cualquiera 17%",
+    "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
+    "ventaja vs día cualquiera +2.4 pp < 5 pp"
+   ],
+   "p": 0.191,
+   "base": 0.168,
+   "ret": 0.002,
+   "h": 7
+  },
+  {
+   "sym": "WMT",
+   "cls": "us",
+   "sid": "PULLBACK_TENDENCIA",
+   "date": "2026-12-15",
    "level": "VIGILANCIA",
    "why": [
     "neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.5 pp < 5 pp"
+    "ventaja vs día cualquiera +3.6 pp < 5 pp"
    ],
-   "p": 0.276,
-   "base": 0.242,
-   "ret": 0.0026,
+   "p": 0.31,
+   "base": 0.274,
+   "ret": 0.0028,
    "h": 7
   },
   {
