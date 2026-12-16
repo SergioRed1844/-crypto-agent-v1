@@ -1,26 +1,26 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-16T16:13:54Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-16T17:13:00Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: RISK_OFF** · sesgo -0.29 · riesgo de evento 0.23 · tamaño ×0.0 · VETO a compras
+**Estado: RISK_OFF** · sesgo -0.29 · riesgo de evento 0.24 · tamaño ×0.0 · VETO a compras
 
 - Alerta on-chain alta: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.5 años.
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Decisión de política monetaria del BCE (con proyecciones del staff) | 2026-12-17T13:15:00Z | Política monetaria | 0.164 | 0.088 |
-| Decisión del MPC del Banco de Inglaterra | 2026-12-17T12:00:00Z | Política monetaria | 0.114 | 0.064 |
-| Reunión de política monetaria del BoJ (17-18 dic) | 2026-12-18T12:00:00Z | Política monetaria | 0.164 | 0.056 |
-| Anuncio de política monetaria de Banxico (tasa objetivo 6.50% tras sep-2026) | 2026-12-17T19:00:00Z | Política monetaria | 0.114 | 0.048 |
+| Decisión de política monetaria del BCE (con proyecciones del staff) | 2026-12-17T13:15:00Z | Política monetaria | 0.164 | 0.091 |
+| Decisión del MPC del Banco de Inglaterra | 2026-12-17T12:00:00Z | Política monetaria | 0.114 | 0.067 |
+| Reunión de política monetaria del BoJ (17-18 dic) | 2026-12-18T12:00:00Z | Política monetaria | 0.164 | 0.058 |
+| Anuncio de política monetaria de Banxico (tasa objetivo 6.50% tras sep-2026) | 2026-12-17T19:00:00Z | Política monetaria | 0.114 | 0.05 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.259 |
-| Precios al productor subyacentes en EE. UU. suben por choque energético | 2026-12-16 | anti | -0.201 |
+| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.258 |
+| Precios al productor subyacentes en EE. UU. suben por choque energético | 2026-12-16 | anti | -0.197 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.183 |
-| Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.180 |
-| Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en e | 2026-12-16 | anti | -0.137 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.135 |
+| Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.179 |
+| Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en e | 2026-12-16 | anti | -0.136 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.134 |
 | GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de  | 2026-12-09 | anti | -0.132 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.128 |
 
@@ -31,15 +31,15 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-16T16:13:54Z",
+ "inicio": "2026-12-16T17:13:00Z",
  "onchain": {
   "scanned": [
-   980429,
-   980431
+   980432,
+   980439
   ],
-  "calls": 111,
+  "calls": 211,
   "stopped": null,
-  "nuevas": 0
+  "nuevas": 1
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",

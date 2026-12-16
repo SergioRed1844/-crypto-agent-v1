@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-16T16:13:54Z",
+ "generated_utc": "2026-12-16T17:13:00Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.289,
- "event_risk": 0.233,
+ "bias": -0.287,
+ "event_risk": 0.242,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 61,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.088,
+   "riesgo": 0.091,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.064,
+   "riesgo": 0.067,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.056,
+   "riesgo": 0.058,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.048,
+   "riesgo": 0.05,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.259,
+   "aporte": 0.258,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.201,
+   "aporte": -0.197,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.18,
+   "aporte": -0.179,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en enero",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.137,
+   "aporte": -0.136,
    "fuente": "noticia"
   },
   {
@@ -123,7 +123,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.135,
+   "aporte": -0.134,
    "fuente": "noticia"
   },
   {
@@ -194,6 +194,21 @@
    "detail_es": "Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 83582).",
    "url": "https://mempool.space/tx/a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
    "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "EARLY_MINER-0effe899d78c676c81bb424ea6f72e9a4a5bcb97184b2af239f9ddc152e45148",
+   "type": "EARLY_MINER",
+   "severity": "alta",
+   "txid": "0effe899d78c676c81bb424ea6f72e9a4a5bcb97184b2af239f9ddc152e45148",
+   "block_height": 980437,
+   "block_time_utc": "2026-12-16T16:56:40Z",
+   "detected_utc": "2026-12-16T17:14:03Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 96514,
+   "n_inputs": 1,
+   "detail_es": "Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 96514).",
+   "url": "https://mempool.space/tx/0effe899d78c676c81bb424ea6f72e9a4a5bcb97184b2af239f9ddc152e45148",
+   "action": "RISK_OFF_BLOCK"
   }
  ],
  "cause": "onchain",
@@ -207,6 +222,6 @@
    "fear_greed": 6
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.98
+  "stablecoins_30d_pct": -1.99
  }
 }
