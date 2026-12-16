@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-16T18:12:20Z",
+ "generated_utc": "2026-12-16T19:11:25Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.285,
- "event_risk": 0.251,
+ "bias": -0.283,
+ "event_risk": 0.26,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 61,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.095,
+   "riesgo": 0.099,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.07,
+   "riesgo": 0.073,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.061,
+   "riesgo": 0.063,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.052,
+   "riesgo": 0.054,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.257,
+   "aporte": 0.256,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.193,
+   "aporte": -0.189,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en enero",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.135,
+   "aporte": -0.134,
    "fuente": "noticia"
   },
   {
@@ -123,7 +123,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.134,
+   "aporte": -0.133,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.131,
+   "aporte": -0.13,
    "fuente": "noticia"
   },
   {
@@ -141,7 +141,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.128,
+   "aporte": 0.127,
    "fuente": "noticia"
   }
  ],
