@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-16T13:17:13+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-15
+Última corrida: **2026-12-16T14:16:03+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-16
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -13,7 +13,8 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | VIGILANCIA | ADA | Capitulación con miedo extremo | 2026-12-14 | 7 d | 38% | 38% | +0.7% |
 | VIGILANCIA | DOGE | Capitulación con miedo extremo | 2026-12-15 | 7 d | 36% | 36% | +0.7% |
 | VIGILANCIA | XLV | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 24% | 21% | +0.2% |
-| VIGILANCIA | XLY | Retroceso dentro de tendencia alcista | 2026-12-11 | 7 d | 28% | 24% | +0.3% |
+| VIGILANCIA | XLP | Retroceso dentro de tendencia alcista | 2026-12-15 | 7 d | 19% | 17% | +0.2% |
+| VIGILANCIA | WMT | Retroceso dentro de tendencia alcista | 2026-12-15 | 7 d | 31% | 27% | +0.3% |
 | VIGILANCIA | PINFRA.MX | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 31% | 25% | +0.3% |
 | VIGILANCIA | ALSEA.MX | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 36% | 30% | +0.2% |
 
@@ -37,7 +38,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Atención + momentum semanal (cripto) | crypto | 7 d | 44 | 39% | 41% | 40% | 61% | +0.1% |
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 41% | 40% | 74% | -0.1% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 73% | -0.0% |
-| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 62% | +0.1% |
+| Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 62% | +0.2% |
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 39% | 71% | +0.2% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.1% |
 | Capitulación con miedo extremo | crypto | 7 d | 28 | 39% | 40% | 39% | 85% | +0.0% |
@@ -57,7 +58,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Reversión tras choque político/comercial | crypto | 90 d | 4 | 33% | 44% | 44% | 96% | +0.0% |
 | Reversión tras choque político/comercial | us | 7 d | 10 | 28% | 29% | 29% | 89% | -0.2% |
 | Reversión tras choque político/comercial | us | 30 d | 8 | 50% | 36% | 38% | 89% | +0.3% |
-| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 90% | +0.2% |
+| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 89% | +0.2% |
 | Miedo de hogares (FEARS) alto | bmv | 7 d | 3 | 38% | 16% | 16% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 30 d | 3 | 38% | 26% | 26% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 90 d | 3 | 62% | 34% | 35% | 98% | +0.1% |
@@ -87,66 +88,66 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 
 | Serie | OK | Último | Nota |
 |---|---|---|---|
-| AAPL | sí | 2026-12-14 | caché yahoo |
-| AC.MX | sí | 2026-12-15 | caché yahoo |
-| ADA | sí | 2026-12-16 | caché binance |
-| ALSEA.MX | sí | 2026-12-15 | caché yahoo |
-| AMXB.MX | sí | 2026-12-15 | caché yahoo |
-| AMZN | sí | 2026-12-14 | caché yahoo |
-| ASURB.MX | sí | 2026-12-15 | caché yahoo |
-| AVAX | sí | 2026-12-16 | caché binance |
-| BBAJIOO.MX | sí | 2026-12-15 | caché yahoo |
-| BCH | sí | 2026-12-16 | caché binance |
-| BIMBOA.MX | sí | 2026-12-15 | caché yahoo |
-| BTC | sí | 2026-12-16 | caché binance |
-| CEMEXCPO.MX | sí | 2026-12-15 | caché yahoo |
-| DIA | sí | 2026-12-14 | caché yahoo |
-| DOGE | sí | 2026-12-16 | caché binance |
-| DOT | sí | 2026-12-16 | caché binance |
-| ETH | sí | 2026-12-16 | caché binance |
-| FEMSAUBD.MX | sí | 2026-12-15 | caché yahoo |
-| GAPB.MX | sí | 2026-12-15 | caché yahoo |
-| GFNORTEO.MX | sí | 2026-12-15 | caché yahoo |
-| GLD | sí | 2026-12-14 | caché yahoo |
-| GMEXICOB.MX | sí | 2026-12-15 | caché yahoo |
-| GOOGL | sí | 2026-12-14 | caché yahoo |
-| GRUMAB.MX | sí | 2026-12-15 | caché yahoo |
-| IWM | sí | 2026-12-14 | caché yahoo |
-| JPM | sí | 2026-12-14 | caché yahoo |
-| KIMBERA.MX | sí | 2026-12-15 | caché yahoo |
-| KOFUBL.MX | sí | 2026-12-15 | caché yahoo |
-| LINK | sí | 2026-12-16 | caché binance |
-| LIVEPOLC-1.MX | sí | 2026-12-15 | caché yahoo |
-| LTC | sí | 2026-12-16 | caché binance |
-| META | sí | 2026-12-14 | caché yahoo |
-| MSFT | sí | 2026-12-14 | caché yahoo |
-| MXN=X | sí | 2026-12-16 | caché yahoo |
-| NAFTRACISHRS.MX | sí | 2026-12-15 | caché yahoo |
-| NVDA | sí | 2026-12-14 | caché yahoo |
-| OMAB.MX | sí | 2026-12-15 | caché yahoo |
-| ORBIA.MX | sí | 2026-12-15 | caché yahoo |
-| PINFRA.MX | sí | 2026-12-15 | caché yahoo |
-| QQQ | sí | 2026-12-14 | caché yahoo |
-| SMH | sí | 2026-12-14 | caché yahoo |
-| SOL | sí | 2026-12-16 | caché binance |
-| SPY | sí | 2026-12-14 | caché yahoo |
-| TRX | sí | 2026-12-16 | caché binance |
-| TSLA | sí | 2026-12-14 | caché yahoo |
-| WALMEX.MX | sí | 2026-12-15 | caché yahoo |
-| WMT | sí | 2026-12-14 | caché yahoo |
-| XLE | sí | 2026-12-14 | caché yahoo |
-| XLF | sí | 2026-12-14 | caché yahoo |
-| XLI | sí | 2026-12-14 | caché yahoo |
-| XLK | sí | 2026-12-14 | caché yahoo |
-| XLP | sí | 2026-12-14 | caché yahoo |
-| XLU | sí | 2026-12-14 | caché yahoo |
-| XLV | sí | 2026-12-14 | caché yahoo |
-| XLY | sí | 2026-12-14 | caché yahoo |
-| XOM | sí | 2026-12-14 | caché yahoo |
-| XRP | sí | 2026-12-16 | caché binance |
-| ^MXX | sí | 2026-12-14 | caché yahoo |
-| ^VIX | sí | 2026-12-16 | caché yahoo |
-| contexto_v42 | sí | 2026-12-16T12:17:17Z | RISK_OFF |
+| AAPL | sí | 2026-12-15 | yahoo |
+| AC.MX | sí | 2026-12-15 | yahoo |
+| ADA | sí | 2026-12-16 | binance |
+| ALSEA.MX | sí | 2026-12-15 | yahoo |
+| AMXB.MX | sí | 2026-12-15 | yahoo |
+| AMZN | sí | 2026-12-15 | yahoo |
+| ASURB.MX | sí | 2026-12-15 | yahoo |
+| AVAX | sí | 2026-12-16 | binance |
+| BBAJIOO.MX | sí | 2026-12-15 | yahoo |
+| BCH | sí | 2026-12-16 | binance |
+| BIMBOA.MX | sí | 2026-12-15 | yahoo |
+| BTC | sí | 2026-12-16 | binance |
+| CEMEXCPO.MX | sí | 2026-12-15 | yahoo |
+| DIA | sí | 2026-12-15 | yahoo |
+| DOGE | sí | 2026-12-16 | binance |
+| DOT | sí | 2026-12-16 | binance |
+| ETH | sí | 2026-12-16 | binance |
+| FEMSAUBD.MX | sí | 2026-12-15 | yahoo |
+| GAPB.MX | sí | 2026-12-15 | yahoo |
+| GFNORTEO.MX | sí | 2026-12-15 | yahoo |
+| GLD | sí | 2026-12-15 | yahoo |
+| GMEXICOB.MX | sí | 2026-12-15 | yahoo |
+| GOOGL | sí | 2026-12-15 | yahoo |
+| GRUMAB.MX | sí | 2026-12-15 | yahoo |
+| IWM | sí | 2026-12-15 | yahoo |
+| JPM | sí | 2026-12-15 | yahoo |
+| KIMBERA.MX | sí | 2026-12-15 | yahoo |
+| KOFUBL.MX | sí | 2026-12-15 | yahoo |
+| LINK | sí | 2026-12-16 | binance |
+| LIVEPOLC-1.MX | sí | 2026-12-15 | yahoo |
+| LTC | sí | 2026-12-16 | binance |
+| META | sí | 2026-12-15 | yahoo |
+| MSFT | sí | 2026-12-15 | yahoo |
+| MXN=X | sí | 2026-12-16 | yahoo |
+| NAFTRACISHRS.MX | sí | 2026-12-15 | yahoo |
+| NVDA | sí | 2026-12-15 | yahoo |
+| OMAB.MX | sí | 2026-12-15 | yahoo |
+| ORBIA.MX | sí | 2026-12-15 | yahoo |
+| PINFRA.MX | sí | 2026-12-15 | yahoo |
+| QQQ | sí | 2026-12-15 | yahoo |
+| SMH | sí | 2026-12-15 | yahoo |
+| SOL | sí | 2026-12-16 | binance |
+| SPY | sí | 2026-12-15 | yahoo |
+| TRX | sí | 2026-12-16 | binance |
+| TSLA | sí | 2026-12-15 | yahoo |
+| WALMEX.MX | sí | 2026-12-15 | yahoo |
+| WMT | sí | 2026-12-15 | yahoo |
+| XLE | sí | 2026-12-15 | yahoo |
+| XLF | sí | 2026-12-15 | yahoo |
+| XLI | sí | 2026-12-15 | yahoo |
+| XLK | sí | 2026-12-15 | yahoo |
+| XLP | sí | 2026-12-15 | yahoo |
+| XLU | sí | 2026-12-15 | yahoo |
+| XLV | sí | 2026-12-15 | yahoo |
+| XLY | sí | 2026-12-15 | yahoo |
+| XOM | sí | 2026-12-15 | yahoo |
+| XRP | sí | 2026-12-16 | binance |
+| ^MXX | sí | 2026-12-15 | yahoo |
+| ^VIX | sí | 2026-12-16 | yahoo |
+| contexto_v42 | sí | 2026-12-16T13:20:29Z | RISK_OFF |
 | fear_greed | sí | 2026-12-16 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-15 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-15 | wikimedia |
