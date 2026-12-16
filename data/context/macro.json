@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-15T23:32:07Z",
+ "generated_utc": "2026-12-16T00:33:32Z",
  "fear_greed": {
-  "value": 5,
+  "value": 6,
   "label": "Extreme Fear",
-  "avg_7d": 5.7,
-  "avg_30d": 9.6
+  "avg_7d": 5.9,
+  "avg_30d": 9.5
  },
  "stablecoins": {
-  "total_usd": 280716939441,
-  "chg_7d_pct": 0.47,
-  "chg_30d_pct": -1.93
+  "total_usd": 280688207099,
+  "chg_7d_pct": 0.46,
+  "chg_30d_pct": -1.94
  },
  "fred": {
   "status": "sin FRED_API_KEY"
@@ -18,19 +18,19 @@
   "fr-presidential-r1-2027": {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "outcomes": {
-    "Yes": 0.3415,
-    "No": 0.6585
+    "Yes": 0.3375,
+    "No": 0.6625
    },
-   "volume": 12451266.885714,
+   "volume": 12452689.575499,
    "slug": "next-french-presidential-election"
   },
   "fr-presidential-r2-2027": {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "outcomes": {
-    "Yes": 0.3415,
-    "No": 0.6585
+    "Yes": 0.3375,
+    "No": 0.6625
    },
-   "volume": 12451266.885714,
+   "volume": 12452689.575499,
    "slug": "next-french-presidential-election"
   },
   "us-primaries-2028": {
