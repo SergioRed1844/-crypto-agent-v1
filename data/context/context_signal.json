@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-16T08:20:40Z",
+ "generated_utc": "2026-12-16T09:19:44Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.225,
- "event_risk": 0.172,
+ "bias": -0.299,
+ "event_risk": 0.179,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 58,
+ "confidence": 61,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 700 BTC con ≥5 años (700 con ≥10); el input más viejo tenía 13.6 años."
  ],
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.063,
+   "riesgo": 0.066,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.046,
+   "riesgo": 0.048,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.04,
+   "riesgo": 0.042,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.035,
+   "riesgo": 0.036,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -78,7 +78,16 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.267,
+   "aporte": 0.266,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-underlying-u-s-producer-prices-rise-as-energy-shoc-2026-12-16",
+   "date": "2026-12-16",
+   "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.232,
    "fuente": "noticia"
   },
   {
@@ -96,7 +105,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.184,
+   "aporte": -0.183,
    "fuente": "noticia"
   },
   {
@@ -105,7 +114,7 @@
    "title_es": "Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en enero",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.146,
+   "aporte": -0.145,
    "fuente": "noticia"
   },
   {
@@ -114,7 +123,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.138,
+   "aporte": -0.137,
    "fuente": "noticia"
   },
   {
@@ -132,16 +141,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.132,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-bitcoin-price-below-45k-binance-loss-inflows-hit-1-2026-12-16",
-   "date": "2026-12-16",
-   "title_es": "Bitcoin cae bajo 45.000 dólares con transferencias en pérdidas a Binance de 14.600 BTC",
-   "category": "ONCHAIN_WHALE",
-   "stance": "anti",
-   "aporte": -0.12,
+   "aporte": 0.131,
    "fuente": "noticia"
   }
  ],
@@ -162,23 +162,6 @@
    "detail_es": "Ballena dormida movió 700 BTC con ≥5 años (700 con ≥10); el input más viejo tenía 13.6 años.",
    "url": "https://mempool.space/tx/8af33a78f24d41daeb8731f91e8c21f2adc8ffbb443cc0ade7dba149c3f485f0",
    "action": "RISK_OFF_BLOCK"
-  },
-  {
-   "id": "DORMANT_WHALE-cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
-   "block_height": 980249,
-   "block_time_utc": "2026-12-15T07:41:57Z",
-   "detected_utc": "2026-12-15T08:41:07Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.79,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
-   "action": "CAUTION"
   },
   {
    "id": "DORMANT_WHALE-55f7d3cbc083708a209909dd85331236a1b2378b8fd77d64f30e22d7494346b9",

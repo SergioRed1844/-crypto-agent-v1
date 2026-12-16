@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T08:20:40Z",
+ "updated_utc": "2026-12-16T09:19:44Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14172,6 +14172,27 @@
    "confidence": 0.85,
    "origin": "gemini/GDELT",
    "id": "news-trump-defends-putin-relationship-urges-zelensky-to-2026-12-16",
+   "date": "2026-12-16",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "05:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-16T05:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "PPI",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
+   "source_url": "https://www.spokesman.com/stories/2026/dec/15/underlying-us-producer-prices-rise-as-energy-shock/",
+   "source_title": "spokesman.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-underlying-u-s-producer-prices-rise-as-energy-shoc-2026-12-16",
    "date": "2026-12-16",
    "status": "happened",
    "scheduled": false,
