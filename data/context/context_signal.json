@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-16T07:21:32Z",
+ "generated_utc": "2026-12-16T08:20:40Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.226,
- "event_risk": 0.166,
+ "bias": -0.225,
+ "event_risk": 0.172,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 59,
+ "confidence": 58,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 700 BTC con ≥5 años (700 con ≥10); el input más viejo tenía 13.6 años."
  ],
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.061,
+   "riesgo": 0.063,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.044,
+   "riesgo": 0.046,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.039,
+   "riesgo": 0.04,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.033,
+   "riesgo": 0.035,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.269,
+   "aporte": 0.267,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.188,
+   "aporte": 0.187,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en enero",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.148,
+   "aporte": -0.146,
    "fuente": "noticia"
   },
   {
@@ -123,7 +123,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.137,
+   "aporte": -0.136,
    "fuente": "noticia"
   },
   {
@@ -141,7 +141,7 @@
    "title_es": "Bitcoin cae bajo 45.000 dólares con transferencias en pérdidas a Binance de 14.600 BTC",
    "category": "ONCHAIN_WHALE",
    "stance": "anti",
-   "aporte": -0.122,
+   "aporte": -0.12,
    "fuente": "noticia"
   }
  ],
@@ -164,57 +164,6 @@
    "action": "RISK_OFF_BLOCK"
   },
   {
-   "id": "DORMANT_WHALE-f059b9671179a6df51268fcd8b3237b661e4d3b3a780d9a5f5dde7c5bef24903",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "f059b9671179a6df51268fcd8b3237b661e4d3b3a780d9a5f5dde7c5bef24903",
-   "block_height": 980246,
-   "block_time_utc": "2026-12-15T07:16:31Z",
-   "detected_utc": "2026-12-15T07:42:01Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.79,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/f059b9671179a6df51268fcd8b3237b661e4d3b3a780d9a5f5dde7c5bef24903",
-   "action": "CAUTION"
-  },
-  {
-   "id": "DORMANT_WHALE-65c47c680b92e6d6201838e2286761738aa7f61cba056eebadc4cb387903fdbf",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "65c47c680b92e6d6201838e2286761738aa7f61cba056eebadc4cb387903fdbf",
-   "block_height": 980247,
-   "block_time_utc": "2026-12-15T07:20:20Z",
-   "detected_utc": "2026-12-15T07:42:15Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.79,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/65c47c680b92e6d6201838e2286761738aa7f61cba056eebadc4cb387903fdbf",
-   "action": "CAUTION"
-  },
-  {
-   "id": "DORMANT_WHALE-81dc32f12f28d9c56ae25768c4214fdaed88d8c9554a6d79e02a7ce870f0645b",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "81dc32f12f28d9c56ae25768c4214fdaed88d8c9554a6d79e02a7ce870f0645b",
-   "block_height": 980248,
-   "block_time_utc": "2026-12-15T07:30:52Z",
-   "detected_utc": "2026-12-15T07:42:20Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.79,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/81dc32f12f28d9c56ae25768c4214fdaed88d8c9554a6d79e02a7ce870f0645b",
-   "action": "CAUTION"
-  },
-  {
    "id": "DORMANT_WHALE-cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
    "type": "DORMANT_WHALE",
    "severity": "media",
@@ -230,6 +179,55 @@
    "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
    "url": "https://mempool.space/tx/cfcbee21f4e3fc319c18aef46444d1449ae0bf20b5988cb9c87025c423baf6a8",
    "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-55f7d3cbc083708a209909dd85331236a1b2378b8fd77d64f30e22d7494346b9",
+   "type": "DORMANT_WHALE",
+   "severity": "alta",
+   "txid": "55f7d3cbc083708a209909dd85331236a1b2378b8fd77d64f30e22d7494346b9",
+   "block_height": 980280,
+   "block_time_utc": "2026-12-15T13:44:28Z",
+   "detected_utc": "2026-12-15T14:36:24Z",
+   "btc_moved": 500.0,
+   "max_age_years": 15.51,
+   "btc_aged_5y": 500.0,
+   "btc_aged_10y": 500.0,
+   "n_inputs": 2,
+   "detail_es": "Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.5 años.",
+   "url": "https://mempool.space/tx/55f7d3cbc083708a209909dd85331236a1b2378b8fd77d64f30e22d7494346b9",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "DORMANT_WHALE-b74299bd206cc13dac713b078dccb201aad23255bab53c68eda1192f83e0dfd1",
+   "type": "DORMANT_WHALE",
+   "severity": "alta",
+   "txid": "b74299bd206cc13dac713b078dccb201aad23255bab53c68eda1192f83e0dfd1",
+   "block_height": 980282,
+   "block_time_utc": "2026-12-15T14:12:47Z",
+   "detected_utc": "2026-12-15T14:37:07Z",
+   "btc_moved": 500.0,
+   "max_age_years": 15.51,
+   "btc_aged_5y": 500.0,
+   "btc_aged_10y": 500.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.5 años.",
+   "url": "https://mempool.space/tx/b74299bd206cc13dac713b078dccb201aad23255bab53c68eda1192f83e0dfd1",
+   "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "EARLY_MINER-a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
+   "type": "EARLY_MINER",
+   "severity": "alta",
+   "txid": "a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
+   "block_height": 980353,
+   "block_time_utc": "2026-12-16T02:25:20Z",
+   "detected_utc": "2026-12-16T02:26:51Z",
+   "btc_moved": 50.0,
+   "oldest_input_height": 83582,
+   "n_inputs": 1,
+   "detail_es": "Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 83582).",
+   "url": "https://mempool.space/tx/a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
+   "action": "RISK_OFF_BLOCK"
   }
  ],
  "cause": "onchain",
