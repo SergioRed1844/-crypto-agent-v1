@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-16T13:16:22Z",
+ "generated_utc": "2026-12-16T13:20:29Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.291,
- "event_risk": 0.208,
+ "event_risk": 0.209,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 61,
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.042,
+   "riesgo": 0.043,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -114,7 +114,7 @@
    "title_es": "Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en enero",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.141,
+   "aporte": -0.14,
    "fuente": "noticia"
   },
   {
