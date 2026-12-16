@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T22:09:03Z",
+ "updated_utc": "2026-12-16T22:45:15Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14201,6 +14201,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-16T05:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
+   "source_url": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+   "source_title": "kitco.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
+   "date": "2026-12-16",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-16T21:15:00Z"
   }
  ]
 }
