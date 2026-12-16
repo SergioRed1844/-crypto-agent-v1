@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-16T05:57:54Z",
+ "generated_utc": "2026-12-16T06:22:29Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.228,
- "event_risk": 0.157,
+ "bias": -0.227,
+ "event_risk": 0.159,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 59,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.057,
+   "riesgo": 0.058,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.042,
+   "riesgo": 0.043,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.031,
+   "riesgo": 0.032,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
