@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-16T08:20:55+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-15
+Última corrida: **2026-12-16T09:20:39+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-15
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -88,51 +88,51 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Serie | OK | Último | Nota |
 |---|---|---|---|
 | AAPL | sí | 2026-12-14 | caché yahoo |
-| AC.MX | sí | 2026-12-14 | caché yahoo |
+| AC.MX | sí | 2026-12-15 | caché yahoo |
 | ADA | sí | 2026-12-16 | caché binance |
-| ALSEA.MX | sí | 2026-12-14 | caché yahoo |
-| AMXB.MX | sí | 2026-12-14 | caché yahoo |
+| ALSEA.MX | sí | 2026-12-15 | caché yahoo |
+| AMXB.MX | sí | 2026-12-15 | caché yahoo |
 | AMZN | sí | 2026-12-14 | caché yahoo |
-| ASURB.MX | sí | 2026-12-14 | caché yahoo |
+| ASURB.MX | sí | 2026-12-15 | caché yahoo |
 | AVAX | sí | 2026-12-16 | caché binance |
-| BBAJIOO.MX | sí | 2026-12-14 | caché yahoo |
+| BBAJIOO.MX | sí | 2026-12-15 | caché yahoo |
 | BCH | sí | 2026-12-16 | caché binance |
-| BIMBOA.MX | sí | 2026-12-14 | caché yahoo |
+| BIMBOA.MX | sí | 2026-12-15 | caché yahoo |
 | BTC | sí | 2026-12-16 | caché binance |
-| CEMEXCPO.MX | sí | 2026-12-14 | caché yahoo |
+| CEMEXCPO.MX | sí | 2026-12-15 | caché yahoo |
 | DIA | sí | 2026-12-14 | caché yahoo |
 | DOGE | sí | 2026-12-16 | caché binance |
 | DOT | sí | 2026-12-16 | caché binance |
 | ETH | sí | 2026-12-16 | caché binance |
-| FEMSAUBD.MX | sí | 2026-12-14 | caché yahoo |
-| GAPB.MX | sí | 2026-12-14 | caché yahoo |
-| GFNORTEO.MX | sí | 2026-12-14 | caché yahoo |
+| FEMSAUBD.MX | sí | 2026-12-15 | caché yahoo |
+| GAPB.MX | sí | 2026-12-15 | caché yahoo |
+| GFNORTEO.MX | sí | 2026-12-15 | caché yahoo |
 | GLD | sí | 2026-12-14 | caché yahoo |
-| GMEXICOB.MX | sí | 2026-12-14 | caché yahoo |
+| GMEXICOB.MX | sí | 2026-12-15 | caché yahoo |
 | GOOGL | sí | 2026-12-14 | caché yahoo |
-| GRUMAB.MX | sí | 2026-12-14 | caché yahoo |
+| GRUMAB.MX | sí | 2026-12-15 | caché yahoo |
 | IWM | sí | 2026-12-14 | caché yahoo |
 | JPM | sí | 2026-12-14 | caché yahoo |
-| KIMBERA.MX | sí | 2026-12-14 | caché yahoo |
-| KOFUBL.MX | sí | 2026-12-14 | caché yahoo |
+| KIMBERA.MX | sí | 2026-12-15 | caché yahoo |
+| KOFUBL.MX | sí | 2026-12-15 | caché yahoo |
 | LINK | sí | 2026-12-16 | caché binance |
-| LIVEPOLC-1.MX | sí | 2026-12-14 | caché yahoo |
+| LIVEPOLC-1.MX | sí | 2026-12-15 | caché yahoo |
 | LTC | sí | 2026-12-16 | caché binance |
 | META | sí | 2026-12-14 | caché yahoo |
 | MSFT | sí | 2026-12-14 | caché yahoo |
 | MXN=X | sí | 2026-12-16 | caché yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-15 | caché yahoo |
 | NVDA | sí | 2026-12-14 | caché yahoo |
-| OMAB.MX | sí | 2026-12-14 | caché yahoo |
-| ORBIA.MX | sí | 2026-12-14 | caché yahoo |
-| PINFRA.MX | sí | 2026-12-14 | caché yahoo |
+| OMAB.MX | sí | 2026-12-15 | caché yahoo |
+| ORBIA.MX | sí | 2026-12-15 | caché yahoo |
+| PINFRA.MX | sí | 2026-12-15 | caché yahoo |
 | QQQ | sí | 2026-12-14 | caché yahoo |
 | SMH | sí | 2026-12-14 | caché yahoo |
 | SOL | sí | 2026-12-16 | caché binance |
 | SPY | sí | 2026-12-14 | caché yahoo |
 | TRX | sí | 2026-12-16 | caché binance |
 | TSLA | sí | 2026-12-14 | caché yahoo |
-| WALMEX.MX | sí | 2026-12-14 | caché yahoo |
+| WALMEX.MX | sí | 2026-12-15 | caché yahoo |
 | WMT | sí | 2026-12-14 | caché yahoo |
 | XLE | sí | 2026-12-14 | caché yahoo |
 | XLF | sí | 2026-12-14 | caché yahoo |
@@ -145,8 +145,8 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XOM | sí | 2026-12-14 | caché yahoo |
 | XRP | sí | 2026-12-16 | caché binance |
 | ^MXX | sí | 2026-12-14 | caché yahoo |
-| ^VIX | sí | 2026-12-14 | caché yahoo |
-| contexto_v42 | sí | 2026-12-16T07:21:32Z | RISK_OFF |
+| ^VIX | sí | 2026-12-16 | caché yahoo |
+| contexto_v42 | sí | 2026-12-16T08:20:40Z | RISK_OFF |
 | fear_greed | sí | 2026-12-16 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-15 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-15 | wikimedia |
