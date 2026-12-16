@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T01:26:38Z",
+ "generated_utc": "2026-12-16T01:30:50Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -123,7 +123,7 @@
    "title_es": "La Fed cierra 2026 subiendo tipos y anticipa dos subidas más para 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.092,
+   "aporte": -0.091,
    "fuente": "noticia"
   },
   {
