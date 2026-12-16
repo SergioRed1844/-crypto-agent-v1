@@ -506,7 +506,6 @@
   }
  },
  "runs": [
-  "2026-12-14T06:04:41+00:00",
   "2026-12-14T07:03:19+00:00",
   "2026-12-14T08:02:22+00:00",
   "2026-12-14T10:00:44+00:00",
@@ -565,304 +564,305 @@
   "2026-12-16T03:25:22+00:00",
   "2026-12-16T04:24:12+00:00",
   "2026-12-16T05:23:34+00:00",
-  "2026-12-16T05:24:14+00:00"
+  "2026-12-16T05:24:14+00:00",
+  "2026-12-16T06:22:39+00:00"
  ],
- "last_scan_utc": "2026-12-16T05:24:14+00:00",
+ "last_scan_utc": "2026-12-16T06:22:39+00:00",
  "health": {
   "AAPL": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "AC.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "ADA": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "ALSEA.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "AMXB.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "AMZN": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "ASURB.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "AVAX": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "BBAJIOO.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "BCH": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "BIMBOA.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "BTC": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "CEMEXCPO.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "DIA": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "DOGE": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "DOT": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "ETH": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "FEMSAUBD.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "GAPB.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "GFNORTEO.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "GLD": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "GMEXICOB.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "GOOGL": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "GRUMAB.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "IWM": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "KIMBERA.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "KOFUBL.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "LINK": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "LIVEPOLC-1.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "LTC": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "META": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "MXN=X": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "NAFTRACISHRS.MX": {
    "ok": true,
    "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "NVDA": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "OMAB.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "ORBIA.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "PINFRA.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "QQQ": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "SOL": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "SPY": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "TRX": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "TSLA": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "WALMEX.MX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "WMT": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
    "last": "2026-12-14",
-   "nota": "caché yahoo"
+   "nota": "yahoo"
   },
   "XRP": {
    "ok": true,
    "last": "2026-12-16",
-   "nota": "caché binance"
+   "nota": "binance"
   },
   "^MXX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "^VIX": {
    "ok": true,
-   "last": "2026-12-15",
-   "nota": "caché yahoo"
+   "last": "2026-12-14",
+   "nota": "yahoo"
   },
   "fear_greed": {
    "ok": true,
@@ -956,7 +956,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-16T04:24:06Z",
+   "last": "2026-12-16T05:57:54Z",
    "nota": "RISK_OFF"
   }
  },
