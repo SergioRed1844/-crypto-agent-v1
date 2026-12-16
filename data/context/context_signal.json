@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-16T10:19:12Z",
+ "generated_utc": "2026-12-16T11:18:10Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.297,
- "event_risk": 0.186,
+ "bias": -0.295,
+ "event_risk": 0.193,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 61,
  "reasons": [
-  "Alerta on-chain alta: Ballena dormida movió 700 BTC con ≥5 años (700 con ≥10); el input más viejo tenía 13.6 años."
+  "Alerta on-chain alta: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.5 años."
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.069,
+   "riesgo": 0.071,
    "ventana": [
     "2026-12-17T07:15:00Z",
     "2026-12-17T15:15:00Z"
@@ -35,7 +35,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.05,
+   "riesgo": 0.052,
    "ventana": [
     "2026-12-17T06:00:00Z",
     "2026-12-17T14:00:00Z"
@@ -49,7 +49,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.044,
+   "riesgo": 0.046,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
@@ -63,7 +63,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.038,
+   "riesgo": 0.039,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.265,
+   "aporte": 0.264,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.228,
+   "aporte": -0.223,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.183,
+   "aporte": -0.182,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Oro y plata caen ante un 82% de probabilidades de subida de tipos de la Fed en enero",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.144,
+   "aporte": -0.143,
    "fuente": "noticia"
   },
   {
@@ -141,28 +141,11 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.131,
+   "aporte": 0.13,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "DORMANT_WHALE-8af33a78f24d41daeb8731f91e8c21f2adc8ffbb443cc0ade7dba149c3f485f0",
-   "type": "DORMANT_WHALE",
-   "severity": "alta",
-   "txid": "8af33a78f24d41daeb8731f91e8c21f2adc8ffbb443cc0ade7dba149c3f485f0",
-   "block_height": 980118,
-   "block_time_utc": "2026-12-14T10:33:31Z",
-   "detected_utc": "2026-12-14T11:02:01Z",
-   "btc_moved": 700.0,
-   "max_age_years": 13.57,
-   "btc_aged_5y": 700.0,
-   "btc_aged_10y": 700.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 700 BTC con ≥5 años (700 con ≥10); el input más viejo tenía 13.6 años.",
-   "url": "https://mempool.space/tx/8af33a78f24d41daeb8731f91e8c21f2adc8ffbb443cc0ade7dba149c3f485f0",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "DORMANT_WHALE-55f7d3cbc083708a209909dd85331236a1b2378b8fd77d64f30e22d7494346b9",
    "type": "DORMANT_WHALE",
