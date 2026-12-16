@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-15T23:28:47+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-15
+Última corrida: **2026-12-16T00:27:40+00:00 UTC** · 56 activos · contexto v4.2: **RISK_OFF** · último resumen: 2026-12-15
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -8,8 +8,10 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
 |---|---|---|---|---|---|---|---|
+| VIGILANCIA | SOL | Capitulación con miedo extremo | 2026-12-15 | 7 d | 41% | 41% | +1.2% |
 | VIGILANCIA | XRP | Capitulación con miedo extremo | 2026-12-14 | 7 d | 36% | 36% | +0.6% |
 | VIGILANCIA | ADA | Capitulación con miedo extremo | 2026-12-14 | 7 d | 38% | 38% | +0.7% |
+| VIGILANCIA | DOGE | Capitulación con miedo extremo | 2026-12-15 | 7 d | 36% | 36% | +0.7% |
 | VIGILANCIA | XLV | Retroceso dentro de tendencia alcista | 2026-12-14 | 7 d | 24% | 21% | +0.2% |
 | VIGILANCIA | XLP | Retroceso dentro de tendencia alcista | 2026-12-15 | 7 d | 19% | 17% | +0.2% |
 | VIGILANCIA | WMT | Retroceso dentro de tendencia alcista | 2026-12-15 | 7 d | 31% | 27% | +0.3% |
@@ -39,7 +41,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 62% | +0.2% |
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 39% | 71% | +0.2% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.1% |
-| Capitulación con miedo extremo | crypto | 7 d | 28 | 39% | 40% | 39% | 84% | +0.0% |
+| Capitulación con miedo extremo | crypto | 7 d | 28 | 39% | 40% | 39% | 85% | +0.0% |
 | Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 40% | 89% | -0.0% |
 | Capitulación con miedo extremo | crypto | 90 d | 21 | 38% | 43% | 43% | 88% | -0.0% |
 | Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 40% | 58% | +0.6% |
@@ -51,12 +53,12 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Reversión tras choque político/comercial | bmv | 7 d | 9 | 31% | 25% | 26% | 91% | -0.1% |
 | Reversión tras choque político/comercial | bmv | 30 d | 9 | 54% | 34% | 36% | 90% | +0.3% |
 | Reversión tras choque político/comercial | bmv | 90 d | 9 | 54% | 42% | 44% | 90% | +0.2% |
-| Reversión tras choque político/comercial | crypto | 7 d | 4 | 38% | 40% | 40% | 95% | -0.1% |
+| Reversión tras choque político/comercial | crypto | 7 d | 4 | 38% | 40% | 40% | 96% | -0.1% |
 | Reversión tras choque político/comercial | crypto | 30 d | 4 | 43% | 42% | 42% | 95% | +0.0% |
 | Reversión tras choque político/comercial | crypto | 90 d | 4 | 33% | 44% | 44% | 96% | +0.0% |
 | Reversión tras choque político/comercial | us | 7 d | 10 | 28% | 29% | 29% | 89% | -0.2% |
 | Reversión tras choque político/comercial | us | 30 d | 8 | 50% | 36% | 38% | 89% | +0.3% |
-| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 89% | +0.3% |
+| Reversión tras choque político/comercial | us | 90 d | 8 | 64% | 44% | 46% | 89% | +0.2% |
 | Miedo de hogares (FEARS) alto | bmv | 7 d | 3 | 38% | 16% | 16% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 30 d | 3 | 38% | 26% | 26% | 98% | +0.0% |
 | Miedo de hogares (FEARS) alto | bmv | 90 d | 3 | 62% | 34% | 35% | 98% | +0.1% |
@@ -66,7 +68,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Pánico sin daño real | bmv | 7 d | 49 | 38% | 27% | 31% | 60% | +0.3% |
 | Pánico sin daño real | bmv | 30 d | 36 | 49% | 36% | 40% | 66% | +0.1% |
 | Pánico sin daño real | bmv | 90 d | 36 | 47% | 43% | 45% | 66% | +0.0% |
-| Pánico sin daño real | crypto | 7 d | 25 | 43% | 41% | 41% | 73% | -0.1% |
+| Pánico sin daño real | crypto | 7 d | 25 | 43% | 41% | 41% | 74% | -0.1% |
 | Pánico sin daño real | crypto | 30 d | 20 | 25% | 43% | 39% | 82% | -0.3% |
 | Pánico sin daño real | crypto | 90 d | 19 | 42% | 46% | 45% | 78% | -0.1% |
 | Pánico sin daño real | us | 7 d | 87 | 41% | 26% | 35% | 37% | +0.3% |
@@ -74,13 +76,13 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Pánico sin daño real | us | 90 d | 61 | 47% | 41% | 45% | 45% | +0.6% |
 | Retroceso dentro de tendencia alcista | bmv | 7 d | 497 | 36% | 29% | 35% | 16% | +0.5% |
 | Retroceso dentro de tendencia alcista | bmv | 30 d | 223 | 39% | 38% | 39% | 29% | +0.3% |
-| Retroceso dentro de tendencia alcista | bmv | 90 d | 222 | 46% | 45% | 46% | 28% | +0.4% |
+| Retroceso dentro de tendencia alcista | bmv | 90 d | 222 | 46% | 45% | 46% | 28% | +0.3% |
 | Retroceso dentro de tendencia alcista | crypto | 7 d | 80 | 45% | 41% | 43% | 52% | +0.2% |
 | Retroceso dentro de tendencia alcista | crypto | 30 d | 42 | 39% | 42% | 41% | 68% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 41 | 39% | 44% | 42% | 69% | +0.0% |
 | Retroceso dentro de tendencia alcista | us | 7 d | 426 | 38% | 33% | 37% | 18% | +0.3% |
-| Retroceso dentro de tendencia alcista | us | 30 d | 202 | 41% | 39% | 41% | 31% | +0.3% |
-| Retroceso dentro de tendencia alcista | us | 90 d | 201 | 48% | 45% | 47% | 30% | +0.4% |
+| Retroceso dentro de tendencia alcista | us | 30 d | 202 | 41% | 39% | 41% | 31% | +0.2% |
+| Retroceso dentro de tendencia alcista | us | 90 d | 201 | 48% | 45% | 47% | 30% | +0.3% |
 
 ## Salud de fuentes
 
@@ -88,21 +90,21 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 |---|---|---|---|
 | AAPL | sí | 2026-12-15 | yahoo |
 | AC.MX | sí | 2026-12-15 | yahoo |
-| ADA | sí | 2026-12-15 | binance |
+| ADA | sí | 2026-12-16 | binance |
 | ALSEA.MX | sí | 2026-12-15 | yahoo |
 | AMXB.MX | sí | 2026-12-15 | yahoo |
 | AMZN | sí | 2026-12-15 | yahoo |
 | ASURB.MX | sí | 2026-12-15 | yahoo |
-| AVAX | sí | 2026-12-15 | binance |
+| AVAX | sí | 2026-12-16 | binance |
 | BBAJIOO.MX | sí | 2026-12-15 | yahoo |
-| BCH | sí | 2026-12-15 | binance |
+| BCH | sí | 2026-12-16 | binance |
 | BIMBOA.MX | sí | 2026-12-15 | yahoo |
-| BTC | sí | 2026-12-15 | binance |
+| BTC | sí | 2026-12-16 | binance |
 | CEMEXCPO.MX | sí | 2026-12-15 | yahoo |
 | DIA | sí | 2026-12-15 | yahoo |
-| DOGE | sí | 2026-12-15 | binance |
-| DOT | sí | 2026-12-15 | binance |
-| ETH | sí | 2026-12-15 | binance |
+| DOGE | sí | 2026-12-16 | binance |
+| DOT | sí | 2026-12-16 | binance |
+| ETH | sí | 2026-12-16 | binance |
 | FEMSAUBD.MX | sí | 2026-12-15 | yahoo |
 | GAPB.MX | sí | 2026-12-15 | yahoo |
 | GFNORTEO.MX | sí | 2026-12-15 | yahoo |
@@ -114,12 +116,12 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | JPM | sí | 2026-12-15 | yahoo |
 | KIMBERA.MX | sí | 2026-12-15 | yahoo |
 | KOFUBL.MX | sí | 2026-12-15 | yahoo |
-| LINK | sí | 2026-12-15 | binance |
+| LINK | sí | 2026-12-16 | binance |
 | LIVEPOLC-1.MX | sí | 2026-12-15 | yahoo |
-| LTC | sí | 2026-12-15 | binance |
+| LTC | sí | 2026-12-16 | binance |
 | META | sí | 2026-12-15 | yahoo |
 | MSFT | sí | 2026-12-15 | yahoo |
-| MXN=X | sí | 2026-12-15 | yahoo |
+| MXN=X | sí | 2026-12-16 | yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-15 | yahoo |
 | NVDA | sí | 2026-12-15 | yahoo |
 | OMAB.MX | sí | 2026-12-15 | yahoo |
@@ -127,9 +129,9 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | PINFRA.MX | sí | 2026-12-15 | yahoo |
 | QQQ | sí | 2026-12-15 | yahoo |
 | SMH | sí | 2026-12-15 | yahoo |
-| SOL | sí | 2026-12-15 | binance |
+| SOL | sí | 2026-12-16 | binance |
 | SPY | sí | 2026-12-15 | yahoo |
-| TRX | sí | 2026-12-15 | binance |
+| TRX | sí | 2026-12-16 | binance |
 | TSLA | sí | 2026-12-15 | yahoo |
 | WALMEX.MX | sí | 2026-12-15 | yahoo |
 | WMT | sí | 2026-12-15 | yahoo |
@@ -142,11 +144,11 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XLV | sí | 2026-12-15 | yahoo |
 | XLY | sí | 2026-12-15 | yahoo |
 | XOM | sí | 2026-12-15 | yahoo |
-| XRP | sí | 2026-12-15 | binance |
+| XRP | sí | 2026-12-16 | binance |
 | ^MXX | sí | 2026-12-15 | yahoo |
 | ^VIX | sí | 2026-12-15 | yahoo |
-| contexto_v42 | sí | 2026-12-15T22:29:23Z | RISK_OFF |
-| fear_greed | sí | 2026-12-15 | alternative.me |
+| contexto_v42 | sí | 2026-12-15T23:28:39Z | RISK_OFF |
+| fear_greed | sí | 2026-12-16 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-14 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-14 | wikimedia |
 | wiki_en_Cryptocurrency | sí | 2026-12-14 | wikimedia |
