@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T21:09:39Z",
+ "generated_utc": "2026-12-16T21:13:24Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -87,7 +87,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.182,
+   "aporte": -0.181,
    "fuente": "noticia"
   },
   {
