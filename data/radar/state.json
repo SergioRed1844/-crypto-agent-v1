@@ -506,7 +506,6 @@
   }
  },
  "runs": [
-  "2026-12-14T05:04:54+00:00",
   "2026-12-14T05:17:36+00:00",
   "2026-12-14T06:04:00+00:00",
   "2026-12-14T06:04:41+00:00",
@@ -565,9 +564,10 @@
   "2026-12-16T01:26:50+00:00",
   "2026-12-16T01:27:38+00:00",
   "2026-12-16T02:26:07+00:00",
-  "2026-12-16T03:25:22+00:00"
+  "2026-12-16T03:25:22+00:00",
+  "2026-12-16T04:24:12+00:00"
  ],
- "last_scan_utc": "2026-12-16T03:25:22+00:00",
+ "last_scan_utc": "2026-12-16T04:24:12+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -871,22 +871,22 @@
   },
   "wiki_en_Recession": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_en_Stock_market_crash": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_en_Inflation": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_en_Unemployment": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_en_Bankruptcy": {
@@ -916,7 +916,7 @@
   },
   "wiki_es_Devaluación": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_es_Desempleo": {
@@ -941,12 +941,12 @@
   },
   "wiki_en_Ripple_Labs": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
@@ -956,7 +956,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-16T03:08:49Z",
+   "last": "2026-12-16T03:25:02Z",
    "nota": "RISK_OFF"
   }
  },
