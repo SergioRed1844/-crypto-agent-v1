@@ -1,0 +1,7 @@
+{
+ "title": "[CryptoAgent contexto] RISK_OFF — 2026-12-17T22:48:46Z",
+ "body": "Alerta on-chain ALTA: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.6 años. https://mempool.space/tx/6962a6a2b29891d1880d67f0c71f2d9e68d8a413d6bfcc0c4113248d5a7cad81\n\nModo PAPEL: ninguna orden real.",
+ "messages": [
+  "Alerta on-chain ALTA: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.6 años. https://mempool.space/tx/6962a6a2b29891d1880d67f0c71f2d9e68d8a413d6bfcc0c4113248d5a7cad81"
+ ]
+}
