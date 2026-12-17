@@ -1,8 +1,8 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-17T12:56:12Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-17T13:00:36Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: RISK_OFF** · sesgo -0.36 · riesgo de evento 0.43 · tamaño ×0.0 · VETO a compras
+**Estado: RISK_OFF** · sesgo -0.35 · riesgo de evento 0.43 · tamaño ×0.0 · VETO a compras
 
 - Alerta on-chain alta: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.5 años.
 - Stablecoins -2.03% en 30 días (liquidez saliendo)
@@ -19,9 +19,9 @@ Actualizado 2026-12-17T12:56:12Z UTC. Se recalcula cada hora; el calendario y lo
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.237 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.172 |
 | Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.169 |
-| El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed | 2026-12-16 | anti | -0.132 |
+| El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed | 2026-12-16 | anti | -0.131 |
 | Precios al productor subyacentes en EE. UU. suben por choque energético | 2026-12-16 | anti | -0.131 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.127 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.126 |
 | GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de  | 2026-12-09 | anti | -0.121 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.121 |
 
@@ -32,27 +32,24 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-17T12:56:12Z",
+ "inicio": "2026-12-17T13:00:36Z",
  "onchain": {
-  "scanned": [
-   980541,
-   980544
-  ],
-  "calls": 124,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 10,
-  "eventos": 4,
+  "titulares": 0,
+  "eventos": 0,
   "urgentes": 0,
   "metodo": "gemini",
   "agregados": 0
  },
  "gemini": {
-  "model": "gemini-3.8-flash",
-  "ok": 1,
+  "model": null,
+  "ok": 0,
   "errors": []
  },
  "macro_fuentes_ok": 2
