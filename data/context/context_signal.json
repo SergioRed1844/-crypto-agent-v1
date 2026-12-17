@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-17T19:50:56Z",
+ "generated_utc": "2026-12-17T20:50:03Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.343,
+ "bias": -0.341,
  "event_risk": 0.259,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -51,7 +51,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.231,
+   "aporte": 0.23,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.169,
+   "aporte": 0.168,
    "fuente": "noticia"
   },
   {
@@ -87,16 +87,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.124,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "anti",
-   "aporte": -0.118,
+   "aporte": -0.123,
    "fuente": "noticia"
   },
   {
@@ -109,12 +100,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
+   "category": "INSTITUTIONAL_ADOPTION",
+   "stance": "anti",
+   "aporte": -0.117,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-underlying-u-s-producer-prices-rise-as-energy-shoc-2026-12-16",
    "date": "2026-12-16",
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.113,
+   "aporte": -0.111,
    "fuente": "noticia"
   }
  ],
