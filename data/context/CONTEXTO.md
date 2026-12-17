@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-17T05:02:57Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-17T05:08:06Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.37 · riesgo de evento 0.37 · tamaño ×0.0 · VETO a compras
 
@@ -20,8 +20,8 @@ Actualizado 2026-12-17T05:02:57Z UTC. Se recalcula cada hora; el calendario y lo
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.176 |
 | Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.173 |
 | Precios al productor subyacentes en EE. UU. suben por choque energético | 2026-12-16 | anti | -0.154 |
-| El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed | 2026-12-16 | anti | -0.141 |
-| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.130 |
+| El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed | 2026-12-16 | anti | -0.140 |
+| Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.129 |
 | GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de  | 2026-12-09 | anti | -0.125 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.124 |
 
@@ -32,13 +32,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-17T05:02:57Z",
+ "inicio": "2026-12-17T05:08:06Z",
  "onchain": {
-  "scanned": [
-   980513,
-   980516
-  ],
-  "calls": 158,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
