@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-17T21:28:32Z",
+ "generated_utc": "2026-12-17T21:49:26Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -55,7 +55,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.165,
+   "aporte": -0.164,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.123,
+   "aporte": -0.122,
    "fuente": "noticia"
   },
   {
