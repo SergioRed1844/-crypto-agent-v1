@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-17T08:59:31Z",
+ "generated_utc": "2026-12-17T09:04:24Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
  "bias": -0.363,
- "event_risk": 0.406,
+ "event_risk": 0.407,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 64,
@@ -64,7 +64,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.114,
-   "riesgo": 0.096,
+   "riesgo": 0.097,
    "ventana": [
     "2026-12-17T13:00:00Z",
     "2026-12-17T21:00:00Z"
