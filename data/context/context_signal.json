@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-17T17:52:45Z",
+ "generated_utc": "2026-12-17T18:51:54Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.347,
+ "bias": -0.345,
  "event_risk": 0.259,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -22,12 +22,12 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.163,
+   "riesgo": 0.164,
    "ventana": [
     "2026-12-17T18:00:00Z",
     "2026-12-19T02:00:00Z"
    ],
-   "en_ventana": false
+   "en_ventana": true
   },
   {
    "id": "banxico-2026-12-17",
@@ -51,7 +51,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.233,
+   "aporte": 0.232,
    "fuente": "noticia"
   },
   {
@@ -60,7 +60,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.17,
+   "aporte": 0.169,
    "fuente": "noticia"
   },
   {
@@ -78,7 +78,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.126,
+   "aporte": -0.125,
    "fuente": "noticia"
   },
   {
@@ -87,16 +87,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.125,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "anti",
-   "aporte": -0.119,
+   "aporte": -0.124,
    "fuente": "noticia"
   },
   {
@@ -109,12 +100,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
+   "category": "INSTITUTIONAL_ADOPTION",
+   "stance": "anti",
+   "aporte": -0.118,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-underlying-u-s-producer-prices-rise-as-energy-shoc-2026-12-16",
    "date": "2026-12-16",
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.118,
+   "aporte": -0.116,
    "fuente": "noticia"
   }
  ],
