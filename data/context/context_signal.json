@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-17T18:51:54Z",
+ "generated_utc": "2026-12-17T19:50:56Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.345,
+ "bias": -0.343,
  "event_risk": 0.259,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -51,7 +51,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.232,
+   "aporte": 0.231,
    "fuente": "noticia"
   },
   {
@@ -69,16 +69,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.166,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
-   "date": "2026-12-16",
-   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.125,
+   "aporte": -0.165,
    "fuente": "noticia"
   },
   {
@@ -91,12 +82,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-bitcoin-hit-58k-on-ai-broke-encryption-panic-then-2026-12-01",
-   "date": "2026-12-01",
-   "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
-   "category": "CRYPTO_STRUCTURAL",
-   "stance": "pro",
-   "aporte": 0.119,
+   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
+   "date": "2026-12-16",
+   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
+   "category": "MONETARY_POLICY",
+   "stance": "anti",
+   "aporte": -0.124,
    "fuente": "noticia"
   },
   {
@@ -109,12 +100,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-bitcoin-hit-58k-on-ai-broke-encryption-panic-then-2026-12-01",
+   "date": "2026-12-01",
+   "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
+   "category": "CRYPTO_STRUCTURAL",
+   "stance": "pro",
+   "aporte": 0.118,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-underlying-u-s-producer-prices-rise-as-energy-shoc-2026-12-16",
    "date": "2026-12-16",
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.116,
+   "aporte": -0.113,
    "fuente": "noticia"
   }
  ],
