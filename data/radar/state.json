@@ -510,7 +510,6 @@
   }
  },
  "runs": [
-  "2026-12-15T11:38:43+00:00",
   "2026-12-15T12:37:51+00:00",
   "2026-12-15T13:36:55+00:00",
   "2026-12-15T13:37:38+00:00",
@@ -569,9 +568,10 @@
   "2026-12-17T06:02:30+00:00",
   "2026-12-17T07:01:34+00:00",
   "2026-12-17T07:43:55+00:00",
-  "2026-12-17T08:00:39+00:00"
+  "2026-12-17T08:00:39+00:00",
+  "2026-12-17T08:59:43+00:00"
  ],
- "last_scan_utc": "2026-12-17T08:00:39+00:00",
+ "last_scan_utc": "2026-12-17T08:59:43+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -580,7 +580,7 @@
   },
   "AC.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "ADA": {
@@ -590,12 +590,12 @@
   },
   "ALSEA.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "AMXB.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "AMZN": {
@@ -605,7 +605,7 @@
   },
   "ASURB.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "AVAX": {
@@ -615,7 +615,7 @@
   },
   "BBAJIOO.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "BCH": {
@@ -625,7 +625,7 @@
   },
   "BIMBOA.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "BTC": {
@@ -635,7 +635,7 @@
   },
   "CEMEXCPO.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "DIA": {
@@ -660,17 +660,17 @@
   },
   "FEMSAUBD.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "GAPB.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "GFNORTEO.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "GLD": {
@@ -680,7 +680,7 @@
   },
   "GMEXICOB.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "GOOGL": {
@@ -690,7 +690,7 @@
   },
   "GRUMAB.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "IWM": {
@@ -705,12 +705,12 @@
   },
   "KIMBERA.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "KOFUBL.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "LINK": {
@@ -720,7 +720,7 @@
   },
   "LIVEPOLC-1.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "LTC": {
@@ -755,17 +755,17 @@
   },
   "OMAB.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "ORBIA.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "PINFRA.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "QQQ": {
@@ -800,7 +800,7 @@
   },
   "WALMEX.MX": {
    "ok": true,
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "nota": "yahoo"
   },
   "WMT": {
@@ -865,7 +865,7 @@
   },
   "^VIX": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "fear_greed": {
@@ -960,7 +960,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-17T07:01:29Z",
+   "last": "2026-12-17T08:00:26Z",
    "nota": "RISK_OFF"
   }
  },
@@ -1044,34 +1044,6 @@
    "p": 0.229,
    "base": 0.185,
    "ret": 0.0008,
-   "h": 7
-  },
-  {
-   "sym": "PINFRA.MX",
-   "cls": "bmv",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-14",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
-   ],
-   "p": 0.308,
-   "base": 0.253,
-   "ret": 0.003,
-   "h": 7
-  },
-  {
-   "sym": "ALSEA.MX",
-   "cls": "bmv",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-14",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp)"
-   ],
-   "p": 0.36,
-   "base": 0.3,
-   "ret": 0.0022,
    "h": 7
   }
  ],
