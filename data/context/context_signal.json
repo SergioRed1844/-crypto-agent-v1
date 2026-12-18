@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T13:35:57Z",
+ "generated_utc": "2026-12-18T14:21:30Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.212,
+ "bias": -0.21,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -63,7 +63,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.118,
+   "aporte": -0.117,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.107,
+   "aporte": -0.106,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.078,
+   "aporte": -0.077,
    "fuente": "noticia"
   }
  ],
