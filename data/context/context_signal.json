@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-18T04:47:06Z",
+ "generated_utc": "2026-12-18T05:42:41Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.226,
+ "bias": -0.225,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 59,
+ "confidence": 58,
  "reasons": [
   "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 96514)."
  ],
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.222,
+   "aporte": 0.221,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.121,
+   "aporte": -0.12,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.115,
+   "aporte": -0.114,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.094,
+   "aporte": -0.092,
    "fuente": "noticia"
   }
  ],
