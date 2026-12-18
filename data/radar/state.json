@@ -510,7 +510,6 @@
   }
  },
  "runs": [
-  "2026-12-16T06:22:39+00:00",
   "2026-12-16T07:21:52+00:00",
   "2026-12-16T08:09:16+00:00",
   "2026-12-16T08:20:55+00:00",
@@ -569,13 +568,14 @@
   "2026-12-17T23:47:40+00:00",
   "2026-12-17T23:51:05+00:00",
   "2026-12-18T00:47:08+00:00",
-  "2026-12-18T01:46:14+00:00"
+  "2026-12-18T01:46:14+00:00",
+  "2026-12-18T02:45:22+00:00"
  ],
- "last_scan_utc": "2026-12-18T01:46:14+00:00",
+ "last_scan_utc": "2026-12-18T02:45:22+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -600,7 +600,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -640,7 +640,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -675,7 +675,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -685,7 +685,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -695,12 +695,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -735,7 +735,7 @@
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -750,7 +750,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -770,12 +770,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "SOL": {
@@ -785,7 +785,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "TRX": {
@@ -795,7 +795,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -805,52 +805,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "yahoo"
   },
   "XRP": {
@@ -960,43 +960,12 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-18T00:58:07Z",
+   "last": "2026-12-18T01:45:59Z",
    "nota": "RISK_OFF"
   }
  },
  "skipped": [],
  "last_candidates": [
-  {
-   "sym": "XLP",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-15",
-   "level": "VIGILANCIA",
-   "why": [
-    "la ventaja no es creíble: cota baja 17% vs día cualquiera 17%",
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +2.4 pp < 5 pp"
-   ],
-   "p": 0.191,
-   "base": 0.168,
-   "ret": 0.0018,
-   "h": 7
-  },
-  {
-   "sym": "WMT",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-15",
-   "level": "VIGILANCIA",
-   "why": [
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.6 pp < 5 pp"
-   ],
-   "p": 0.31,
-   "base": 0.274,
-   "ret": 0.0027,
-   "h": 7
-  },
   {
    "sym": "NAFTRACISHRS.MX",
    "cls": "bmv",
