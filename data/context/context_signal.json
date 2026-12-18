@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T14:21:30Z",
+ "generated_utc": "2026-12-18T14:35:03Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.214,
+   "aporte": 0.213,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.157,
+   "aporte": -0.156,
    "fuente": "noticia"
   },
   {
