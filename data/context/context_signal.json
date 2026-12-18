@@ -1,18 +1,17 @@
 {
- "generated_utc": "2026-12-18T00:58:07Z",
+ "generated_utc": "2026-12-18T01:45:59Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.333,
+ "bias": -0.231,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 63,
+ "confidence": 59,
  "reasons": [
-  "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 83582).",
-  "Stablecoins -2.01% en 30 días (liquidez saliendo)"
+  "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 83582)."
  ],
  "upcoming": [
   {
@@ -37,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.226,
+   "aporte": 0.225,
    "fuente": "noticia"
   },
   {
@@ -55,7 +54,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.163,
+   "aporte": -0.162,
    "fuente": "noticia"
   },
   {
@@ -73,7 +72,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.119,
+   "aporte": -0.118,
    "fuente": "noticia"
   },
   {
@@ -82,7 +81,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.117,
+   "aporte": 0.116,
    "fuente": "noticia"
   },
   {
@@ -100,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.102,
+   "aporte": -0.1,
    "fuente": "noticia"
   }
  ],
@@ -164,6 +163,6 @@
    "fear_greed": 8
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -2.01
+  "stablecoins_30d_pct": -1.89
  }
 }
