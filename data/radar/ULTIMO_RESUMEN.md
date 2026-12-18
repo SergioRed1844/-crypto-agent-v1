@@ -1,20 +1,16 @@
-# 📡 Radar EB — resumen 2026-12-17
+# 📡 Radar EB — resumen 2026-12-18
 
-**Sigo vivo:** 34 corridas en 24 h · última 2026-12-17T14:55:15+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 34 corridas en 24 h · última 2026-12-18T14:35:26+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. | Motivo |
 |---|---|---|---|---|---|---|---|---|
-| VIGILANCIA | SOL | Capitulación con miedo extremo | 2026-12-15 | 7 d | 41% | 41% | +1.2% | la ventaja no es creíble: cota baja 36% vs día cualquiera 41%; neto esperado solo +0.0 pp sobre un día cualquiera (< 1 pp) |
-| VIGILANCIA | DOGE | Capitulación con miedo extremo | 2026-12-15 | 7 d | 36% | 36% | +0.7% | la ventaja no es creíble: cota baja 32% vs día cualquiera 36%; neto esperado solo +0.0 pp sobre un día cualquiera (< 1 pp) |
-| VIGILANCIA | XLP | Retroceso dentro de tendencia alcista | 2026-12-15 | 7 d | 19% | 17% | +0.2% | la ventaja no es creíble: cota baja 17% vs día cualquiera 17%; neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp) |
-| VIGILANCIA | WMT | Retroceso dentro de tendencia alcista | 2026-12-15 | 7 d | 31% | 27% | +0.3% | neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp); ventaja vs día cualquiera +3.7 pp < 5 pp |
 | VIGILANCIA | NAFTRACISHRS.MX | Retroceso dentro de tendencia alcista | 2026-12-16 | 7 d | 23% | 18% | +0.1% | neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp); ventaja vs día cualquiera +4.4 pp < 5 pp |
 
 ## Clima de mercado
 
-BTC 44,038 (caída desde máximo de 1 año -55%; Fear&Greed 6) · S&P (SPY) -10.6% vs máximo de 1 año; VIX 23.8 · miedo de hogares (Wikipedia, EUA) z=-0.0 · peso 5 días -0.2% (USD/MXN); IPC vs máximo 1 año -6.5% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.5 años.; Stablecoins -2.03% en 30 días (liquidez saliendo))
+BTC 44,843 (caída desde máximo de 1 año -54%; Fear&Greed 8) · S&P (SPY) -7.7% vs máximo de 1 año; VIX 20.4 · miedo de hogares (Wikipedia, EUA) z=+0.5 · peso 5 días +0.2% (USD/MXN); IPC vs máximo 1 año -5.4% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 96514).)
 
 ## Mejor día de compra (día de la semana, encogido)
 
