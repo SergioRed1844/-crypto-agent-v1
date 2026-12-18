@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-18T01:45:59Z",
+ "generated_utc": "2026-12-18T02:45:02Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.231,
+ "bias": -0.23,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 59,
  "reasons": [
-  "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 83582)."
+  "Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 96514)."
  ],
  "upcoming": [
   {
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.225,
+   "aporte": 0.224,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.166,
+   "aporte": 0.165,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.122,
+   "aporte": -0.121,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.118,
+   "aporte": -0.117,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.115,
+   "aporte": -0.114,
    "fuente": "noticia"
   },
   {
@@ -99,26 +99,11 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.1,
+   "aporte": -0.098,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "EARLY_MINER-a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
-   "type": "EARLY_MINER",
-   "severity": "alta",
-   "txid": "a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
-   "block_height": 980353,
-   "block_time_utc": "2026-12-16T02:25:20Z",
-   "detected_utc": "2026-12-16T02:26:51Z",
-   "btc_moved": 50.0,
-   "oldest_input_height": 83582,
-   "n_inputs": 1,
-   "detail_es": "Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 83582).",
-   "url": "https://mempool.space/tx/a51ce8e360ce5fd6ca161063d37a391bc3c68551ab5453065e5b4790c4e94941",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "EARLY_MINER-0effe899d78c676c81bb424ea6f72e9a4a5bcb97184b2af239f9ddc152e45148",
    "type": "EARLY_MINER",
@@ -150,6 +135,23 @@
    "detail_es": "Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.6 años.",
    "url": "https://mempool.space/tx/6962a6a2b29891d1880d67f0c71f2d9e68d8a413d6bfcc0c4113248d5a7cad81",
    "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "DORMANT_WHALE-ccaea00ac6a3530d1f515a8f51969bbfa269f0dfb51207c7ba20facc5bdb17c4",
+   "type": "DORMANT_WHALE",
+   "severity": "alta",
+   "txid": "ccaea00ac6a3530d1f515a8f51969bbfa269f0dfb51207c7ba20facc5bdb17c4",
+   "block_height": 980618,
+   "block_time_utc": "2026-12-18T02:23:29Z",
+   "detected_utc": "2026-12-18T02:45:41Z",
+   "btc_moved": 15745.55505535,
+   "max_age_years": 8.59,
+   "btc_aged_5y": 15745.55505535,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 15,746 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 8.6 años.",
+   "url": "https://mempool.space/tx/ccaea00ac6a3530d1f515a8f51969bbfa269f0dfb51207c7ba20facc5bdb17c4",
+   "action": "RISK_OFF_BLOCK"
   }
  ],
  "cause": "onchain",
@@ -163,6 +165,6 @@
    "fear_greed": 8
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.89
+  "stablecoins_30d_pct": -1.9
  }
 }
