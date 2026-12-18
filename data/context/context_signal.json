@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T05:42:41Z",
+ "generated_utc": "2026-12-18T06:41:48Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.225,
+ "bias": -0.223,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -45,7 +45,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.164,
+   "aporte": 0.163,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.161,
+   "aporte": -0.16,
    "fuente": "noticia"
   },
   {
@@ -76,19 +76,19 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
-   "date": "2026-12-16",
-   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.114,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
    "date": "2026-12-09",
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
+   "stance": "anti",
+   "aporte": -0.113,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
+   "date": "2026-12-16",
+   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
+   "category": "MONETARY_POLICY",
    "stance": "anti",
    "aporte": -0.113,
    "fuente": "noticia"
@@ -99,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.092,
+   "aporte": -0.09,
    "fuente": "noticia"
   }
  ],
@@ -169,6 +169,23 @@
    "detail_es": "Ballena dormida movió 600 BTC con ≥5 años (600 con ≥10); el input más viejo tenía 10.7 años.",
    "url": "https://mempool.space/tx/4738f0d5a9c5cd4a00f8a8ea5d5f4d041c612cf1ad1dddf5292e63b465e6f82b",
    "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "DORMANT_WHALE-62c9b00b7dc74137c2816bf2f0f9c66b2c892ba41eb00ccfa48f316370de7e99",
+   "type": "DORMANT_WHALE",
+   "severity": "alta",
+   "txid": "62c9b00b7dc74137c2816bf2f0f9c66b2c892ba41eb00ccfa48f316370de7e99",
+   "block_height": 980634,
+   "block_time_utc": "2026-12-18T06:26:24Z",
+   "detected_utc": "2026-12-18T06:42:14Z",
+   "btc_moved": 650.0,
+   "max_age_years": 10.67,
+   "btc_aged_5y": 650.0,
+   "btc_aged_10y": 650.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 650 BTC con ≥5 años (650 con ≥10); el input más viejo tenía 10.7 años.",
+   "url": "https://mempool.space/tx/62c9b00b7dc74137c2816bf2f0f9c66b2c892ba41eb00ccfa48f316370de7e99",
+   "action": "RISK_OFF_BLOCK"
   }
  ],
  "cause": "onchain",
@@ -182,6 +199,6 @@
    "fear_greed": 8
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.9
+  "stablecoins_30d_pct": -1.89
  }
 }
