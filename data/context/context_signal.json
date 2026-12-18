@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T19:13:59Z",
+ "generated_utc": "2026-12-18T19:30:53Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.203,
+ "bias": -0.202,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -94,12 +94,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-elizabeth-warren-wont-tell-bitcoin-investors-not-t-2026-12-04",
-   "date": "2026-12-04",
-   "title_es": "Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin",
-   "category": "CRYPTO_REGULATION",
-   "stance": "anti",
-   "aporte": -0.071,
+   "id": "news-zelenskiy-says-he-would-be-willing-to-step-down-if-2026-12-16",
+   "date": "2026-12-16",
+   "title_es": "Zelenski se muestra dispuesto a dimitir si Rusia pone fin a la guerra",
+   "category": "GEOPOLITICAL",
+   "stance": "pro",
+   "aporte": 0.071,
    "fuente": "noticia"
   }
  ],
