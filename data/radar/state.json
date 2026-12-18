@@ -510,7 +510,6 @@
   }
  },
  "runs": [
-  "2026-12-16T07:21:52+00:00",
   "2026-12-16T08:09:16+00:00",
   "2026-12-16T08:20:55+00:00",
   "2026-12-16T09:20:39+00:00",
@@ -569,9 +568,10 @@
   "2026-12-17T23:51:05+00:00",
   "2026-12-18T00:47:08+00:00",
   "2026-12-18T01:46:14+00:00",
-  "2026-12-18T02:45:22+00:00"
+  "2026-12-18T02:45:22+00:00",
+  "2026-12-18T03:44:20+00:00"
  ],
- "last_scan_utc": "2026-12-18T02:45:22+00:00",
+ "last_scan_utc": "2026-12-18T03:44:20+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -875,17 +875,17 @@
   },
   "wiki_en_Recession": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Stock_market_crash": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Inflation": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Unemployment": {
@@ -895,7 +895,7 @@
   },
   "wiki_en_Bankruptcy": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Financial_crisis": {
@@ -905,7 +905,7 @@
   },
   "wiki_es_Recesión": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_es_Crisis_económica": {
@@ -915,22 +915,22 @@
   },
   "wiki_es_Inflación": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_es_Devaluación": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_es_Desempleo": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Bitcoin": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Ethereum": {
@@ -940,7 +940,7 @@
   },
   "wiki_en_Solana__blockchain_platform_": {
    "ok": true,
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "nota": "wikimedia"
   },
   "wiki_en_Ripple_Labs": {
@@ -960,7 +960,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-18T01:45:59Z",
+   "last": "2026-12-18T02:45:02Z",
    "nota": "RISK_OFF"
   }
  },
