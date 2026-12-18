@@ -1,0 +1,463 @@
+{
+ "generado": "2026-12-18T08:40:27.277499+00:00",
+ "fecha_cdmx": "2026-12-18",
+ "prueba": false,
+ "n_eventos": 3383,
+ "validacion": {
+  "corto": {
+   "n_train": 1882,
+   "n_test": 1501,
+   "tasa_test": 0.414,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1378,
+     "pred": 0.414,
+     "real": 0.417
+    },
+    "0.5-0.6": {
+     "n": 123,
+     "pred": 0.531,
+     "real": 0.374
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1882,
+   "n_test": 1501,
+   "tasa_test": 0.376,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1439,
+     "pred": 0.41,
+     "real": 0.375
+    },
+    "0.5-0.6": {
+     "n": 62,
+     "pred": 0.543,
+     "real": 0.387
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 170,
+    "tasa": 0.5,
+    "prob": 0.499
+   },
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 138,
+    "tasa": 0.493,
+    "prob": 0.493
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 61,
+    "tasa": 0.492,
+    "prob": 0.492
+   },
+   {
+    "celda": "20-35% · 4-8x · 0-50%",
+    "n": 83,
+    "tasa": 0.494,
+    "prob": 0.479
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 176,
+    "tasa": 0.477,
+    "prob": 0.476
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 51,
+    "tasa": 0.49,
+    "prob": 0.469
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 79,
+    "tasa": 0.532,
+    "prob": 0.518
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.511,
+    "prob": 0.487
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 134,
+    "tasa": 0.478,
+    "prob": 0.476
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 98,
+    "tasa": 0.469,
+    "prob": 0.462
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 66,
+    "tasa": 0.455,
+    "prob": 0.448
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 164,
+    "tasa": 0.445,
+    "prob": 0.444
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "EGLDUSDT",
+   "base": "EGLD",
+   "nombre": "MultiversX",
+   "cap_m": 77.9,
+   "precio": 2.446,
+   "sube_24h": 0.3271839392295173,
+   "vol24_m": 11.41,
+   "vol_vs_30d": 36.75,
+   "top3_horas": 0.48,
+   "compras_agresivas": 0.5,
+   "prev30": -0.2848273185875049,
+   "rsi_1h": 64.6,
+   "pares_usd": {
+    "TRY": 7.07,
+    "USDC": 0.93,
+    "FDUSD": 0.35,
+    "ETH": 0.25
+   },
+   "par_no_usdt": 0.44,
+   "libro": {
+    "mid": 2.4495,
+    "spread": 0.002043318348998735,
+    "compras_2pct_usd": 14802,
+    "ventas_2pct_usd": 7176
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.475515004951595,
+   "p_largo": 0.406330654150166,
+   "n_celda": 176,
+   "n_padre": 385,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, existe una noticia que explica la subida: el exchange Upbit retiró a MultiversX (EGLD) de su lista de advertencia y precaución comercial tras haberse resuelto problemas previos en la red, lo que desató inmediatamente un fuerte repunte y compras masivas en el mercado.",
+    "fuentes": [
+     {
+      "titulo": "tokenpost.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaCQVsRBYMOX0lbvxsE-Dz_26K1BrXY4JwHoahxvtGjjjKBMLELvHa9WtkI3m1MGwwuUBQNeUgWWpA1cNjAoLMcBMkJVe_9IvX39a2S2hyRwP39AnbP2-eckRfgqScaY9FCVA6"
+     },
+     {
+      "titulo": "coingecko.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5SaY0WE5rRuVlHYyhemIzmePWbP5Ej6WWE9lXuMYGIYt7lqLhe0mdfnOUUSAO5K1fyEgmQQJIwBetPK1aHfruRpwQ1117_me4f7J9-_SCyVm_RtzYuZvhtHygVgzygzk8PQ4="
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjFJMFZI6R1CfdnPuG7IP4um9pHYnvHeL_PH4osgTHrV3eKy7RZFvu8cFwrUpF5kYyrCvHe7l4SE-Dqdrgd-0pPlBvGxwiaGvWlDxbzZOZdPkHyfaFkaZH_1cRN8onJu1AtnnVwv_cYHzHN6cfxka4vIfI-yZo"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "INITUSDT",
+   "base": "INIT",
+   "nombre": "Initia",
+   "cap_m": 55.3,
+   "precio": 0.25051,
+   "sube_24h": 0.20815047021943567,
+   "vol24_m": 18.14,
+   "vol_vs_30d": 2.16,
+   "top3_horas": 0.27,
+   "compras_agresivas": 0.52,
+   "prev30": 1.1812539448769197,
+   "rsi_1h": 68.0,
+   "pares_usd": {
+    "TRY": 16.16,
+    "USDC": 0.33,
+    "FDUSD": 0.26
+   },
+   "par_no_usdt": 0.48,
+   "libro": {
+    "mid": 0.25064,
+    "spread": 0.0004788889775717564,
+    "compras_2pct_usd": 69813,
+    "ventas_2pct_usd": 64700
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · ya subió 50%+",
+   "p_corto": 0.46911819913062885,
+   "p_largo": 0.37331970393316044,
+   "n_celda": 51,
+   "n_padre": 248,
+   "senal": null,
+   "noticia": {
+    "resumen": "En las últimas 72 horas no hubo noticias positivas como nuevos listados, alianzas o recompras que justifiquen el alza. Al contrario, la red sufrió un hackeo de 3,5 millones de dólares que obligó a detener temporalmente su Layer 1 y congeló los retiros en exchanges como Upbit y Bithumb. Los reportes destacan que la subida del precio ocurrió de forma",
+    "fuentes": [
+     {
+      "titulo": "cryptoslate.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF2Oo-XNCB5YDaw0YXvxS0O8cOzsvPvb4L4NBowlOI-A0v08VNIWTbU5RSzPysxwjfaa28DpsuaVkPgKrd8f6JARjS4grv9ZwDvJhMBAtYqQsRMH7fSdxZwaXIawZiz95qKNE6QB_Yd4cXxS5xxUx3ECp4fNalIzDx-AvyYnDIZHqO8NN9gBcCRG-01ubiWWAz-JhA2G8nwuCYhAM="
+     },
+     {
+      "titulo": "blockchair.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp3BsP17RJVS6EBZHRrtliRSOY4u5X3lLOoKU11MQFdxgm6oQ2zSwLuHtKaGR-leJ04XbX_0e6GyYU2WNL4SYjH85vI6CIRl0ml3rMqbjBOj05qmHuN6LiKnZkkzyPE6PbE18HFROtWNT1AhqKXOs-wU4lxsiT6EGrh2-j6DGctZC45RrrjoMDegC5VIdNXjhjqoypJuBLnk7N-kCoVRrKDXuoJWMbTw=="
+     },
+     {
+      "titulo": "financefeeds.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWOTnV0bverYiNRs1Y1TWYXSbGdRTMZgBfFiRPJ320DdkdhDeAJ4rusTWHMmD9brO_9pp73UWLdRS0PnEGmsahjK2XifWgEEJZslvqtFSjZnORYO69toj0hIPmLcZQXJse9enKfwraPRbBC_9N2AsOoO1kgqXPHTrgGEkqZ_7q7_1VPULrIEr4cY_clIgSBDXqhzMIhmhVY1bg1Ta3P-K3_koVyU73EJi5_go5mZqABZLrTl6LYvBnGKtE"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "LISTAUSDT",
+   "base": "LISTA",
+   "nombre": "Lista DAO",
+   "cap_m": 43.8,
+   "precio": 0.1028,
+   "sube_24h": 0.20799059929494712,
+   "vol24_m": 1.25,
+   "vol_vs_30d": 0.72,
+   "top3_horas": 0.58,
+   "compras_agresivas": 0.48,
+   "prev30": 0.23333333333333317,
+   "rsi_1h": 85.7,
+   "pares_usd": {
+    "TRY": 0.49,
+    "FDUSD": 0.37,
+    "USDC": 0.01
+   },
+   "par_no_usdt": 0.41,
+   "libro": {
+    "mid": 0.10285,
+    "spread": 0.0009727626459143934,
+    "compras_2pct_usd": 37633,
+    "ventas_2pct_usd": 28757
+   },
+   "concentracion": [
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · 0-50%",
+   "p_corto": 0.38396095032436145,
+   "p_largo": 0.4619127032140203,
+   "n_celda": 98,
+   "n_padre": 248,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (como nuevos listados en Binance, Upbit o Coinbase, alianzas, quemas o hackeos) que justifique directamente la subida de LISTA. El movimiento parece responder a volatilidad técnica o especulación del mercado, con el único evento programado siendo un próximo desbloqueo de tokens previs",
+    "fuentes": [
+     {
+      "titulo": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUC715YSynN1Ka48i42QFWLDl7FlrTJweQBd9AfrNQB-_n_4saaFDzLwYyYGgf-qKXxktaG5F1jA_H1QN-NnGjoUfrRJksOWk264kCG9T0QxlpJk1KiyQY9jcIwtQV6T3nz-ya_59eKw=="
+     },
+     {
+      "titulo": "coinbase.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-QsSJu9gnNtHv8uShKGYFm0SAEdbquyrJ9LEEpajR47EmbfBSRZiEqzF7irnLUw1gJk-I62W8jVJ2SmRFBsMih3gORmS48-ULKkbE6k_SUysxgRwVeCMFQ116Otc="
+     },
+     {
+      "titulo": "tokenomist.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmkMaKkjJwtP4tWQe7r8O-Z8jrOwvQD-a4cWSdzE-z2HGD5F5JNYk_jeLDML1eNoihCLwlxWPWuDUKy1DHg7oHeZ0MvN7YsbpWEjqMI1Sytw=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ZILUSDT",
+   "base": "ZIL",
+   "nombre": "Zilliqa",
+   "cap_m": 17.2,
+   "precio": 0.00087,
+   "sube_24h": 0.20498614958448758,
+   "vol24_m": 1.78,
+   "vol_vs_30d": 2.08,
+   "top3_horas": 0.39,
+   "compras_agresivas": 0.5,
+   "prev30": -0.19777777777777772,
+   "rsi_1h": 63.3,
+   "pares_usd": {
+    "TRY": 2.21,
+    "BTC": 0.31,
+    "ETH": 0.27,
+    "EUR": 0.0
+   },
+   "par_no_usdt": 0.61,
+   "libro": {
+    "mid": 0.0008695,
+    "spread": 0.0011507479861909697,
+    "compras_2pct_usd": 11904,
+    "ventas_2pct_usd": 6418
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.4134588583774522,
+   "p_largo": 0.4152294551719142,
+   "n_celda": 92,
+   "n_padre": 248,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí hay noticia: la subida está impulsada por la ejecución de su *hard fork* final programado para este 18 de diciembre, el cual congela su red independiente Layer-1 para migrar el token ZIL a Ethereum como ERC-20. Esto desató alta actividad comercial y movimientos de última hora para calificar en la instantánea (*snapshot*) de saldos 1:1 antes del ",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_AlV6NbDnsQVU_liqNsrMOF5XK2sGKygpelF0f-1uynQhYaHCrH3rtQAeO1n6ElKd6HJ4exlaouqZp6QEmYxLNFam3Jky-kyAmCQpQp61HTIokq0wfsyVkbbtrtlsJFcRvkv0b-pPMBI7I0RJvA=="
+     },
+     {
+      "titulo": "zilliqa.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXajylpxUQn6FXh7NcWqpNACQGU0VMOJ3P4quA2K92zw8n7djzgGHzt0-sMbZ1cJtsQ575jgL6stUGgVLU__KaUFtnqK3q82NO4gDvCtUI2e9FQM-dhq1ozqc2gg=="
+     },
+     {
+      "titulo": "crypto.news",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjXyFvJvoRCCeh3dNihylXdIl4IwUM_KTamz_mzTl5Flllb1r3VzBh5AxteaxWv8SbbzLzwx8WnWZHPU-f-_TyJasF0wLxSh1usa6hl-O8lDEFPTq-7Q1YNZCPBt4wzeyW600nAbJ5Q40YvCC9PAYeqQInUTdUr3VNQqZ8"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "EIGENUSDT",
+   "base": "EIGEN",
+   "nombre": "EigenCloud (prev. EigenLayer)",
+   "cap_m": 80.2,
+   "precio": 0.0752,
+   "sube_24h": 0.1325301204819278,
+   "vol24_m": 2.97,
+   "vol_vs_30d": 2.03,
+   "top3_horas": 0.51,
+   "compras_agresivas": 0.48,
+   "prev30": -0.4860681114551084,
+   "rsi_1h": 69.8,
+   "pares_usd": {
+    "TRY": 3.12,
+    "BTC": 0.17,
+    "USDC": 0.08,
+    "FDUSD": 0.0
+   },
+   "par_no_usdt": 0.53,
+   "libro": {
+    "mid": 0.07515,
+    "spread": 0.0013315579227697327,
+    "compras_2pct_usd": 51509,
+    "ventas_2pct_usd": 53608
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.372534548948265,
+   "p_largo": 0.3245868393284451,
+   "n_celda": 459,
+   "n_padre": 983,
+   "senal": null,
+   "noticia": {
+    "resumen": "Sí, la subida se explica por la propuesta presentada por Eigen Labs (ELIP-21) para eliminar la inflación del token EIGEN llevando la emisión a cero, quemar cerca de 60 millones de tokens no distribuidos y destinar futuros ingresos de sus productos de inteligencia artificial a la recompra (buyback) de EIGEN.",
+    "fuentes": [
+     {
+      "titulo": "crypto.news",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExYFubpRVx8hGMdtBxDoPoNBiBDxHn46UPgGYhwUWZ5M_q5gXLSAfMFGbxZFAHKyoX9F5FBIRAQMfsMXki_xUkT_Qty6OqCFJ5F9Na5yne_Whv7n_DlbvjxKUDtKB4QQOvQ6SeFP21fl6JFxtguAPvQA=="
+     },
+     {
+      "titulo": "kucoin.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEm4nv380uAa6s5hgsliEeAzHLNIebMvIKRzFp4wgMJmLert6NJJM7GoLA70w2QEuQh6yVKvISE71lnw7HVamS_X_GcURMEyv_yyA2UoxqIg0W3tzlOYI_-1ktwgT9DGzaY4pgdolX6UCQNAOMi6YsNVFYMw_o82zQ="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "MMTUSDT",
+   "base": "MMT",
+   "nombre": "Momentum",
+   "cap_m": 27.5,
+   "precio": 0.1351,
+   "sube_24h": 0.12677231025854874,
+   "vol24_m": 7.34,
+   "vol_vs_30d": 0.67,
+   "top3_horas": 0.24,
+   "compras_agresivas": 0.49,
+   "prev30": 0.05918727915194366,
+   "rsi_1h": 66.2,
+   "pares_usd": {
+    "TRY": 7.75,
+    "USDC": 1.59
+   },
+   "par_no_usdt": 0.56,
+   "libro": {
+    "mid": 0.13515,
+    "spread": 0.0007401924500369805,
+    "compras_2pct_usd": 27198,
+    "ventas_2pct_usd": 31442
+   },
+   "concentracion": [
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · 0-50%",
+   "p_corto": 0.3261101223655474,
+   "p_largo": 0.43119274009581304,
+   "n_celda": 380,
+   "n_padre": 983,
+   "senal": null
+  }
+ ],
+ "btc": {
+  "precio": 44648.9,
+  "r24": -0.01228,
+  "r7": -0.04890117471500899
+ }
+}
