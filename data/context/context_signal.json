@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T14:35:03Z",
+ "generated_utc": "2026-12-18T15:34:28Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.21,
+ "bias": -0.208,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -45,7 +45,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.16,
+   "aporte": 0.159,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.109,
+   "aporte": -0.108,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.106,
+   "aporte": -0.105,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.077,
+   "aporte": -0.075,
    "fuente": "noticia"
   }
  ],
@@ -199,6 +199,6 @@
    "fear_greed": 10
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.88
+  "stablecoins_30d_pct": -1.87
  }
 }
