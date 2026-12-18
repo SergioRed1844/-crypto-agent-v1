@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-18T07:09:20Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-18T07:41:09Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.22 · riesgo de evento 0.16 · tamaño ×0.0 · VETO a compras
 
@@ -19,7 +19,7 @@ Actualizado 2026-12-18T07:09:20Z UTC. Se recalcula cada hora; el calendario y lo
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.114 |
 | El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed | 2026-12-16 | anti | -0.113 |
 | GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de  | 2026-12-09 | anti | -0.112 |
-| Precios al productor subyacentes en EE. UU. suben por choque energético | 2026-12-16 | anti | -0.089 |
+| Precios al productor subyacentes en EE. UU. suben por choque energético | 2026-12-16 | anti | -0.088 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -28,13 +28,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-18T07:09:20Z",
+ "inicio": "2026-12-18T07:41:09Z",
  "onchain": {
   "scanned": [
-   980637,
-   980638
+   980639,
+   980640
   ],
-  "calls": 38,
+  "calls": 32,
   "stopped": null,
   "nuevas": 0
  },
