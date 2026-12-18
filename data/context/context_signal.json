@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T06:41:48Z",
+ "generated_utc": "2026-12-18T07:09:20Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.223,
+ "bias": -0.222,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.221,
+   "aporte": 0.22,
    "fuente": "noticia"
   },
   {
@@ -72,16 +72,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.115,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "anti",
-   "aporte": -0.113,
+   "aporte": 0.114,
    "fuente": "noticia"
   },
   {
@@ -94,12 +85,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
+   "date": "2026-12-09",
+   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
+   "category": "INSTITUTIONAL_ADOPTION",
+   "stance": "anti",
+   "aporte": -0.112,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-underlying-u-s-producer-prices-rise-as-energy-shoc-2026-12-16",
    "date": "2026-12-16",
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.09,
+   "aporte": -0.089,
    "fuente": "noticia"
   }
  ],
@@ -196,7 +196,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 8
+   "fear_greed": 10
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -1.89
