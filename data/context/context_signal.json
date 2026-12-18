@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T02:45:02Z",
+ "generated_utc": "2026-12-18T03:44:36Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.23,
+ "bias": -0.228,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.224,
+   "aporte": 0.223,
    "fuente": "noticia"
   },
   {
@@ -67,21 +67,21 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
-   "date": "2026-12-16",
-   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.117,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-bitcoin-hit-58k-on-ai-broke-encryption-panic-then-2026-12-01",
    "date": "2026-12-01",
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
    "aporte": 0.116,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
+   "date": "2026-12-16",
+   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
+   "category": "MONETARY_POLICY",
+   "stance": "anti",
+   "aporte": -0.116,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.098,
+   "aporte": -0.096,
    "fuente": "noticia"
   }
  ],
@@ -152,6 +152,23 @@
    "detail_es": "Ballena dormida movió 15,746 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 8.6 años.",
    "url": "https://mempool.space/tx/ccaea00ac6a3530d1f515a8f51969bbfa269f0dfb51207c7ba20facc5bdb17c4",
    "action": "RISK_OFF_BLOCK"
+  },
+  {
+   "id": "DORMANT_WHALE-4738f0d5a9c5cd4a00f8a8ea5d5f4d041c612cf1ad1dddf5292e63b465e6f82b",
+   "type": "DORMANT_WHALE",
+   "severity": "alta",
+   "txid": "4738f0d5a9c5cd4a00f8a8ea5d5f4d041c612cf1ad1dddf5292e63b465e6f82b",
+   "block_height": 980622,
+   "block_time_utc": "2026-12-18T03:38:25Z",
+   "detected_utc": "2026-12-18T03:45:39Z",
+   "btc_moved": 600.0,
+   "max_age_years": 10.67,
+   "btc_aged_5y": 600.0,
+   "btc_aged_10y": 600.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 600 BTC con ≥5 años (600 con ≥10); el input más viejo tenía 10.7 años.",
+   "url": "https://mempool.space/tx/4738f0d5a9c5cd4a00f8a8ea5d5f4d041c612cf1ad1dddf5292e63b465e6f82b",
+   "action": "RISK_OFF_BLOCK"
   }
  ],
  "cause": "onchain",
@@ -165,6 +182,6 @@
    "fear_greed": 8
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.9
+  "stablecoins_30d_pct": -1.91
  }
 }
