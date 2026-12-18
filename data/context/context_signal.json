@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T12:40:39Z",
+ "generated_utc": "2026-12-18T13:35:57Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.213,
+ "bias": -0.212,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.215,
+   "aporte": 0.214,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.113,
+   "aporte": 0.112,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.11,
+   "aporte": -0.109,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.108,
+   "aporte": -0.107,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Precios al productor subyacentes en EE. UU. suben por choque energético",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.08,
+   "aporte": -0.078,
    "fuente": "noticia"
   }
  ],
