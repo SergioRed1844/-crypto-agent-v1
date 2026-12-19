@@ -510,7 +510,6 @@
   }
  },
  "runs": [
-  "2026-12-17T08:59:43+00:00",
   "2026-12-17T09:00:28+00:00",
   "2026-12-17T09:59:04+00:00",
   "2026-12-17T10:58:16+00:00",
@@ -569,13 +568,14 @@
   "2026-12-19T00:27:35+00:00",
   "2026-12-19T01:26:10+00:00",
   "2026-12-19T01:38:34+00:00",
-  "2026-12-19T02:25:17+00:00"
+  "2026-12-19T02:25:17+00:00",
+  "2026-12-19T03:24:18+00:00"
  ],
- "last_scan_utc": "2026-12-19T02:25:17+00:00",
+ "last_scan_utc": "2026-12-19T03:24:18+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -600,7 +600,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -640,7 +640,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -675,7 +675,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -685,7 +685,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -695,12 +695,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -730,12 +730,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -750,7 +750,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -770,12 +770,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "SOL": {
@@ -785,7 +785,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "TRX": {
@@ -795,7 +795,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -805,52 +805,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "yahoo"
   },
   "XRP": {
@@ -880,12 +880,12 @@
   },
   "wiki_en_Stock_market_crash": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Inflation": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Unemployment": {
@@ -895,27 +895,27 @@
   },
   "wiki_en_Bankruptcy": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Financial_crisis": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_es_Recesión": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_es_Crisis_económica": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_es_Inflación": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_es_Devaluación": {
@@ -925,7 +925,7 @@
   },
   "wiki_es_Desempleo": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Bitcoin": {
@@ -935,7 +935,7 @@
   },
   "wiki_en_Ethereum": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Solana__blockchain_platform_": {
@@ -945,12 +945,12 @@
   },
   "wiki_en_Ripple_Labs": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
@@ -960,7 +960,7 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-19T01:25:59Z",
+   "last": "2026-12-19T02:36:38Z",
    "nota": "RISK_OFF"
   }
  },
