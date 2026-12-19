@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T22:08:17Z",
+ "generated_utc": "2026-12-19T22:30:21Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.082,
+   "aporte": -0.081,
    "fuente": "noticia"
   },
   {
