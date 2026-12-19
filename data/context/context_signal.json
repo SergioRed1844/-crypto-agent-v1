@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18T23:27:31Z",
+ "generated_utc": "2026-12-19T00:26:50Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.197,
+ "bias": -0.196,
  "event_risk": 0.164,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -36,7 +36,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.206,
+   "aporte": 0.205,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.105,
+   "aporte": -0.104,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.099,
+   "aporte": -0.098,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.07,
+   "aporte": -0.069,
    "fuente": "noticia"
   }
  ],
@@ -198,7 +198,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 10
+   "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -1.85
