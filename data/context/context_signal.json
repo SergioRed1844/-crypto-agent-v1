@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-19T19:15:55Z",
+ "generated_utc": "2026-12-19T20:09:51Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.167,
+ "bias": -0.165,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -39,7 +39,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.144,
+   "aporte": -0.143,
    "fuente": "noticia"
   },
   {
@@ -48,7 +48,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.108,
+   "aporte": -0.107,
    "fuente": "noticia"
   },
   {
@@ -66,7 +66,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.097,
+   "aporte": -0.096,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.084,
+   "aporte": -0.083,
    "fuente": "noticia"
   },
   {
@@ -84,7 +84,7 @@
    "title_es": "Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.066,
+   "aporte": -0.065,
    "fuente": "noticia"
   }
  ],
@@ -186,6 +186,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.97
+  "stablecoins_30d_pct": -1.98
  }
 }
