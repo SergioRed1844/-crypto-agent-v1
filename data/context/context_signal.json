@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-19T04:28:19Z",
+ "generated_utc": "2026-12-19T05:22:54Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.19,
+ "bias": -0.189,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -66,7 +66,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.103,
+   "aporte": -0.102,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.095,
+   "aporte": -0.094,
    "fuente": "noticia"
   },
   {
@@ -84,7 +84,7 @@
    "title_es": "Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.069,
+   "aporte": -0.068,
    "fuente": "noticia"
   }
  ],
