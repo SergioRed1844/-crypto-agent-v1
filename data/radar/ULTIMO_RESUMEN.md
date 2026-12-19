@@ -1,16 +1,14 @@
-# 📡 Radar EB — resumen 2026-12-18
+# 📡 Radar EB — resumen 2026-12-19
 
-**Sigo vivo:** 34 corridas en 24 h · última 2026-12-18T14:35:26+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 36 corridas en 24 h · última 2026-12-19T14:15:14+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
-| Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. | Motivo |
-|---|---|---|---|---|---|---|---|---|
-| VIGILANCIA | NAFTRACISHRS.MX | Retroceso dentro de tendencia alcista | 2026-12-16 | 7 d | 23% | 18% | +0.1% | neto esperado solo +0.5 pp sobre un día cualquiera (< 1 pp); ventaja vs día cualquiera +4.4 pp < 5 pp |
+Ningún setup disparó en las últimas 24 h. Eso también es información: no hay pánico ni capitulación medibles.
 
 ## Clima de mercado
 
-BTC 44,843 (caída desde máximo de 1 año -54%; Fear&Greed 8) · S&P (SPY) -7.7% vs máximo de 1 año; VIX 20.4 · miedo de hogares (Wikipedia, EUA) z=+0.5 · peso 5 días +0.2% (USD/MXN); IPC vs máximo 1 año -5.4% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Minero temprano gastó 50.00 BTC P2PK (input más viejo: bloque 96514).)
+BTC 45,742 (caída desde máximo de 1 año -53%; Fear&Greed 10) · S&P (SPY) -6.3% vs máximo de 1 año; VIX 17.4 · miedo de hogares (Wikipedia, EUA) z=-1.1 · peso 5 días +1.1% (USD/MXN); IPC vs máximo 1 año -3.1% · contexto v4.2: **RISK_OFF** (Alerta on-chain alta: Ballena dormida movió 500 BTC con ≥5 años (500 con ≥10); el input más viejo tenía 15.6 años.)
 
 ## Mejor día de compra (día de la semana, encogido)
 
