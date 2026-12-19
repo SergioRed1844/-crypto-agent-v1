@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-19T19:10:44Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-19T19:15:55Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.17 · riesgo de evento 0.00 · tamaño ×0.0 · VETO a compras
 
@@ -9,7 +9,7 @@ Actualizado 2026-12-19T19:10:44Z UTC. Se recalcula cada hora; el calendario y lo
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.189 |
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.147 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.146 |
 | Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.144 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.108 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.103 |
@@ -24,13 +24,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-19T19:10:44Z",
+ "inicio": "2026-12-19T19:15:55Z",
  "onchain": {
-  "scanned": [
-   980826,
-   980832
-  ],
-  "calls": 88,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
