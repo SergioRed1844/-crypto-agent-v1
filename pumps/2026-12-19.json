@@ -1,0 +1,471 @@
+{
+ "generado": "2026-12-19T08:20:03.903979+00:00",
+ "fecha_cdmx": "2026-12-19",
+ "prueba": false,
+ "n_eventos": 3361,
+ "validacion": {
+  "corto": {
+   "n_train": 1860,
+   "n_test": 1501,
+   "tasa_test": 0.414,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1378,
+     "pred": 0.415,
+     "real": 0.417
+    },
+    "0.5-0.6": {
+     "n": 123,
+     "pred": 0.533,
+     "real": 0.374
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1860,
+   "n_test": 1501,
+   "tasa_test": 0.378,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1439,
+     "pred": 0.409,
+     "real": 0.377
+    },
+    "0.5-0.6": {
+     "n": 62,
+     "pred": 0.545,
+     "real": 0.387
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 171,
+    "tasa": 0.503,
+    "prob": 0.502
+   },
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 138,
+    "tasa": 0.493,
+    "prob": 0.493
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 61,
+    "tasa": 0.492,
+    "prob": 0.492
+   },
+   {
+    "celda": "20-35% · 4-8x · 0-50%",
+    "n": 83,
+    "tasa": 0.494,
+    "prob": 0.48
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 175,
+    "tasa": 0.48,
+    "prob": 0.478
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 51,
+    "tasa": 0.49,
+    "prob": 0.469
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 79,
+    "tasa": 0.532,
+    "prob": 0.518
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.511,
+    "prob": 0.486
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 133,
+    "tasa": 0.474,
+    "prob": 0.472
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 96,
+    "tasa": 0.469,
+    "prob": 0.461
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 65,
+    "tasa": 0.462,
+    "prob": 0.454
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 164,
+    "tasa": 0.445,
+    "prob": 0.444
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "MMTUSDT",
+   "base": "MMT",
+   "nombre": "Momentum",
+   "cap_m": 36.3,
+   "precio": 0.1795,
+   "sube_24h": 0.32472324723247215,
+   "vol24_m": 26.0,
+   "vol_vs_30d": 2.55,
+   "top3_horas": 0.46,
+   "compras_agresivas": 0.49,
+   "prev30": -0.4349457881567973,
+   "rsi_1h": 66.6,
+   "pares_usd": {
+    "TRY": 22.56,
+    "USDC": 5.63
+   },
+   "par_no_usdt": 0.52,
+   "libro": {
+    "mid": 0.17965,
+    "spread": 0.000556792873051215,
+    "compras_2pct_usd": 45199,
+    "ventas_2pct_usd": 33766
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.42115800592564934,
+   "p_largo": 0.4040995007214521,
+   "n_celda": 90,
+   "n_padre": 245,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia relevante en las últimas 72 horas (listados, alianzas, quemas de tokens o anuncios oficiales de Binance, Upbit o Coinbase) que justifique la subida de Momentum (MMT). Los análisis de mercado atribuyen el movimiento principalmente a un fuerte repunte técnico y volumen de compras especulativo sin un catalizador fundamen",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_f8WVJTpgQxSKXIjvovTN9Od3iLlr1NGwxg_7bqV6ZDpdgF2NjSiX9kessD-AAUukh5LQCqAJ_QWlcfZdNgLbNmxsL0O-kiPqUBBgNpf97XlYQ0Z02kik_uR2Brq9bZBfA5F7ZtTPOUK4qwd2U3a7T7TobIM="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "EDENUSDT",
+   "base": "EDEN",
+   "nombre": "OpenEden",
+   "cap_m": 32.3,
+   "precio": 0.082,
+   "sube_24h": 0.32300742174895136,
+   "vol24_m": 37.23,
+   "vol_vs_30d": 2.94,
+   "top3_horas": 0.34,
+   "compras_agresivas": 0.51,
+   "prev30": 0.3642967202289238,
+   "rsi_1h": 62.0,
+   "pares_usd": {
+    "TRY": 35.97,
+    "USDC": 1.24,
+    "FDUSD": 0.54
+   },
+   "par_no_usdt": 0.5,
+   "libro": {
+    "mid": 0.081985,
+    "spread": 0.0003659875564230308,
+    "compras_2pct_usd": 41783,
+    "ventas_2pct_usd": 25027
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · 0-50%",
+   "p_corto": 0.3821325918260468,
+   "p_largo": 0.46078400930482527,
+   "n_celda": 96,
+   "n_padre": 245,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia ni anuncio relevante en las últimas 72 horas (listados en Binance, Upbit o Coinbase, alianzas, hackeos o recompras) que justifique la subida de OpenEden (EDEN). El incremento parece estar impulsado por dinámicas del mercado de derivados, principalmente un aumento del volumen spot y la liquidación de posiciones cortas ",
+    "fuentes": [
+     {
+      "titulo": "coinglass.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiGLIMytjK5CA7LfTX3zT5lSOg_PJPX2t1GZ8P1YAkakh2lHpbgueqteA9CpE04ZhuMPkCk9ynUTAKPsQVVx-Iieh7hLFmooPt1Jz-z2C13ONpYwr8LXqfhFrFYLqC"
+     },
+     {
+      "titulo": "coinbase.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjbtLnhUfLwETRKAt560BseZNii5PQvx6K1XlEsMqJTPpjyIFLntkRSTldPFmA-b1JqBLUd3NCYCmDiW53tepC1cfB4BHQhy7E0vkuJCmZ5jRcoeCkHw1BL4gJCA=="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwRD84p_zUeS8KTt6Tx4u3PFOrxCOC0KJWQfAwjfkDb5FkNtQ15YeiPWL_QBm5-5WmJwbIyokWPzp8LD3W5KIvmJDAFXgw7c3hvcvGOAZgH14lDkbtni0VCKWygNV7PPRzWA6kFg=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "INITUSDT",
+   "base": "INIT",
+   "nombre": "Initia",
+   "cap_m": 69.2,
+   "precio": 0.31753,
+   "sube_24h": 0.26244433842239157,
+   "vol24_m": 21.94,
+   "vol_vs_30d": 2.47,
+   "top3_horas": 0.26,
+   "compras_agresivas": 0.54,
+   "prev30": 1.533185617886998,
+   "rsi_1h": 69.0,
+   "pares_usd": {
+    "TRY": 17.68,
+    "USDC": 0.39,
+    "FDUSD": 0.26
+   },
+   "par_no_usdt": 0.46,
+   "libro": {
+    "mid": 0.317525,
+    "spread": 0.0004725153567490814,
+    "compras_2pct_usd": 28433,
+    "ventas_2pct_usd": 11441
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · ya subió 50%+",
+   "p_corto": 0.4693997274904427,
+   "p_largo": 0.3725485222445033,
+   "n_celda": 51,
+   "n_padre": 245,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia positiva (listados, alianzas o recompras) que justifique la subida. Al contrario, el 16 de diciembre Initia sufrió un hackeo de 3,5 millones de dólares que obligó a pausar su red L1 y motivó a Upbit y Bithumb a congelar retiros; el rebote de +26% responde meramente a posicionamiento y especulación de traders en los ex",
+    "fuentes": [
+     {
+      "titulo": "coinbase.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTwC96SnzAsRaUYHQ5A-SToDzeJZ0lzoqzUiVLWasYWUYq1h5L2dVRnHn4JcDHP9ie-nzquRpyRTbaqDm5tb-W0UFbIFtUCfCN4YYJbUK0BhHtRslLu_RsWwigH06hXh66NeIakTM="
+     },
+     {
+      "titulo": "cryptopotato.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJTSTckIQqO6yzhgOQGYufSlFJv7rQ-m5qc44W5l6RJkbeM09RtytIRX4aGU_sFrkXN7_0ypss_IF4aUQl51p6HB7SyaY7OsWqEGEKnvauKmBknTKOhFQw208TV3zbee-2lJFTjcAeebORtFLM8_MeqkoW__WVhOKOVNBk9y3OC9p_i5PLcy4ayyocCcL8wMPDYIGG"
+     },
+     {
+      "titulo": "unchainedcrypto.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEelIGJT1hHdE_aaoXd8s2FFX69Q4MXMqiOJ__uCkzqSFvG6rsiyvBZLrpkRbY-Aszs4n2_BCr659s9rhrV5z10lcPcxN4c9TxGRdt9HyR8JZjIt6bmxsdmw7Wy2RoxbEn37zyMpnNYhn5FnmcRpuo34Xu5AC26QDCDT9XYa5mPET78W6jTp9-czaIg3SepdsO5XPIBqqRPgIPEPMcv8HJr"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "IQUSDT",
+   "base": "IQ",
+   "nombre": "IQ",
+   "cap_m": 18.6,
+   "precio": 0.000658,
+   "sube_24h": 0.2462121212121211,
+   "vol24_m": 1.22,
+   "vol_vs_30d": 20.24,
+   "top3_horas": 0.65,
+   "compras_agresivas": 0.5,
+   "prev30": -0.11557788944723613,
+   "rsi_1h": 69.5,
+   "pares_usd": {},
+   "par_no_usdt": 0.0,
+   "libro": {
+    "mid": 0.000658,
+    "spread": 0.003044140030441289,
+    "compras_2pct_usd": 5450,
+    "ventas_2pct_usd": 11059
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.4780750935863503,
+   "p_largo": 0.4031416659815985,
+   "n_celda": 175,
+   "n_padre": 384,
+   "senal": null,
+   "noticia": {
+    "resumen": "Tras revisar las últimas 72 horas, no se encontró ninguna noticia relevante (como nuevos listados en Binance, Upbit o Coinbase, alianzas, quemas de tokens o hackeos) que explique el alza del token IQ. El incremento del precio parece atribuirse a dinámicas técnicas de mercado y volatilidad puntual sin catalizadores fundamentales recientes.",
+    "fuentes": [
+     {
+      "titulo": "coinpedia.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8fxuJ819XBEc7f6ga6qVUrVKu5fxVB4M8oewUckI2vVPiL0axCa7woTO6rScoyaSbQOIH-JhJCx5ZMgfjpySx_v2b320WXhAIP8fJo08qQvO_6wVKGfw="
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-J07GLA90e9ZHZmJEcV8JRV32xWEh4Myt5gRmC4ZRRUZ4qPbgI5zIa0QLThf0FY9r7wL-HZ9yzojRR6kN0Cpv9y5kh6zV3j5xZqLJU-qb-EFQ5lIETGwgHqdR"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "VIRTUALUSDT",
+   "base": "VIRTUAL",
+   "nombre": "Virtuals Protocol",
+   "cap_m": 208.5,
+   "precio": 0.3171,
+   "sube_24h": 0.17575083426028915,
+   "vol24_m": 6.75,
+   "vol_vs_30d": 4.33,
+   "top3_horas": 0.34,
+   "compras_agresivas": 0.52,
+   "prev30": -0.3900949796472184,
+   "rsi_1h": 65.4,
+   "pares_usd": {
+    "TRY": 1.15,
+    "USDC": 0.53
+   },
+   "par_no_usdt": 0.2,
+   "libro": {
+    "mid": 0.3171,
+    "spread": 0.0006309148264984632,
+    "compras_2pct_usd": 189760,
+    "ventas_2pct_usd": 155069
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.348961328884782,
+   "p_largo": 0.42129978941822643,
+   "n_celda": 297,
+   "n_padre": 595,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontró ninguna noticia ni anuncio oficial en las últimas 72 horas (como listados en Binance, Upbit o Coinbase, alianzas, quemas de tokens o actualizaciones) que justifique la subida. El incremento del +18% responde a volatilidad del mercado, factores técnicos y especulación dentro del sector de agentes de inteligencia artificial.",
+    "fuentes": [
+     {
+      "titulo": "coinstats.app",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF47nXZfTDx1wjCXx1Dkn3SRDzSxyssGc2MIeIIpjS2nKFqWhK2xJQFJhlWneRgm-c_ZoxAlOhB8dlyInDQrzQrFb4JaicXDOZNHQ-XnyiZhL4WtTlNQM6e5__KR0UwO1ZpAssZFmGPU927cMt5pUh_pg=="
+     }
+    ]
+   }
+  },
+  {
+   "sym": "MARSCOINUSDT",
+   "base": "MARSCOIN",
+   "nombre": "MarsCoin",
+   "cap_m": 41.9,
+   "precio": 0.0422,
+   "sube_24h": 0.16574585635359118,
+   "vol24_m": 5.94,
+   "vol_vs_30d": 1.43,
+   "top3_horas": 0.35,
+   "compras_agresivas": 0.5,
+   "prev30": 0.05232558139534893,
+   "rsi_1h": 61.9,
+   "pares_usd": {
+    "TRY": 3.82,
+    "USDC": 0.23
+   },
+   "par_no_usdt": 0.41,
+   "libro": {
+    "mid": 0.04215,
+    "spread": 0.002375296912114022,
+    "compras_2pct_usd": 74752,
+    "ventas_2pct_usd": 47065
+   },
+   "concentracion": [
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · 0-50%",
+   "p_corto": 0.3303038511229954,
+   "p_largo": 0.43237740830206944,
+   "n_celda": 372,
+   "n_padre": 973,
+   "senal": null
+  },
+  {
+   "sym": "ZROUSDT",
+   "base": "ZRO",
+   "nombre": "LayerZero",
+   "cap_m": 482.9,
+   "precio": 0.736,
+   "sube_24h": 0.12883435582822078,
+   "vol24_m": 2.86,
+   "vol_vs_30d": 0.46,
+   "top3_horas": 0.27,
+   "compras_agresivas": 0.5,
+   "prev30": -0.5223443223443223,
+   "rsi_1h": 76.6,
+   "pares_usd": {
+    "USDC": 0.73,
+    "BTC": 0.4,
+    "TRY": 0.31,
+    "FDUSD": 0.01
+   },
+   "par_no_usdt": 0.34,
+   "libro": {
+    "mid": 0.7364999999999999,
+    "spread": 0.0013586956521738358,
+    "compras_2pct_usd": 251130,
+    "ventas_2pct_usd": 141113
+   },
+   "concentracion": [],
+   "patron_dodo": false,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.372073605115753,
+   "p_largo": 0.32597891835306336,
+   "n_celda": 457,
+   "n_padre": 973,
+   "senal": null
+  }
+ ],
+ "btc": {
+  "precio": 47356.09,
+  "r24": 0.05718,
+  "r7": -0.008091064050302466
+ }
+}
