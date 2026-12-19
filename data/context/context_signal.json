@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T14:15:03Z",
+ "generated_utc": "2026-12-19T14:37:40Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -66,7 +66,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.099,
+   "aporte": -0.098,
    "fuente": "noticia"
   },
   {
