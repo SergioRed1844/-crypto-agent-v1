@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-19T21:09:11Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-19T22:08:17Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: RISK_OFF** · sesgo -0.16 · riesgo de evento 0.00 · tamaño ×0.0 · VETO a compras
 
@@ -8,12 +8,12 @@ Actualizado 2026-12-19T21:09:11Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.188 |
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.146 |
-| Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.143 |
+| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.187 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.145 |
+| Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.142 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.107 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.102 |
-| GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de  | 2026-12-09 | anti | -0.096 |
+| GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de  | 2026-12-09 | anti | -0.095 |
 | El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed | 2026-12-16 | anti | -0.082 |
 | Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin | 2026-12-04 | anti | -0.065 |
 
@@ -24,13 +24,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-19T21:09:11Z",
+ "inicio": "2026-12-19T22:08:17Z",
  "onchain": {
   "scanned": [
-   980839,
-   980843
+   980844,
+   980848
   ],
-  "calls": 67,
+  "calls": 117,
   "stopped": null,
   "nuevas": 0
  },
