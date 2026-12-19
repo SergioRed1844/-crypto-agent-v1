@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-19T20:14:04Z",
+ "generated_utc": "2026-12-19T21:09:11Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.165,
+ "bias": -0.164,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -21,7 +21,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.189,
+   "aporte": 0.188,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.083,
+   "aporte": -0.082,
    "fuente": "noticia"
   },
   {
@@ -186,6 +186,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.98
+  "stablecoins_30d_pct": -1.97
  }
 }
