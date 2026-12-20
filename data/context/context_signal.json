@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-20T09:58:05Z",
+ "generated_utc": "2026-12-20T10:57:11Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.15,
+ "bias": -0.149,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 56,
+ "confidence": 55,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 1,000 BTC con ≥5 años (1,000 con ≥10); el input más viejo tenía 10.7 años."
  ],
@@ -21,7 +21,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.178,
+   "aporte": 0.177,
    "fuente": "noticia"
   },
   {
@@ -66,7 +66,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.091,
+   "aporte": -0.09,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.074,
+   "aporte": -0.073,
    "fuente": "noticia"
   },
   {
@@ -186,6 +186,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.27
+  "stablecoins_30d_pct": -1.26
  }
 }
