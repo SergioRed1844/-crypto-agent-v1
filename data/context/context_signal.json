@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-20T15:57:33Z",
+ "generated_utc": "2026-12-20T16:52:33Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.146,
- "event_risk": 0.029,
+ "bias": -0.145,
+ "event_risk": 0.03,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.012,
+   "riesgo": 0.013,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.174,
+   "aporte": 0.173,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.138,
+   "aporte": 0.137,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.097,
+   "aporte": 0.096,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.089,
+   "aporte": -0.088,
    "fuente": "noticia"
   },
   {
