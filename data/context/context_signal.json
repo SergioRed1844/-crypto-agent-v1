@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-20T14:53:48Z",
+ "generated_utc": "2026-12-20T15:53:06Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.147,
- "event_risk": 0.028,
+ "bias": -0.146,
+ "event_risk": 0.029,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
  "reasons": [
-  "Alerta on-chain alta: Ballena dormida movió 1,000 BTC con ≥5 años (1,000 con ≥10); el input más viejo tenía 10.7 años."
+  "Alerta on-chain alta: Ballena dormida movió 2,941 BTC con ≥5 años (2,941 con ≥10); el input más viejo tenía 10.8 años."
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.016,
+   "riesgo": 0.017,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -77,7 +77,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.102,
+   "aporte": -0.101,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.071,
+   "aporte": -0.07,
    "fuente": "noticia"
   },
   {
@@ -118,23 +118,6 @@
   }
  ],
  "alerts": [
-  {
-   "id": "DORMANT_WHALE-6bfdc11e94c453ebaba7444175a51d6d15049f490b79fdda690df2def07bb4fb",
-   "type": "DORMANT_WHALE",
-   "severity": "alta",
-   "txid": "6bfdc11e94c453ebaba7444175a51d6d15049f490b79fdda690df2def07bb4fb",
-   "block_height": 980682,
-   "block_time_utc": "2026-12-18T15:30:47Z",
-   "detected_utc": "2026-12-18T15:34:50Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 10.67,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 1000.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (1,000 con ≥10); el input más viejo tenía 10.7 años.",
-   "url": "https://mempool.space/tx/6bfdc11e94c453ebaba7444175a51d6d15049f490b79fdda690df2def07bb4fb",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "DORMANT_WHALE-f6c0b7d4a8eef84f608ecee4a0a5d2e9843b59377b62406e1e50c2b732994da4",
    "type": "DORMANT_WHALE",
@@ -201,6 +184,23 @@
    "n_inputs": 1,
    "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
    "url": "https://mempool.space/tx/e2b5301917cc25cc93e9776dd44b354edc9ad599c14887c12a4800c0e464caf4",
+   "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-01b28a859a633add88a8c42df7eb64576e97f988fdeedfcc4224c72c4fa242f6",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "01b28a859a633add88a8c42df7eb64576e97f988fdeedfcc4224c72c4fa242f6",
+   "block_height": 980868,
+   "block_time_utc": "2026-12-20T03:01:01Z",
+   "detected_utc": "2026-12-20T03:04:39Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.81,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/01b28a859a633add88a8c42df7eb64576e97f988fdeedfcc4224c72c4fa242f6",
    "action": "CAUTION"
   }
  ],
