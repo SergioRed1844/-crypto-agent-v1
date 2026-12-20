@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-20T04:03:26Z",
+ "generated_utc": "2026-12-20T04:08:24Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.157,
+ "bias": -0.156,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -21,7 +21,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.183,
+   "aporte": 0.182,
    "fuente": "noticia"
   },
   {
