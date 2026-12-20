@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-20T08:58:59Z",
+ "generated_utc": "2026-12-20T09:58:05Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.151,
+ "bias": -0.15,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -21,7 +21,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.179,
+   "aporte": 0.178,
    "fuente": "noticia"
   },
   {
@@ -30,7 +30,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.141,
+   "aporte": 0.14,
    "fuente": "noticia"
   },
   {
@@ -39,7 +39,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.138,
+   "aporte": -0.137,
    "fuente": "noticia"
   },
   {
@@ -57,7 +57,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.099,
+   "aporte": 0.098,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.075,
+   "aporte": -0.074,
    "fuente": "noticia"
   },
   {
