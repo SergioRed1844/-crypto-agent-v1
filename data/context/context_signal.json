@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-20T06:01:27Z",
+ "generated_utc": "2026-12-20T07:00:35Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.154,
+ "bias": -0.153,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 56,
  "reasons": [
-  "Alerta on-chain alta: Ballena dormida movió 650 BTC con ≥5 años (650 con ≥10); el input más viejo tenía 10.7 años."
+  "Alerta on-chain alta: Ballena dormida movió 1,000 BTC con ≥5 años (1,000 con ≥10); el input más viejo tenía 10.7 años."
  ],
  "upcoming": [],
  "recent": [
@@ -21,7 +21,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.181,
+   "aporte": 0.18,
    "fuente": "noticia"
   },
   {
@@ -30,7 +30,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.142,
+   "aporte": 0.141,
    "fuente": "noticia"
   },
   {
@@ -57,7 +57,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.1,
+   "aporte": 0.099,
    "fuente": "noticia"
   },
   {
@@ -84,28 +84,11 @@
    "title_es": "Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.064,
+   "aporte": -0.063,
    "fuente": "noticia"
   }
  ],
  "alerts": [
-  {
-   "id": "DORMANT_WHALE-62c9b00b7dc74137c2816bf2f0f9c66b2c892ba41eb00ccfa48f316370de7e99",
-   "type": "DORMANT_WHALE",
-   "severity": "alta",
-   "txid": "62c9b00b7dc74137c2816bf2f0f9c66b2c892ba41eb00ccfa48f316370de7e99",
-   "block_height": 980634,
-   "block_time_utc": "2026-12-18T06:26:24Z",
-   "detected_utc": "2026-12-18T06:42:14Z",
-   "btc_moved": 650.0,
-   "max_age_years": 10.67,
-   "btc_aged_5y": 650.0,
-   "btc_aged_10y": 650.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 650 BTC con ≥5 años (650 con ≥10); el input más viejo tenía 10.7 años.",
-   "url": "https://mempool.space/tx/62c9b00b7dc74137c2816bf2f0f9c66b2c892ba41eb00ccfa48f316370de7e99",
-   "action": "RISK_OFF_BLOCK"
-  },
   {
    "id": "DORMANT_WHALE-6bfdc11e94c453ebaba7444175a51d6d15049f490b79fdda690df2def07bb4fb",
    "type": "DORMANT_WHALE",
@@ -172,6 +155,23 @@
    "n_inputs": 1,
    "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
    "url": "https://mempool.space/tx/c23a88f1ed2c3f31291b1b4204cd005593a778d7a8b0ddd0d4fa41cae2ddb7db",
+   "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-e2b5301917cc25cc93e9776dd44b354edc9ad599c14887c12a4800c0e464caf4",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "e2b5301917cc25cc93e9776dd44b354edc9ad599c14887c12a4800c0e464caf4",
+   "block_height": 980867,
+   "block_time_utc": "2026-12-20T02:55:29Z",
+   "detected_utc": "2026-12-20T03:04:31Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.81,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/e2b5301917cc25cc93e9776dd44b354edc9ad599c14887c12a4800c0e464caf4",
    "action": "CAUTION"
   }
  ],
