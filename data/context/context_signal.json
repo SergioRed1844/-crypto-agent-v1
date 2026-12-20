@@ -1,19 +1,48 @@
 {
- "generated_utc": "2026-12-20T12:55:45Z",
+ "generated_utc": "2026-12-20T13:44:37Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.149,
- "event_risk": 0.0,
+ "bias": -0.148,
+ "event_risk": 0.026,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
  "reasons": [
   "Alerta on-chain alta: Ballena dormida movió 1,000 BTC con ≥5 años (1,000 con ≥10); el input más viejo tenía 10.7 años."
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "id": "pce-2026-12-23",
+   "utc": "2026-12-23T13:30:00Z",
+   "title_es": "Ingreso y gasto personal / PCE EE.UU. (nov-2026)",
+   "category": "MACRO_DATA",
+   "status": "confirmed",
+   "magnitud": 0.279,
+   "riesgo": 0.015,
+   "ventana": [
+    "2026-12-23T11:30:00Z",
+    "2026-12-23T14:30:00Z"
+   ],
+   "en_ventana": false
+  },
+  {
+   "id": "gdp-2026-12-23",
+   "utc": "2026-12-23T13:30:00Z",
+   "title_es": "PIB EE.UU. 3T-2026 (estimación tercera)",
+   "category": "MACRO_DATA",
+   "status": "confirmed",
+   "magnitud": 0.204,
+   "riesgo": 0.011,
+   "ventana": [
+    "2026-12-23T11:30:00Z",
+    "2026-12-23T14:30:00Z"
+   ],
+   "en_ventana": false
+  }
+ ],
  "recent": [
   {
    "id": "news-stablecoin-issuer-circle-plans-brazil-office-2026-12-14",
@@ -21,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.176,
+   "aporte": 0.175,
    "fuente": "noticia"
   },
   {
@@ -57,7 +86,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.098,
+   "aporte": 0.097,
    "fuente": "noticia"
   },
   {
@@ -66,7 +95,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.09,
+   "aporte": -0.089,
    "fuente": "noticia"
   },
   {
