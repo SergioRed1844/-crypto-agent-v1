@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T01:24:28Z",
+ "generated_utc": "2026-12-20T02:04:56Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.185,
+   "aporte": 0.184,
    "fuente": "noticia"
   },
   {
@@ -48,7 +48,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.106,
+   "aporte": -0.105,
    "fuente": "noticia"
   },
   {
