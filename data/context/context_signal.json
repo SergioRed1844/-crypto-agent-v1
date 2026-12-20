@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-20T13:54:45Z",
+ "generated_utc": "2026-12-20T14:53:48Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.148,
- "event_risk": 0.026,
+ "bias": -0.147,
+ "event_risk": 0.028,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.015,
+   "riesgo": 0.016,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.011,
+   "riesgo": 0.012,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.175,
+   "aporte": 0.174,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.139,
+   "aporte": 0.138,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.136,
+   "aporte": -0.135,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.072,
+   "aporte": -0.071,
    "fuente": "noticia"
   },
   {
