@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-20T04:08:24Z",
+ "generated_utc": "2026-12-20T05:02:22Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.156,
+ "bias": -0.155,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -30,7 +30,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.143,
+   "aporte": 0.142,
    "fuente": "noticia"
   },
   {
@@ -39,7 +39,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.14,
+   "aporte": -0.139,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.078,
+   "aporte": -0.077,
    "fuente": "noticia"
   },
   {
@@ -186,6 +186,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.28
+  "stablecoins_30d_pct": -1.27
  }
 }
