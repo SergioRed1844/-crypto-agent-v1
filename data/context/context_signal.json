@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-20T01:06:08Z",
+ "generated_utc": "2026-12-20T01:24:28Z",
  "state": "RISK_OFF",
  "veto_entries": true,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.0,
- "bias": -0.16,
+ "bias": -0.159,
  "event_risk": 0.0,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -75,7 +75,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.08,
+   "aporte": -0.079,
    "fuente": "noticia"
   },
   {
@@ -84,7 +84,7 @@
    "title_es": "Elizabeth Warren mantiene postura crítica frente a inversores de Bitcoin",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.065,
+   "aporte": -0.064,
    "fuente": "noticia"
   }
  ],
