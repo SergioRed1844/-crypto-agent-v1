@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-20T19:53:21Z",
+ "generated_utc": "2026-12-20T20:48:57Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.142,
- "event_risk": 0.034,
+ "bias": -0.141,
+ "event_risk": 0.035,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 55,
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.014,
+   "riesgo": 0.015,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.171,
+   "aporte": 0.17,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.096,
+   "aporte": 0.095,
    "fuente": "noticia"
   },
   {
