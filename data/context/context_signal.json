@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-21T17:32:03Z",
+ "generated_utc": "2026-12-21T18:30:53Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.288,
- "event_risk": 0.082,
+ "event_risk": 0.086,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 61,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.049,
+   "riesgo": 0.051,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.036,
+   "riesgo": 0.037,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.246,
+   "aporte": -0.245,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.239,
+   "aporte": -0.238,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.128,
+   "aporte": 0.127,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.09,
+   "aporte": 0.089,
    "fuente": "noticia"
   },
   {
@@ -113,7 +113,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.057,
+   "aporte": -0.056,
    "fuente": "noticia"
   }
  ],
@@ -129,6 +129,6 @@
    "fear_greed": 14
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.92
+  "stablecoins_30d_pct": -0.91
  }
 }
