@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T13:34:52Z",
+ "updated_utc": "2026-12-21T14:34:00Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14235,6 +14235,27 @@
    "confidence": 0.85,
    "origin": "gemini/GDELT",
    "id": "news-bitcoin-slips-below-46k-after-902m-in-weekly-etf-o-2026-12-21",
+   "date": "2026-12-21",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "13:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-21T13:15:00Z"
+  },
+  {
+   "category": "CRYPTO_REGULATION",
+   "subcategory": "BROKER_REGULATION",
+   "country": "HK",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
+   "source_url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+   "source_title": "cointelegraph.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-hong-kong-tells-crypto-brokers-to-halt-withdrawals-2026-12-21",
    "date": "2026-12-21",
    "status": "happened",
    "scheduled": false,
