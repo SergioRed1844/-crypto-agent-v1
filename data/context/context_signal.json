@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-21T07:42:37Z",
- "state": "CAUTION",
+ "generated_utc": "2026-12-21T08:38:49Z",
+ "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.5,
+ "size_mult": 0.971,
  "bias": -0.132,
- "event_risk": 0.055,
- "extra_confluence": 2,
+ "event_risk": 0.057,
+ "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
  "reasons": [
-  "Precaución: alerta on-chain media"
+  "Contexto neutral: sesgo -0.13, riesgo de evento 0.06"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.032,
+   "riesgo": 0.034,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.024,
+   "riesgo": 0.025,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.163,
+   "aporte": 0.162,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.129,
+   "aporte": -0.128,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.097,
+   "aporte": -0.096,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.062,
+   "aporte": -0.061,
    "fuente": "noticia"
   },
   {
@@ -117,43 +117,8 @@
    "fuente": "noticia"
   }
  ],
- "alerts": [
-  {
-   "id": "DORMANT_WHALE-1993e1254a4e2a9fbd2785308a6891942dbb82459d040aec24ed4649c04e5302",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "1993e1254a4e2a9fbd2785308a6891942dbb82459d040aec24ed4649c04e5302",
-   "block_height": 980895,
-   "block_time_utc": "2026-12-20T07:09:34Z",
-   "detected_utc": "2026-12-20T07:59:42Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.81,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/1993e1254a4e2a9fbd2785308a6891942dbb82459d040aec24ed4649c04e5302",
-   "action": "CAUTION"
-  },
-  {
-   "id": "DORMANT_WHALE-c35684e8e0f7145731375d6b1b15a34ad5a6e6df226bb6a82d086d6f8df9eff0",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "c35684e8e0f7145731375d6b1b15a34ad5a6e6df226bb6a82d086d6f8df9eff0",
-   "block_height": 980897,
-   "block_time_utc": "2026-12-20T07:37:30Z",
-   "detected_utc": "2026-12-20T07:59:57Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.81,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/c35684e8e0f7145731375d6b1b15a34ad5a6e6df226bb6a82d086d6f8df9eff0",
-   "action": "CAUTION"
-  }
- ],
- "cause": "onchain",
+ "alerts": [],
+ "cause": "none",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
