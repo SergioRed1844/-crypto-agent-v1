@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-21T08:38:49Z",
+ "generated_utc": "2026-12-21T09:37:53Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.971,
- "bias": -0.132,
- "event_risk": 0.057,
+ "size_mult": 0.97,
+ "bias": -0.131,
+ "event_risk": 0.06,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 55,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.034,
+   "riesgo": 0.035,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.025,
+   "riesgo": 0.026,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.162,
+   "aporte": 0.161,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.083,
+   "aporte": -0.082,
    "fuente": "noticia"
   },
   {
