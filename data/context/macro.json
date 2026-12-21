@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T00:48:15Z",
+ "generated_utc": "2026-12-21T01:48:59Z",
  "fear_greed": {
   "value": 14,
   "label": "Extreme Fear",
@@ -7,9 +7,9 @@
   "avg_30d": 9.5
  },
  "stablecoins": {
-  "total_usd": 279004693427,
-  "chg_7d_pct": -0.74,
-  "chg_30d_pct": -1.26
+  "total_usd": 279123141833,
+  "chg_7d_pct": -0.69,
+  "chg_30d_pct": -0.9
  },
  "fred": {
   "status": "sin FRED_API_KEY"
@@ -48,7 +48,7 @@
     "Yes": 0.0005,
     "No": 0.9995
    },
-   "volume": 55194642.494073,
+   "volume": 55194647.654073,
    "slug": "presidential-election-winner-2028"
   }
  },
