@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T14:27:13.131390+00:00",
+ "generado": "2026-12-21T19:33:36.067659+00:00",
  "resumen": {
   "todas": {
    "n": 23,
@@ -199,9 +199,9 @@
     "pos_pct": 0.39
    },
    "u15_exceso_fin": {
-    "mediana": -0.4009,
+    "mediana": -0.3982,
     "n": 22,
-    "pos_pct": 0.27
+    "pos_pct": 0.32
    },
    "u20_dia": {
     "mediana": 47.0,
@@ -214,7 +214,7 @@
     "pos_pct": 0.04
    },
    "u20_a_fin": {
-    "mediana": -0.1738,
+    "mediana": -0.1173,
     "n": 22,
     "pos_pct": 0.45
    },
@@ -226,7 +226,7 @@
    "u20_exceso_fin": {
     "mediana": -0.2709,
     "n": 21,
-    "pos_pct": 0.38
+    "pos_pct": 0.33
    },
    "u25_dia": {
     "mediana": 65.5,
@@ -329,7 +329,7 @@
     "pos_pct": 0.11
    },
    "u35_exceso_fin": {
-    "mediana": -0.124,
+    "mediana": -0.1481,
     "n": 9,
     "pos_pct": 0.33
    }
@@ -842,9 +842,9 @@
     "pos_pct": 0.19
    },
    "u15_exceso_fin": {
-    "mediana": -0.4975,
+    "mediana": -0.4779,
     "n": 16,
-    "pos_pct": 0.12
+    "pos_pct": 0.19
    },
    "u20_dia": {
     "mediana": 43.0,
@@ -867,9 +867,9 @@
     "pos_pct": 0.13
    },
    "u20_exceso_fin": {
-    "mediana": -0.413,
+    "mediana": -0.3971,
     "n": 15,
-    "pos_pct": 0.27
+    "pos_pct": 0.2
    },
    "u25_dia": {
     "mediana": 67.0,
@@ -952,7 +952,7 @@
     "pos_pct": 0.0
    },
    "u30_exceso_fin": {
-    "mediana": -0.4711,
+    "mediana": -0.4856,
     "n": 11,
     "pos_pct": 0.18
    },
@@ -962,7 +962,7 @@
     "pos_pct": 0.0
    },
    "u35_a_fin": {
-    "mediana": -0.065,
+    "mediana": -0.0542,
     "n": 8,
     "pos_pct": 0.25
    },
@@ -972,7 +972,7 @@
     "pos_pct": 0.0
    },
    "u35_exceso_fin": {
-    "mediana": -0.2641,
+    "mediana": -0.2762,
     "n": 8,
     "pos_pct": 0.25
    }
@@ -1180,7 +1180,7 @@
     "pos_pct": 0.0
    },
    "u20_a_fin": {
-    "mediana": -0.1895,
+    "mediana": -0.0766,
     "n": 13,
     "pos_pct": 0.46
    },
@@ -1190,9 +1190,9 @@
     "pos_pct": 0.31
    },
    "u20_exceso_fin": {
-    "mediana": -0.2172,
+    "mediana": -0.1576,
     "n": 13,
-    "pos_pct": 0.38
+    "pos_pct": 0.31
    },
    "u25_dia": {
     "mediana": 87.5,
@@ -1210,7 +1210,7 @@
     "pos_pct": 0.58
    },
    "d1_a_fin_25": {
-    "mediana": -0.2295,
+    "mediana": -0.2376,
     "n": 12,
     "pos_pct": 0.33
    },
@@ -1592,7 +1592,7 @@
     "pos_pct": 0.4
    },
    "u30_exceso_fin": {
-    "mediana": -0.5622,
+    "mediana": -0.5649,
     "n": 4,
     "pos_pct": 0.0
    },
@@ -1602,17 +1602,17 @@
     "pos_pct": 0.0
    },
    "u35_a_fin": {
-    "mediana": -0.3753,
+    "mediana": -0.3715,
     "n": 2,
     "pos_pct": 0.0
    },
    "d1_a_fin_35": {
-    "mediana": -0.5034,
+    "mediana": -0.5007,
     "n": 2,
     "pos_pct": 0.0
    },
    "u35_exceso_fin": {
-    "mediana": -0.5022,
+    "mediana": -0.5109,
     "n": 2,
     "pos_pct": 0.0
    }
@@ -1645,7 +1645,7 @@
     "pos_pct": 0.33
    },
    "exceso_1s": {
-    "mediana": 0.0162,
+    "mediana": 0.0161,
     "n": 3,
     "pos_pct": 0.67
    },
@@ -1795,9 +1795,9 @@
     "pos_pct": 0.33
    },
    "u15_exceso_fin": {
-    "mediana": -0.5544,
+    "mediana": -0.5423,
     "n": 3,
-    "pos_pct": 0.0
+    "pos_pct": 0.33
    },
    "u20_dia": {
     "mediana": 63.0,
@@ -1810,17 +1810,17 @@
     "pos_pct": 0.33
    },
    "u20_a_fin": {
-    "mediana": -0.3592,
+    "mediana": -0.3311,
     "n": 2,
     "pos_pct": 0.0
    },
    "d1_a_fin_20": {
-    "mediana": -0.4961,
+    "mediana": -0.4784,
     "n": 2,
     "pos_pct": 0.0
    },
    "u20_exceso_fin": {
-    "mediana": -0.5,
+    "mediana": -0.492,
     "n": 2,
     "pos_pct": 0.0
    },
@@ -1835,17 +1835,17 @@
     "pos_pct": 0.0
    },
    "u25_a_fin": {
-    "mediana": -0.3016,
+    "mediana": -0.2738,
     "n": 2,
     "pos_pct": 0.0
    },
    "d1_a_fin_25": {
-    "mediana": -0.4961,
+    "mediana": -0.4784,
     "n": 2,
     "pos_pct": 0.0
    },
    "u25_exceso_fin": {
-    "mediana": -0.4677,
+    "mediana": -0.4599,
     "n": 2,
     "pos_pct": 0.0
    },
@@ -1890,17 +1890,17 @@
     "pos_pct": 0.0
    },
    "u30_a_fin": {
-    "mediana": 0.0476,
+    "mediana": 0.097,
     "n": 2,
     "pos_pct": 0.5
    },
    "d1_a_fin_30": {
-    "mediana": -0.4961,
+    "mediana": -0.4784,
     "n": 2,
     "pos_pct": 0.0
    },
    "u30_exceso_fin": {
-    "mediana": -0.2019,
+    "mediana": -0.1891,
     "n": 2,
     "pos_pct": 0.0
    }
@@ -2680,17 +2680,17 @@
     "pos_pct": 0.12
    },
    "u15_a_fin": {
-    "mediana": -0.3535,
+    "mediana": -0.3255,
     "n": 8,
     "pos_pct": 0.12
    },
    "d1_a_fin_15": {
-    "mediana": -0.477,
+    "mediana": -0.4548,
     "n": 8,
     "pos_pct": 0.0
    },
    "u15_exceso_fin": {
-    "mediana": -0.4396,
+    "mediana": -0.4174,
     "n": 8,
     "pos_pct": 0.0
    },
@@ -2710,14 +2710,14 @@
     "pos_pct": 0.25
    },
    "d1_a_fin_20": {
-    "mediana": -0.477,
+    "mediana": -0.4548,
     "n": 8,
     "pos_pct": 0.0
    },
    "u20_exceso_fin": {
     "mediana": -0.3117,
     "n": 8,
-    "pos_pct": 0.25
+    "pos_pct": 0.12
    },
    "u25_dia": {
     "mediana": 74.0,
@@ -2800,7 +2800,7 @@
     "pos_pct": 0.0
    },
    "u30_exceso_fin": {
-    "mediana": -0.315,
+    "mediana": -0.3222,
     "n": 6,
     "pos_pct": 0.33
    },
@@ -2820,7 +2820,7 @@
     "pos_pct": 0.0
    },
    "u35_exceso_fin": {
-    "mediana": -0.1097,
+    "mediana": -0.1217,
     "n": 6,
     "pos_pct": 0.33
    }
@@ -3055,7 +3055,7 @@
     "pos_pct": 0.25
    },
    "u25_exceso_fin": {
-    "mediana": -0.5993,
+    "mediana": -0.6008,
     "n": 4,
     "pos_pct": 0.25
    },
@@ -3115,7 +3115,7 @@
     "pos_pct": 0.0
    },
    "u30_exceso_fin": {
-    "mediana": -0.6345,
+    "mediana": -0.6399,
     "n": 3,
     "pos_pct": 0.0
    },
@@ -3125,17 +3125,17 @@
     "pos_pct": 0.0
    },
    "u35_a_fin": {
-    "mediana": -0.3753,
+    "mediana": -0.3715,
     "n": 2,
     "pos_pct": 0.0
    },
    "d1_a_fin_35": {
-    "mediana": -0.5034,
+    "mediana": -0.5007,
     "n": 2,
     "pos_pct": 0.0
    },
    "u35_exceso_fin": {
-    "mediana": -0.5022,
+    "mediana": -0.5109,
     "n": 2,
     "pos_pct": 0.0
    }
@@ -3320,7 +3320,7 @@
     "pos_pct": 0.4
    },
    "d1_a_fin_15": {
-    "mediana": -0.2295,
+    "mediana": -0.2376,
     "n": 10,
     "pos_pct": 0.3
    },
@@ -3340,19 +3340,19 @@
     "pos_pct": 0.0
    },
    "u20_a_fin": {
-    "mediana": -0.0091,
+    "mediana": 0.037,
     "n": 10,
     "pos_pct": 0.5
    },
    "d1_a_fin_20": {
-    "mediana": -0.2295,
+    "mediana": -0.2376,
     "n": 10,
     "pos_pct": 0.3
    },
    "u20_exceso_fin": {
-    "mediana": -0.0978,
+    "mediana": -0.083,
     "n": 10,
-    "pos_pct": 0.5
+    "pos_pct": 0.4
    },
    "u25_dia": {
     "mediana": 156.0,
@@ -3365,12 +3365,12 @@
     "pos_pct": 0.0
    },
    "u25_a_fin": {
-    "mediana": 0.2419,
+    "mediana": 0.2289,
     "n": 8,
     "pos_pct": 0.62
    },
    "d1_a_fin_25": {
-    "mediana": -0.2295,
+    "mediana": -0.2376,
     "n": 8,
     "pos_pct": 0.25
    },
@@ -3445,7 +3445,7 @@
     "pos_pct": 0.0
    },
    "u35_a_fin": {
-    "mediana": 0.4082,
+    "mediana": 0.3833,
     "n": 5,
     "pos_pct": 0.6
    },
@@ -3644,9 +3644,9 @@
     "pos_pct": 0.56
    },
    "u15_exceso_fin": {
-    "mediana": -0.4567,
+    "mediana": -0.461,
     "n": 8,
-    "pos_pct": 0.25
+    "pos_pct": 0.38
    },
    "u20_dia": {
     "mediana": 24.0,
@@ -3754,7 +3754,7 @@
     "pos_pct": 0.43
    },
    "u30_exceso_fin": {
-    "mediana": -0.4941,
+    "mediana": -0.5014,
     "n": 6,
     "pos_pct": 0.33
    },
@@ -3764,12 +3764,12 @@
     "pos_pct": 0.0
    },
    "u35_a_fin": {
-    "mediana": -0.1938,
+    "mediana": -0.183,
     "n": 4,
     "pos_pct": 0.0
    },
    "d1_a_fin_35": {
-    "mediana": -0.5385,
+    "mediana": -0.5357,
     "n": 4,
     "pos_pct": 0.0
    },
@@ -3958,7 +3958,7 @@
     "pos_pct": 0.25
    },
    "u15_exceso_fin": {
-    "mediana": -0.5451,
+    "mediana": -0.5391,
     "n": 4,
     "pos_pct": 0.25
    },
@@ -3973,7 +3973,7 @@
     "pos_pct": 0.0
    },
    "u20_a_fin": {
-    "mediana": -0.2337,
+    "mediana": -0.2056,
     "n": 4,
     "pos_pct": 0.25
    },
@@ -3983,7 +3983,7 @@
     "pos_pct": 0.25
    },
    "u20_exceso_fin": {
-    "mediana": -0.4744,
+    "mediana": -0.4665,
     "n": 4,
     "pos_pct": 0.25
    },
@@ -3998,7 +3998,7 @@
     "pos_pct": 0.5
    },
    "u25_a_fin": {
-    "mediana": -0.2726,
+    "mediana": -0.259,
     "n": 4,
     "pos_pct": 0.25
    },
@@ -4008,7 +4008,7 @@
     "pos_pct": 0.25
    },
    "u25_exceso_fin": {
-    "mediana": -0.4677,
+    "mediana": -0.4599,
     "n": 4,
     "pos_pct": 0.25
    },
@@ -4073,10 +4073,10 @@
   "SPCX": {
    "shortName": "Space Exploration Technologies ",
    "currency": "USD",
-   "marketCap": 1999268610048,
-   "trailingPE": 613.37506,
-   "forwardPE": 53.68063,
-   "priceToSalesTrailing12Months": 62.393303,
+   "marketCap": 2070457614336,
+   "trailingPE": 635.2158,
+   "forwardPE": 55.592068,
+   "priceToSalesTrailing12Months": 64.614975,
    "revenueGrowth": 1.614,
    "earningsGrowth": null,
    "grossMargins": 0.56755,
@@ -4087,27 +4087,27 @@
    "sharesOutstanding": 8246541218,
    "beta": null,
    "recommendationMean": 1.7381,
-   "targetMeanPrice": 252.41846,
+   "targetMeanPrice": 252.16205,
    "numberOfAnalystOpinions": 39,
    "fiftyTwoWeekHigh": 225.64,
    "fiftyTwoWeekLow": 104.83,
-   "regularMarketPrice": 147.21,
-   "regularMarketOpen": 150.525,
-   "regularMarketDayHigh": 151.0,
-   "regularMarketDayLow": 144.3301,
-   "regularMarketPreviousClose": 149.25,
-   "regularMarketChangePercent": -1.36683,
-   "regularMarketVolume": 117479173,
+   "regularMarketPrice": 152.4518,
+   "regularMarketOpen": 154.9,
+   "regularMarketDayHigh": 156.76,
+   "regularMarketDayLow": 150.83,
+   "regularMarketPreviousClose": 154.0,
+   "regularMarketChangePercent": -1.0052402,
+   "regularMarketVolume": 69092750,
    "earningsTimestamp": 1792526400,
    "isEarningsDateEstimate": true
   },
   "ANT": {
    "shortName": "Anthropic, PBC",
    "currency": "USD",
-   "marketCap": 1756376727552,
+   "marketCap": 1948186705920,
    "trailingPE": null,
-   "forwardPE": -298.46,
-   "priceToSalesTrailing12Months": 49.781097,
+   "forwardPE": -349.56204,
+   "priceToSalesTrailing12Months": 55.21758,
    "revenueGrowth": 11.269,
    "earningsGrowth": null,
    "grossMargins": 0.22261,
@@ -4117,28 +4117,28 @@
    "totalRevenue": 35282001920,
    "sharesOutstanding": 7730103996,
    "beta": null,
-   "recommendationMean": 1.5,
-   "targetMeanPrice": 148.29668,
-   "numberOfAnalystOpinions": 42,
-   "fiftyTwoWeekHigh": 134.57,
+   "recommendationMean": 1.47826,
+   "targetMeanPrice": 149.05591,
+   "numberOfAnalystOpinions": 44,
+   "fiftyTwoWeekHigh": 155.99,
    "fiftyTwoWeekLow": 73.85,
-   "regularMarketPrice": 131.4,
-   "regularMarketOpen": 132.77,
-   "regularMarketDayHigh": 134.57,
-   "regularMarketDayLow": 125.36,
-   "regularMarketPreviousClose": 129.22,
-   "regularMarketChangePercent": 1.68704,
-   "regularMarketVolume": 142323792,
+   "regularMarketPrice": 145.7499,
+   "regularMarketOpen": 150.635,
+   "regularMarketDayHigh": 150.7094,
+   "regularMarketDayLow": 136.66,
+   "regularMarketPreviousClose": 155.07,
+   "regularMarketChangePercent": -6.010642,
+   "regularMarketVolume": 172173493,
    "earningsTimestamp": null,
    "isEarningsDateEstimate": null
   },
   "TSLA": {
    "shortName": "Tesla, Inc.",
    "currency": "USD",
-   "marketCap": 1437064757248,
-   "trailingPE": 403.95557,
-   "forwardPE": 167.92688,
-   "priceToSalesTrailing12Months": 13.875299,
+   "marketCap": 1555015008256,
+   "trailingPE": 437.1111,
+   "forwardPE": 181.70985,
+   "priceToSalesTrailing12Months": 15.014146,
    "revenueGrowth": -0.002,
    "earningsGrowth": -0.436,
    "grossMargins": 0.19285999,
@@ -4149,17 +4149,17 @@
    "sharesOutstanding": 3952757946,
    "beta": 1.713,
    "recommendationMean": 2.31915,
-   "targetMeanPrice": 406.72208,
+   "targetMeanPrice": 406.90814,
    "numberOfAnalystOpinions": 43,
    "fiftyTwoWeekHigh": 498.83,
    "fiftyTwoWeekLow": 297.38,
-   "regularMarketPrice": 363.56,
-   "regularMarketOpen": 371.61,
-   "regularMarketDayHigh": 371.61,
-   "regularMarketDayLow": 358.93,
-   "regularMarketPreviousClose": 366.18,
-   "regularMarketChangePercent": -0.715494,
-   "regularMarketVolume": 27153540,
+   "regularMarketPrice": 393.4,
+   "regularMarketOpen": 401.52,
+   "regularMarketDayHigh": 406.2,
+   "regularMarketDayLow": 392.9121,
+   "regularMarketPreviousClose": 393.33,
+   "regularMarketChangePercent": 0.017798623,
+   "regularMarketVolume": 19058978,
    "earningsTimestamp": 1792612800,
    "isEarningsDateEstimate": true
   },
@@ -4168,9 +4168,9 @@
    "fecha_max": "2026-06-16",
    "min": 108.27,
    "fecha_min": "2026-08-05",
-   "ultimo": 147.21,
-   "vs_max": -0.3036,
-   "vol_anual": 0.773,
+   "ultimo": 152.43,
+   "vs_max": -0.2789,
+   "vol_anual": 0.766,
    "cierres_mensuales": {
     "2026-06-30": 170.86,
     "2026-07-31": 108.37,
@@ -4178,12 +4178,9 @@
     "2026-09-30": 150.86,
     "2026-10-31": 134.72,
     "2026-11-30": 137.92,
-    "2026-12-31": 147.21
+    "2026-12-31": 152.43
    },
    "ultimos_15": {
-    "2026-11-25": 127.44,
-    "2026-11-27": 133.59,
-    "2026-11-30": 137.92,
     "2026-12-01": 137.5,
     "2026-12-02": 139.87,
     "2026-12-03": 138.74,
@@ -4195,21 +4192,21 @@
     "2026-12-11": 144.76,
     "2026-12-14": 146.95,
     "2026-12-15": 149.25,
-    "2026-12-16": 147.21
+    "2026-12-16": 147.21,
+    "2026-12-17": 152.41,
+    "2026-12-18": 154.0,
+    "2026-12-21": 152.43
    }
   },
   "TSLA_SPCX": {
-   "corr_diaria": 0.355,
-   "beta_tsla_a_spcx": 0.257,
-   "razon_hoy": 2.4697,
+   "corr_diaria": 0.359,
+   "beta_tsla_a_spcx": 0.261,
+   "razon_hoy": 2.5809,
    "razon_rango": [
     1.9143,
     3.2449
    ],
    "razon_ultimos_15": {
-    "2026-11-25": 2.9829,
-    "2026-11-27": 2.9942,
-    "2026-11-30": 2.9998,
     "2026-12-01": 3.087,
     "2026-12-02": 3.0356,
     "2026-12-03": 3.0616,
@@ -4221,21 +4218,12 @@
     "2026-12-11": 2.4121,
     "2026-12-14": 2.4673,
     "2026-12-15": 2.4535,
-    "2026-12-16": 2.4697
+    "2026-12-16": 2.4697,
+    "2026-12-17": 2.4672,
+    "2026-12-18": 2.5541,
+    "2026-12-21": 2.5809
    },
    "ret_ultimos_15": {
-    "2026-11-25": [
-     -0.0119,
-     0.0129
-    ],
-    "2026-11-27": [
-     0.0509,
-     0.0471
-    ],
-    "2026-11-30": [
-     0.0337,
-     0.0319
-    ],
     "2026-12-01": [
      0.0256,
      -0.003
@@ -4283,15 +4271,27 @@
     "2026-12-16": [
      -0.0072,
      -0.0138
+    ],
+    "2026-12-17": [
+     0.0337,
+     0.0347
+    ],
+    "2026-12-18": [
+     0.045,
+     0.0104
+    ],
+    "2026-12-21": [
+     0.0002,
+     -0.0102
     ]
    }
   },
   "TSLA_serie": {
-   "ultimo": 363.56,
+   "ultimo": 393.4,
    "max_2026": 451.67,
    "min_2026": 298.32,
-   "ytd": -0.1701,
-   "vol_anual": 0.493
+   "ytd": -0.102,
+   "vol_anual": 0.494
   },
   "solarcity_2016": {
    "2016-06-15": 14.513,
@@ -4320,13 +4320,13 @@
   "solarcity_dia_anuncio": -0.1045,
   "solarcity_a_1a": 0.7422,
   "ANT_intradia": {
-   "primer": 132.77,
-   "hora_primer": "2026-12-16 09:30:00-05:00",
-   "max": 134.57,
-   "min": 125.36,
-   "ultimo": 131.48,
-   "hora_ultimo": "2026-12-16 15:55:00-05:00",
-   "volumen": 214045334
+   "primer": 150.63,
+   "hora_primer": "2026-12-21 09:30:00-05:00",
+   "max": 150.68,
+   "min": 136.66,
+   "ultimo": 145.74,
+   "hora_ultimo": "2026-12-21 14:30:00-05:00",
+   "volumen": 630779377
   }
  },
  "filas": [
@@ -4345,11 +4345,11 @@
    "primer_dia": "2008-03-19",
    "apertura_d1": 0.3523,
    "cierre_d1": 0.2841,
-   "dias": 4717,
-   "hoy_vs_oferta": 37.0873,
-   "hoy_vs_cierre_d1": 32.8683,
-   "ultimo": 418.96,
-   "ultima_fecha": "2026-12-16",
+   "dias": 4720,
+   "hoy_vs_oferta": 38.2968,
+   "hoy_vs_cierre_d1": 33.9439,
+   "ultimo": 432.265,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.1135,
    "desde_oferta_1s": 0.4298,
    "exceso_1s": 0.0874,
@@ -4421,11 +4421,11 @@
    "primer_dia": "2010-11-18",
    "apertura_d1": 0.0606,
    "cierre_d1": 0.0361,
-   "dias": 4043,
-   "hoy_vs_oferta": 1.5015,
-   "hoy_vs_cierre_d1": 2.2664,
-   "ultimo": 82.55,
-   "ultima_fecha": "2026-12-16",
+   "dias": 4046,
+   "hoy_vs_oferta": 1.7352,
+   "hoy_vs_cierre_d1": 2.5715,
+   "ultimo": 90.26,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.0114,
    "desde_oferta_1s": 0.0242,
    "exceso_1s": -0.0018,
@@ -4501,11 +4501,11 @@
    "primer_dia": "2012-05-18",
    "apertura_d1": 0.1066,
    "cierre_d1": 0.0061,
-   "dias": 3666,
-   "hoy_vs_oferta": 16.8397,
-   "hoy_vs_cierre_d1": 16.9159,
-   "ultimo": 677.91,
-   "ultima_fecha": "2026-12-16",
+   "dias": 3669,
+   "hoy_vs_oferta": 18.0174,
+   "hoy_vs_cierre_d1": 18.0986,
+   "ultimo": 722.66,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.1653,
    "desde_oferta_1s": -0.1603,
    "exceso_1s": -0.1802,
@@ -4521,7 +4521,7 @@
    "desde_cierre_1a": -0.3419,
    "desde_oferta_1a": -0.3379,
    "exceso_1a": -0.4966,
-   "desde_cierre_2a": 0.5831,
+   "desde_cierre_2a": 0.583,
    "desde_oferta_2a": 0.5926,
    "exceso_2a": 0.0388,
    "desde_cierre_3a": 1.1067,
@@ -4559,7 +4559,7 @@
    "d1_a_fin_30": 1.1067,
    "u30_exceso_fin": 1.1998,
    "u35_dia": null,
-   "entrada_dia1_a_2a": 0.5831,
+   "entrada_dia1_a_2a": 0.583,
    "entrada_dia1_a_3a": 1.1067,
    "entrada_post_reporte_d63_a_2a": 2.1769,
    "entrada_post_reporte_d63_a_3a": 3.2278,
@@ -4581,11 +4581,11 @@
    "primer_dia": "2014-09-19",
    "apertura_d1": 0.3632,
    "cierre_d1": 0.3807,
-   "dias": 3079,
-   "hoy_vs_oferta": 0.2194,
-   "hoy_vs_cierre_d1": -0.0615,
-   "ultimo": 82.92,
-   "ultima_fecha": "2026-12-16",
+   "dias": 3082,
+   "hoy_vs_oferta": 0.2518,
+   "hoy_vs_cierre_d1": -0.0366,
+   "ultimo": 85.1205,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.0365,
    "desde_oferta_1s": 0.3303,
    "exceso_1s": -0.0229,
@@ -4616,7 +4616,7 @@
    "peor_caida_desde_pico_1a": -0.4888,
    "lockup_ventana_-10_+10": -0.0366,
    "lockup_-20_a_0": -0.0248,
-   "condicion_hoy": 22,
+   "condicion_hoy": 16,
    "temp_pts": 5,
    "u15_dia": 107,
    "u15_vs_cierre_d1": -0.098,
@@ -4665,11 +4665,11 @@
    "primer_dia": "2018-12-19",
    "apertura_d1": -0.0247,
    "cierre_d1": -0.1453,
-   "dias": 1948,
-   "hoy_vs_oferta": 0.626,
-   "hoy_vs_cierre_d1": 1.869,
-   "ultimo": 243.9,
-   "ultima_fecha": "2026-12-17",
+   "dias": 1950,
+   "hoy_vs_oferta": NaN,
+   "hoy_vs_cierre_d1": NaN,
+   "ultimo": NaN,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.0172,
    "desde_oferta_1s": -0.1307,
    "exceso_1s": 0.1046,
@@ -4745,11 +4745,11 @@
    "primer_dia": "2019-12-11",
    "apertura_d1": 0.1,
    "cierre_d1": 0.1,
-   "dias": 1752,
-   "hoy_vs_oferta": -0.0154,
-   "hoy_vs_cierre_d1": 0.2255,
-   "ultimo": 26.04,
-   "ultima_fecha": "2026-12-17",
+   "dias": 1754,
+   "hoy_vs_oferta": -0.0078,
+   "hoy_vs_cierre_d1": 0.2349,
+   "ultimo": 26.24,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.0426,
    "desde_oferta_1s": 0.1469,
    "exceso_1s": NaN,
@@ -4780,7 +4780,7 @@
    "peor_caida_desde_pico_1a": -0.2684,
    "lockup_ventana_-10_+10": 0.0248,
    "lockup_-20_a_0": 0.0688,
-   "condicion_hoy": 33,
+   "condicion_hoy": 30,
    "temp_pts": 10,
    "u15_dia": 0,
    "u15_vs_cierre_d1": 0.0,
@@ -4825,11 +4825,11 @@
    "primer_dia": "2021-11-10",
    "apertura_d1": 0.3686,
    "cierre_d1": 0.2914,
-   "dias": 1280,
-   "hoy_vs_oferta": -0.8506,
-   "hoy_vs_cierre_d1": -0.8843,
-   "ultimo": 11.65,
-   "ultima_fecha": "2026-12-16",
+   "dias": 1283,
+   "hoy_vs_oferta": -0.8248,
+   "hoy_vs_cierre_d1": -0.8643,
+   "ultimo": 13.6688,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.4501,
    "desde_oferta_1s": 0.8727,
    "exceso_1s": 0.4361,
@@ -4905,11 +4905,11 @@
    "primer_dia": "2022-09-30",
    "apertura_d1": 0.0048,
    "cierre_d1": 0.0,
-   "dias": 1074,
-   "hoy_vs_oferta": -0.4536,
-   "hoy_vs_cierre_d1": -0.3876,
-   "ultimo": 45.08,
-   "ultima_fecha": "2026-12-17",
+   "dias": 1076,
+   "hoy_vs_oferta": -0.441,
+   "hoy_vs_cierre_d1": -0.3735,
+   "ultimo": 46.12,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.1166,
    "desde_oferta_1s": 0.1166,
    "exceso_1s": 0.1022,
@@ -4989,14 +4989,14 @@
    "primer_dia": "2019-05-10",
    "apertura_d1": -0.0667,
    "cierre_d1": -0.0762,
-   "dias": 1912,
-   "hoy_vs_oferta": 0.2956,
-   "hoy_vs_cierre_d1": 0.4025,
-   "ultimo": 58.3,
-   "ultima_fecha": "2026-12-16",
+   "dias": 1915,
+   "hoy_vs_oferta": 0.3373,
+   "hoy_vs_cierre_d1": 0.4477,
+   "ultimo": 60.18,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.0082,
    "desde_oferta_1s": -0.0687,
-   "exceso_1s": 0.0162,
+   "exceso_1s": 0.0161,
    "desde_cierre_1m": 0.0212,
    "desde_oferta_1m": -0.0567,
    "exceso_1m": 0.0183,
@@ -5069,11 +5069,11 @@
    "primer_dia": "2019-03-29",
    "apertura_d1": 0.2129,
    "cierre_d1": 0.0874,
-   "dias": 1941,
-   "hoy_vs_oferta": -0.7989,
-   "hoy_vs_cierre_d1": -0.815,
-   "ultimo": 14.48,
-   "ultima_fecha": "2026-12-16",
+   "dias": 1944,
+   "hoy_vs_oferta": -0.7911,
+   "hoy_vs_cierre_d1": -0.8079,
+   "ultimo": 15.04,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.049,
    "desde_oferta_1s": 0.034,
    "exceso_1s": -0.0691,
@@ -5153,14 +5153,14 @@
    "primer_dia": "2020-09-16",
    "apertura_d1": 1.0417,
    "cierre_d1": 1.1161,
-   "dias": 1571,
-   "hoy_vs_oferta": 1.3403,
-   "hoy_vs_cierre_d1": 0.106,
-   "ultimo": 280.84,
-   "ultima_fecha": "2026-12-16",
+   "dias": 1574,
+   "hoy_vs_oferta": 1.472,
+   "hoy_vs_cierre_d1": 0.1682,
+   "ultimo": 296.645,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.1439,
    "desde_oferta_1s": 0.8116,
-   "exceso_1s": -0.1045,
+   "exceso_1s": -0.1046,
    "desde_cierre_1m": -0.0509,
    "desde_oferta_1m": 1.0083,
    "exceso_1m": -0.0783,
@@ -5237,11 +5237,11 @@
    "primer_dia": "2020-12-09",
    "apertura_d1": 0.7843,
    "cierre_d1": 0.8579,
-   "dias": 1512,
-   "hoy_vs_oferta": 0.628,
-   "hoy_vs_cierre_d1": -0.1237,
-   "ultimo": 166.06,
-   "ultima_fecha": "2026-12-16",
+   "dias": 1515,
+   "hoy_vs_oferta": 0.7126,
+   "hoy_vs_cierre_d1": -0.0782,
+   "ultimo": 174.69,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.166,
    "desde_oferta_1s": 0.5495,
    "exceso_1s": -0.1735,
@@ -5272,7 +5272,7 @@
    "peor_caida_desde_pico_1a": -0.4749,
    "lockup_ventana_-10_+10": 0.2591,
    "lockup_-20_a_0": 0.141,
-   "condicion_hoy": 18,
+   "condicion_hoy": 15,
    "temp_pts": 5,
    "u15_dia": 63,
    "u15_vs_cierre_d1": -0.2505,
@@ -5321,11 +5321,11 @@
    "primer_dia": "2020-12-10",
    "apertura_d1": 1.1471,
    "cierre_d1": 1.1281,
-   "dias": 1511,
-   "hoy_vs_oferta": 1.6796,
-   "hoy_vs_cierre_d1": 0.2591,
-   "ultimo": 182.21,
-   "ultima_fecha": "2026-12-16",
+   "dias": 1514,
+   "hoy_vs_oferta": 1.7232,
+   "hoy_vs_cierre_d1": 0.2796,
+   "ultimo": 185.175,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.0162,
    "desde_oferta_1s": 1.1625,
    "exceso_1s": 0.0011,
@@ -5397,11 +5397,11 @@
    "primer_dia": "2023-09-14",
    "apertura_d1": 0.1,
    "cierre_d1": 0.2469,
-   "dias": 818,
-   "hoy_vs_oferta": 2.3488,
-   "hoy_vs_cierre_d1": 1.6858,
-   "ultimo": 170.79,
-   "ultima_fecha": "2026-12-16",
+   "dias": 821,
+   "hoy_vs_oferta": 2.8249,
+   "hoy_vs_cierre_d1": 2.0676,
+   "ultimo": 195.0701,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.1797,
    "desde_oferta_1s": 0.0227,
    "exceso_1s": -0.1467,
@@ -5473,11 +5473,11 @@
    "primer_dia": "2023-10-11",
    "apertura_d1": -0.1087,
    "cierre_d1": -0.1261,
-   "dias": 799,
-   "hoy_vs_oferta": -0.4509,
-   "hoy_vs_cierre_d1": -0.3716,
-   "ultimo": 25.26,
-   "ultima_fecha": "2026-12-16",
+   "dias": 802,
+   "hoy_vs_oferta": -0.4096,
+   "hoy_vs_cierre_d1": -0.3244,
+   "ultimo": 27.16,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.0423,
    "desde_oferta_1s": -0.163,
    "exceso_1s": -0.0287,
@@ -5508,7 +5508,7 @@
    "peor_caida_desde_pico_1a": -0.3097,
    "lockup_ventana_-10_+10": -0.061,
    "lockup_-20_a_0": -0.0557,
-   "condicion_hoy": 40,
+   "condicion_hoy": 36,
    "temp_pts": 10,
    "u15_dia": 0,
    "u15_vs_cierre_d1": 0.0,
@@ -5553,11 +5553,11 @@
    "primer_dia": "2024-03-21",
    "apertura_d1": 0.3824,
    "cierre_d1": 0.4835,
-   "dias": 688,
-   "hoy_vs_oferta": 1.8776,
-   "hoy_vs_cierre_d1": 0.9397,
-   "ultimo": 97.84,
-   "ultima_fecha": "2026-12-16",
+   "dias": 691,
+   "hoy_vs_oferta": 2.3151,
+   "hoy_vs_cierre_d1": 1.2346,
+   "ultimo": 112.715,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.0222,
    "desde_oferta_1s": 0.4506,
    "exceso_1s": -0.0238,
@@ -5589,14 +5589,14 @@
    "temp_pts": 10,
    "u15_dia": 13,
    "u15_vs_cierre_d1": -0.1655,
-   "u15_a_fin": 1.3245,
-   "d1_a_fin_15": 0.9397,
-   "u15_exceso_fin": 0.6675,
+   "u15_a_fin": 1.678,
+   "d1_a_fin_15": 1.2346,
+   "u15_exceso_fin": 0.8248,
    "u20_dia": 16,
    "u20_vs_cierre_d1": -0.207,
-   "u20_a_fin": 1.446,
-   "d1_a_fin_20": 0.9397,
-   "u20_exceso_fin": 0.7216,
+   "u20_a_fin": 1.8179,
+   "d1_a_fin_20": 1.2346,
+   "u20_exceso_fin": 0.884,
    "u25_dia": null,
    "u30_dia": null,
    "u35_dia": null,
@@ -5619,11 +5619,11 @@
    "primer_dia": "2024-07-25",
    "apertura_d1": 0.0513,
    "cierre_d1": 0.0356,
-   "dias": 602,
-   "hoy_vs_oferta": -0.6188,
-   "hoy_vs_cierre_d1": -0.5901,
-   "ultimo": 29.73,
-   "ultima_fecha": "2026-12-16",
+   "dias": 605,
+   "hoy_vs_oferta": -0.6136,
+   "hoy_vs_cierre_d1": -0.5845,
+   "ultimo": 30.14,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.0666,
    "desde_oferta_1s": 0.1046,
    "exceso_1s": 0.0576,
@@ -5655,29 +5655,29 @@
    "temp_pts": 10,
    "u15_dia": 0,
    "u15_vs_cierre_d1": 0.0,
-   "u15_a_fin": -0.5901,
-   "d1_a_fin_15": -0.5901,
-   "u15_exceso_fin": -0.6911,
+   "u15_a_fin": -0.5845,
+   "d1_a_fin_15": -0.5845,
+   "u15_exceso_fin": -0.7025,
    "u20_dia": 47,
    "u20_vs_cierre_d1": -0.0501,
-   "u20_a_fin": -0.5706,
-   "d1_a_fin_20": -0.5901,
-   "u20_exceso_fin": -0.6572,
+   "u20_a_fin": -0.5647,
+   "d1_a_fin_20": -0.5845,
+   "u20_exceso_fin": -0.6699,
    "u25_dia": 64,
    "u25_vs_cierre_d1": -0.0383,
-   "u25_a_fin": -0.5759,
-   "d1_a_fin_25": -0.5901,
-   "u25_exceso_fin": -0.6551,
+   "u25_a_fin": -0.5701,
+   "d1_a_fin_25": -0.5845,
+   "u25_exceso_fin": -0.6678,
    "u30_dia": 70,
    "u30_vs_cierre_d1": -0.1053,
-   "u30_a_fin": -0.5441,
-   "d1_a_fin_30": -0.5901,
-   "u30_exceso_fin": -0.6345,
+   "u30_a_fin": -0.5378,
+   "d1_a_fin_30": -0.5845,
+   "u30_exceso_fin": -0.648,
    "u35_dia": 124,
    "u35_vs_cierre_d1": -0.2593,
-   "u35_a_fin": -0.4543,
-   "d1_a_fin_35": -0.5901,
-   "u35_exceso_fin": -0.5312,
+   "u35_a_fin": -0.4467,
+   "d1_a_fin_35": -0.5845,
+   "u35_exceso_fin": -0.5485,
    "entrada_dia1_a_2a": -0.4183,
    "entrada_post_reporte_d63_a_2a": -0.4013,
    "entrada_post_lockup_d135_a_2a": -0.1998
@@ -5697,11 +5697,11 @@
    "primer_dia": "2025-01-24",
    "apertura_d1": -0.04,
    "cierre_d1": -0.04,
-   "dias": 477,
-   "hoy_vs_oferta": -0.586,
-   "hoy_vs_cierre_d1": -0.5617,
-   "ultimo": 10.35,
-   "ultima_fecha": "2026-12-16",
+   "dias": 480,
+   "hoy_vs_oferta": -0.5524,
+   "hoy_vs_cierre_d1": -0.5262,
+   "ultimo": 11.19,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.1479,
    "desde_oferta_1s": -0.182,
    "exceso_1s": -0.1392,
@@ -5730,24 +5730,24 @@
    "temp_pts": 3,
    "u15_dia": 1,
    "u15_vs_cierre_d1": -0.1696,
-   "u15_a_fin": -0.4723,
-   "d1_a_fin_15": -0.5617,
-   "u15_exceso_fin": -0.5544,
+   "u15_a_fin": -0.4294,
+   "d1_a_fin_15": -0.5262,
+   "u15_exceso_fin": -0.5423,
    "u20_dia": 13,
    "u20_vs_cierre_d1": -0.3654,
-   "u20_a_fin": -0.3094,
-   "d1_a_fin_20": -0.5617,
-   "u20_exceso_fin": -0.413,
+   "u20_a_fin": -0.2533,
+   "d1_a_fin_20": -0.5262,
+   "u20_exceso_fin": -0.3971,
    "u25_dia": 19,
    "u25_vs_cierre_d1": -0.3596,
-   "u25_a_fin": -0.3157,
-   "d1_a_fin_25": -0.5617,
-   "u25_exceso_fin": -0.4216,
+   "u25_a_fin": -0.2601,
+   "d1_a_fin_25": -0.5262,
+   "u25_exceso_fin": -0.406,
    "u30_dia": 63,
    "u30_vs_cierre_d1": -0.6404,
-   "u30_a_fin": 0.2165,
-   "d1_a_fin_30": -0.5617,
-   "u30_exceso_fin": -0.0535,
+   "u30_a_fin": 0.3153,
+   "d1_a_fin_30": -0.5262,
+   "u30_exceso_fin": -0.0279,
    "u35_dia": null
   },
   {
@@ -5765,11 +5765,11 @@
    "primer_dia": "2025-03-28",
    "apertura_d1": -0.025,
    "cierre_d1": 0.0,
-   "dias": 433,
-   "hoy_vs_oferta": 0.179,
-   "hoy_vs_cierre_d1": 0.179,
-   "ultimo": 47.16,
-   "ultima_fecha": "2026-12-16",
+   "dias": 436,
+   "hoy_vs_oferta": 0.3667,
+   "hoy_vs_cierre_d1": 0.3667,
+   "ultimo": 54.67,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.1955,
    "desde_oferta_1s": 0.1955,
    "exceso_1s": 0.3147,
@@ -5794,13 +5794,13 @@
    "peor_caida_desde_pico_1a": -0.6484,
    "lockup_ventana_-10_+10": 0.195,
    "lockup_-20_a_0": 0.4597,
-   "condicion_hoy": 17,
+   "condicion_hoy": 14,
    "temp_pts": 3,
    "u15_dia": 15,
    "u15_vs_cierre_d1": -0.1146,
-   "u15_a_fin": 0.3316,
-   "d1_a_fin_15": 0.179,
-   "u15_exceso_fin": -0.0331,
+   "u15_a_fin": 0.5437,
+   "d1_a_fin_15": 0.3667,
+   "u15_exceso_fin": 0.0648,
    "u20_dia": 404,
    "u20_vs_cierre_d1": 0.0915,
    "u25_dia": null,
@@ -5822,11 +5822,11 @@
    "primer_dia": "2025-06-05",
    "apertura_d1": 1.2258,
    "cierre_d1": 1.6848,
-   "dias": 386,
-   "hoy_vs_oferta": 0.3132,
-   "hoy_vs_cierre_d1": -0.5109,
-   "ultimo": 40.71,
-   "ultima_fecha": "2026-12-16",
+   "dias": 389,
+   "hoy_vs_oferta": 0.4961,
+   "hoy_vs_cierre_d1": -0.4427,
+   "ultimo": 46.38,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.2801,
    "desde_oferta_1s": 2.4368,
    "exceso_1s": 0.2574,
@@ -5855,14 +5855,14 @@
    "temp_pts": 2,
    "u15_dia": 156,
    "u15_vs_cierre_d1": -0.1265,
-   "u15_a_fin": -0.44,
-   "d1_a_fin_15": -0.5109,
-   "u15_exceso_fin": -0.4592,
+   "u15_a_fin": -0.362,
+   "d1_a_fin_15": -0.4427,
+   "u15_exceso_fin": -0.4147,
    "u20_dia": 168,
    "u20_vs_cierre_d1": -0.3965,
-   "u20_a_fin": -0.1895,
-   "d1_a_fin_20": -0.5109,
-   "u20_exceso_fin": -0.2172,
+   "u20_a_fin": -0.0766,
+   "d1_a_fin_20": -0.4427,
+   "u20_exceso_fin": -0.1529,
    "u25_dia": null,
    "u30_dia": null,
    "u35_dia": null
@@ -5882,11 +5882,11 @@
    "primer_dia": "2025-06-12",
    "apertura_d1": 0.5926,
    "cierre_d1": 0.3744,
-   "dias": 381,
-   "hoy_vs_oferta": 0.2533,
-   "hoy_vs_cierre_d1": -0.0881,
-   "ultimo": 33.84,
-   "ultima_fecha": "2026-12-16",
+   "dias": 384,
+   "hoy_vs_oferta": 0.2311,
+   "hoy_vs_cierre_d1": -0.1043,
+   "ultimo": 33.24,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.2043,
    "desde_oferta_1s": 0.0937,
    "exceso_1s": -0.194,
@@ -5911,33 +5911,33 @@
    "peor_caida_desde_pico_1a": -0.557,
    "lockup_ventana_-10_+10": 0.3619,
    "lockup_-20_a_0": 0.1425,
-   "condicion_hoy": 16,
+   "condicion_hoy": 22,
    "temp_pts": 5,
    "u15_dia": 5,
    "u15_vs_cierre_d1": -0.2043,
-   "u15_a_fin": 0.146,
-   "d1_a_fin_15": -0.0881,
-   "u15_exceso_fin": -0.0349,
+   "u15_a_fin": 0.1256,
+   "d1_a_fin_15": -0.1043,
+   "u15_exceso_fin": -0.0995,
    "u20_dia": 39,
    "u20_vs_cierre_d1": -0.2215,
-   "u20_a_fin": 0.1713,
-   "d1_a_fin_20": -0.0881,
-   "u20_exceso_fin": 0.0577,
+   "u20_a_fin": 0.1506,
+   "d1_a_fin_20": -0.1043,
+   "u20_exceso_fin": -0.0131,
    "u25_dia": 61,
    "u25_vs_cierre_d1": -0.3732,
-   "u25_a_fin": 0.4549,
-   "d1_a_fin_25": -0.0881,
-   "u25_exceso_fin": 0.3448,
+   "u25_a_fin": 0.4291,
+   "d1_a_fin_25": -0.1043,
+   "u25_exceso_fin": 0.2547,
    "u30_dia": 63,
    "u30_vs_cierre_d1": -0.3624,
-   "u30_a_fin": 0.4303,
-   "d1_a_fin_30": -0.0881,
-   "u30_exceso_fin": 0.3326,
+   "u30_a_fin": 0.4049,
+   "d1_a_fin_30": -0.1043,
+   "u30_exceso_fin": 0.2434,
    "u35_dia": 160,
    "u35_vs_cierre_d1": -0.3525,
-   "u35_a_fin": 0.4082,
-   "d1_a_fin_35": -0.0881,
-   "u35_exceso_fin": 0.3958
+   "u35_a_fin": 0.3833,
+   "d1_a_fin_35": -0.1043,
+   "u35_exceso_fin": 0.3024
   },
   {
    "ticker": "FIG",
@@ -5954,11 +5954,11 @@
    "primer_dia": "2025-07-31",
    "apertura_d1": 1.5758,
    "cierre_d1": 2.5,
-   "dias": 348,
-   "hoy_vs_oferta": -0.5485,
-   "hoy_vs_cierre_d1": -0.871,
-   "ultimo": 14.9,
-   "ultima_fecha": "2026-12-16",
+   "dias": 351,
+   "hoy_vs_oferta": -0.5568,
+   "hoy_vs_cierre_d1": -0.8734,
+   "ultimo": 14.625,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.3226,
    "desde_oferta_1s": 1.3709,
    "exceso_1s": -0.3228,
@@ -5987,29 +5987,29 @@
    "temp_pts": 5,
    "u15_dia": 13,
    "u15_vs_cierre_d1": -0.399,
-   "u15_a_fin": -0.7853,
-   "d1_a_fin_15": -0.871,
-   "u15_exceso_fin": -0.8054,
+   "u15_a_fin": -0.7893,
+   "d1_a_fin_15": -0.8734,
+   "u15_exceso_fin": -0.8185,
    "u20_dia": 63,
    "u20_vs_cierre_d1": -0.5601,
-   "u20_a_fin": -0.7068,
-   "d1_a_fin_20": -0.871,
-   "u20_exceso_fin": -0.7135,
+   "u20_a_fin": -0.7122,
+   "d1_a_fin_20": -0.8734,
+   "u20_exceso_fin": -0.7329,
    "u25_dia": 74,
    "u25_vs_cierre_d1": -0.6488,
-   "u25_a_fin": -0.6326,
-   "d1_a_fin_25": -0.871,
-   "u25_exceso_fin": -0.6492,
+   "u25_a_fin": -0.6394,
+   "d1_a_fin_25": -0.8734,
+   "u25_exceso_fin": -0.6729,
    "u30_dia": 115,
    "u30_vs_cierre_d1": -0.7198,
-   "u30_a_fin": -0.5396,
-   "d1_a_fin_30": -0.871,
-   "u30_exceso_fin": -0.5469,
+   "u30_a_fin": -0.5481,
+   "d1_a_fin_30": -0.8734,
+   "u30_exceso_fin": -0.5776,
    "u35_dia": 124,
    "u35_vs_cierre_d1": -0.7397,
-   "u35_a_fin": -0.5043,
-   "d1_a_fin_35": -0.871,
-   "u35_exceso_fin": -0.5087
+   "u35_a_fin": -0.5135,
+   "d1_a_fin_35": -0.8734,
+   "u35_exceso_fin": -0.5419
   },
   {
    "ticker": "KLAR",
@@ -6026,11 +6026,11 @@
    "primer_dia": "2025-09-11",
    "apertura_d1": 0.1375,
    "cierre_d1": 0.0685,
-   "dias": 319,
-   "hoy_vs_oferta": -0.6267,
-   "hoy_vs_cierre_d1": -0.6507,
-   "ultimo": 14.93,
-   "ultima_fecha": "2026-12-16",
+   "dias": 322,
+   "hoy_vs_oferta": -0.6179,
+   "hoy_vs_cierre_d1": -0.6424,
+   "ultimo": 15.285,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": 0.0526,
    "desde_oferta_1s": 0.1248,
    "exceso_1s": 0.0453,
@@ -6059,29 +6059,29 @@
    "temp_pts": 5,
    "u15_dia": 11,
    "u15_vs_cierre_d1": -0.0655,
-   "u15_a_fin": -0.6262,
-   "d1_a_fin_15": -0.6507,
-   "u15_exceso_fin": -0.6484,
+   "u15_a_fin": -0.6173,
+   "d1_a_fin_15": -0.6424,
+   "u15_exceso_fin": -0.6581,
    "u20_dia": 24,
    "u20_vs_cierre_d1": -0.1165,
-   "u20_a_fin": -0.6046,
-   "d1_a_fin_20": -0.6507,
-   "u20_exceso_fin": -0.6262,
+   "u20_a_fin": -0.5952,
+   "d1_a_fin_20": -0.6424,
+   "u20_exceso_fin": -0.6365,
    "u25_dia": 63,
    "u25_vs_cierre_d1": -0.2478,
-   "u25_a_fin": -0.5356,
-   "d1_a_fin_25": -0.6507,
-   "u25_exceso_fin": -0.5462,
+   "u25_a_fin": -0.5246,
+   "d1_a_fin_25": -0.6424,
+   "u25_exceso_fin": -0.5587,
    "u30_dia": 89,
    "u30_vs_cierre_d1": -0.3622,
-   "u30_a_fin": -0.4523,
-   "d1_a_fin_30": -0.6507,
-   "u30_exceso_fin": -0.4711,
+   "u30_a_fin": -0.4393,
+   "d1_a_fin_30": -0.6424,
+   "u30_exceso_fin": -0.4856,
    "u35_dia": 124,
    "u35_vs_cierre_d1": -0.6156,
-   "u35_a_fin": -0.0913,
-   "d1_a_fin_35": -0.6507,
-   "u35_exceso_fin": -0.124
+   "u35_a_fin": -0.0697,
+   "d1_a_fin_35": -0.6424,
+   "u35_exceso_fin": -0.1481
   },
   {
    "ticker": "SPCX",
@@ -6098,11 +6098,11 @@
    "primer_dia": "2026-06-12",
    "apertura_d1": 0.1111,
    "cierre_d1": 0.1922,
-   "dias": 130,
-   "hoy_vs_oferta": 0.0904,
-   "hoy_vs_cierre_d1": -0.0854,
-   "ultimo": 147.21,
-   "ultima_fecha": "2026-12-16",
+   "dias": 133,
+   "hoy_vs_oferta": 0.1293,
+   "hoy_vs_cierre_d1": -0.0528,
+   "ultimo": 152.4518,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.0395,
    "desde_oferta_1s": 0.1452,
    "exceso_1s": -0.0453,
@@ -6118,11 +6118,11 @@
    "peor_caida_1a_vs_cierre_d1": -0.3273,
    "peor_caida_1a_vs_oferta": -0.198,
    "dia_del_minimo_1a": 36,
-   "dias_debajo_oferta_1a_pct": 0.223,
+   "dias_debajo_oferta_1a_pct": 0.218,
    "max_primer_mes_vs_cierre_d1": 0.3134,
    "dia_max_primer_mes": 2,
    "peor_caida_desde_pico_1a": -0.4878,
-   "condicion_hoy": 27,
+   "condicion_hoy": 24,
    "temp_pts": 10,
    "u15_dia": 16,
    "u15_vs_cierre_d1": -0.0786,
@@ -6149,20 +6149,23 @@
    "primer_dia": "2026-11-19",
    "apertura_d1": 0.3434,
    "cierre_d1": 0.1707,
-   "dias": 19,
-   "hoy_vs_oferta": 0.5831,
-   "hoy_vs_cierre_d1": 0.3523,
-   "ultimo": 131.4,
-   "ultima_fecha": "2026-12-16",
+   "dias": 22,
+   "hoy_vs_oferta": 0.756,
+   "hoy_vs_cierre_d1": 0.4999,
+   "ultimo": 145.745,
+   "ultima_fecha": "2026-12-21",
    "desde_cierre_1s": -0.0544,
    "desde_oferta_1s": 0.107,
    "exceso_1s": -0.0706,
+   "desde_cierre_1m": 0.4999,
+   "desde_oferta_1m": 0.756,
+   "exceso_1m": 0.4651,
    "peor_caida_1a_vs_cierre_d1": -0.157,
    "peor_caida_1a_vs_oferta": -0.0131,
    "dia_del_minimo_1a": 3,
-   "dias_debajo_oferta_1a_pct": 0.105,
-   "max_primer_mes_vs_cierre_d1": 0.3523,
-   "dia_max_primer_mes": 18,
+   "dias_debajo_oferta_1a_pct": 0.091,
+   "max_primer_mes_vs_cierre_d1": 0.5959,
+   "dia_max_primer_mes": 20,
    "peor_caida_desde_pico_1a": -0.157,
    "condicion_hoy": 4,
    "temp_pts": 2,
