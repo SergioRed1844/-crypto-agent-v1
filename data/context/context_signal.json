@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T23:27:09Z",
+ "generated_utc": "2026-12-21T23:30:56Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.045,
+   "riesgo": 0.046,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
