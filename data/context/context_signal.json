@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-21T12:35:44Z",
- "state": "NEUTRAL",
+ "generated_utc": "2026-12-21T13:34:52Z",
+ "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.966,
- "bias": -0.128,
- "event_risk": 0.067,
- "extra_confluence": 0,
+ "size_mult": 0.5,
+ "bias": -0.222,
+ "event_risk": 0.07,
+ "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 55,
+ "confidence": 58,
  "reasons": [
-  "Contexto neutral: sesgo -0.13, riesgo de evento 0.07"
+  "Precaución: sesgo -0.22"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.04,
+   "riesgo": 0.041,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.029,
+   "riesgo": 0.03,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -44,6 +44,15 @@
   }
  ],
  "recent": [
+  {
+   "id": "news-bitcoin-slips-below-46k-after-902m-in-weekly-etf-o-2026-12-21",
+   "date": "2026-12-21",
+   "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
+   "category": "INSTITUTIONAL_ADOPTION",
+   "stance": "anti",
+   "aporte": -0.243,
+   "fuente": "noticia"
+  },
   {
    "id": "news-stablecoin-issuer-circle-plans-brazil-office-2026-12-14",
    "date": "2026-12-14",
@@ -59,7 +68,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.13,
+   "aporte": 0.129,
    "fuente": "noticia"
   },
   {
@@ -90,15 +99,6 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-gamestop-sells-entire-bitcoin-position-taking-172-2026-12-09",
-   "date": "2026-12-09",
-   "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "anti",
-   "aporte": -0.081,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
    "date": "2026-12-16",
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
@@ -118,7 +118,7 @@
   }
  ],
  "alerts": [],
- "cause": "none",
+ "cause": "bias",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
