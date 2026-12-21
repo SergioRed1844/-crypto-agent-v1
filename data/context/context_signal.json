@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-21T00:25:53Z",
+ "generated_utc": "2026-12-21T00:45:36Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.138,
+ "bias": -0.137,
  "event_risk": 0.041,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.017,
+   "riesgo": 0.018,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.168,
+   "aporte": 0.167,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "GameStop liquida toda su posición en Bitcoin con una pérdida de 172 millones de dólares",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.086,
+   "aporte": -0.085,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.066,
+   "aporte": -0.065,
    "fuente": "noticia"
   },
   {
