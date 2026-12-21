@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-21T23:26:59+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-21
+Última corrida: **2026-12-21T23:27:34+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-21
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
