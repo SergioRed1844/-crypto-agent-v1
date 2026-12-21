@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-21T21:28:47+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-21
+Última corrida: **2026-12-21T22:28:23+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-21
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -29,16 +29,16 @@ Ninguno.
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 41% | 40% | 74% | -0.0% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 74% | -0.0% |
 | Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 63% | +0.1% |
-| Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 39% | 71% | +0.0% |
+| Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 39% | 71% | +0.1% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.0% |
 | Capitulación con miedo extremo | crypto | 7 d | 28 | 39% | 40% | 39% | 85% | +0.0% |
 | Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 40% | 89% | -0.0% |
 | Capitulación con miedo extremo | crypto | 90 d | 21 | 38% | 43% | 43% | 88% | -0.0% |
 | Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 40% | 58% | +0.2% |
-| Capitulación con miedo extremo | us | 30 d | 42 | 53% | 37% | 42% | 71% | +0.1% |
+| Capitulación con miedo extremo | us | 30 d | 42 | 53% | 37% | 41% | 71% | +0.1% |
 | Capitulación con miedo extremo | us | 90 d | 41 | 58% | 45% | 48% | 72% | +0.0% |
 | Choque del peso con BMV castigada | bmv | 7 d | 101 | 33% | 28% | 31% | 47% | +0.0% |
-| Choque del peso con BMV castigada | bmv | 30 d | 75 | 45% | 36% | 41% | 51% | +0.2% |
+| Choque del peso con BMV castigada | bmv | 30 d | 76 | 45% | 36% | 41% | 51% | +0.2% |
 | Choque del peso con BMV castigada | bmv | 90 d | 74 | 47% | 44% | 46% | 52% | +0.1% |
 | Reversión tras choque político/comercial | bmv | 7 d | 9 | 31% | 25% | 26% | 91% | -0.0% |
 | Reversión tras choque político/comercial | bmv | 30 d | 9 | 54% | 34% | 36% | 90% | +0.1% |
@@ -55,18 +55,18 @@ Ninguno.
 | Miedo de hogares (FEARS) alto | us | 7 d | 13 | 39% | 24% | 25% | 92% | +0.0% |
 | Miedo de hogares (FEARS) alto | us | 30 d | 11 | 43% | 32% | 33% | 93% | +0.0% |
 | Miedo de hogares (FEARS) alto | us | 90 d | 11 | 48% | 39% | 40% | 93% | +0.0% |
-| Pánico sin daño real | bmv | 7 d | 49 | 38% | 27% | 31% | 60% | +0.1% |
+| Pánico sin daño real | bmv | 7 d | 49 | 38% | 27% | 31% | 60% | +0.2% |
 | Pánico sin daño real | bmv | 30 d | 36 | 49% | 36% | 40% | 66% | +0.0% |
 | Pánico sin daño real | bmv | 90 d | 36 | 47% | 43% | 45% | 66% | +0.0% |
 | Pánico sin daño real | crypto | 7 d | 25 | 43% | 41% | 41% | 74% | -0.0% |
 | Pánico sin daño real | crypto | 30 d | 20 | 25% | 43% | 39% | 82% | -0.1% |
 | Pánico sin daño real | crypto | 90 d | 19 | 42% | 45% | 45% | 78% | -0.0% |
 | Pánico sin daño real | us | 7 d | 87 | 41% | 26% | 35% | 37% | +0.2% |
-| Pánico sin daño real | us | 30 d | 62 | 47% | 34% | 41% | 44% | +0.3% |
+| Pánico sin daño real | us | 30 d | 62 | 47% | 34% | 41% | 44% | +0.4% |
 | Pánico sin daño real | us | 90 d | 61 | 47% | 41% | 45% | 45% | +0.2% |
 | Retroceso dentro de tendencia alcista | bmv | 7 d | 498 | 36% | 29% | 35% | 16% | +0.4% |
 | Retroceso dentro de tendencia alcista | bmv | 30 d | 223 | 39% | 38% | 39% | 29% | +0.2% |
-| Retroceso dentro de tendencia alcista | bmv | 90 d | 222 | 46% | 45% | 46% | 29% | +0.1% |
+| Retroceso dentro de tendencia alcista | bmv | 90 d | 222 | 46% | 45% | 46% | 28% | +0.1% |
 | Retroceso dentro de tendencia alcista | crypto | 7 d | 80 | 45% | 41% | 43% | 52% | +0.1% |
 | Retroceso dentro de tendencia alcista | crypto | 30 d | 42 | 39% | 42% | 41% | 68% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 41 | 39% | 44% | 42% | 69% | +0.0% |
@@ -137,7 +137,7 @@ Ninguno.
 | XRP | sí | 2026-12-21 | binance |
 | ^MXX | sí | 2026-12-21 | yahoo |
 | ^VIX | sí | 2026-12-21 | yahoo |
-| contexto_v42 | sí | 2026-12-21T20:29:57Z | CAUTION |
+| contexto_v42 | sí | 2026-12-21T21:28:39Z | CAUTION |
 | fear_greed | sí | 2026-12-21 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-20 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-20 | wikimedia |
