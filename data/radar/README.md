@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-21T18:31:21+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-21
+Última corrida: **2026-12-21T19:30:01+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-21
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -137,7 +137,7 @@ Ninguno.
 | XRP | sí | 2026-12-21 | binance |
 | ^MXX | sí | 2026-12-21 | yahoo |
 | ^VIX | sí | 2026-12-21 | yahoo |
-| contexto_v42 | sí | 2026-12-21T17:32:03Z | CAUTION |
+| contexto_v42 | sí | 2026-12-21T18:30:53Z | CAUTION |
 | fear_greed | sí | 2026-12-21 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-20 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-20 | wikimedia |
