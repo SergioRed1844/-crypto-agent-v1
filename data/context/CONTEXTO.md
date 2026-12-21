@@ -1,20 +1,20 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-21T04:42:27Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-21T05:41:16Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: CAUTION** · sesgo -0.14 · riesgo de evento 0.05 · tamaño ×0.5 · compras permitidas
+**Estado: CAUTION** · sesgo -0.13 · riesgo de evento 0.05 · tamaño ×0.5 · compras permitidas
 
 - Precaución: alerta on-chain media
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.028 |
-| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.021 |
+| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.03 |
+| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.022 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.165 |
-| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.133 |
+| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.164 |
+| FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.132 |
 | Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.130 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.097 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.093 |
@@ -29,13 +29,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-21T04:42:27Z",
+ "inicio": "2026-12-21T05:41:16Z",
  "onchain": {
   "scanned": [
-   981015,
-   981016
+   981017,
+   981024
   ],
-  "calls": 63,
+  "calls": 102,
   "stopped": null,
   "nuevas": 0
  },
