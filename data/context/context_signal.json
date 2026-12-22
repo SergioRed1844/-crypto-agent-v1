@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-22T15:18:52Z",
+ "generated_utc": "2026-12-22T16:13:46Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.19,
- "event_risk": 0.208,
+ "event_risk": 0.218,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.12,
+   "riesgo": 0.125,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.088,
+   "riesgo": 0.091,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -53,6 +53,20 @@
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
+   ],
+   "en_ventana": false
+  },
+  {
+   "id": "cme-btc-expiry-2026-12-25",
+   "utc": "2026-12-25T16:00:00Z",
+   "title_es": "Vencimiento mensual de futuros de BTC en CME",
+   "category": "DERIVATIVES_EXPIRY",
+   "status": "confirmed",
+   "magnitud": 0.05,
+   "riesgo": 0.003,
+   "ventana": [
+    "2026-12-25T14:00:00Z",
+    "2026-12-25T17:00:00Z"
    ],
    "en_ventana": false
   }
@@ -82,7 +96,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.208,
+   "aporte": 0.207,
    "fuente": "noticia"
   },
   {
@@ -91,7 +105,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.143,
+   "aporte": 0.142,
    "fuente": "noticia"
   },
   {
@@ -100,7 +114,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.12,
+   "aporte": 0.119,
    "fuente": "noticia"
   },
   {
@@ -229,6 +243,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.97
+  "stablecoins_30d_pct": -1.25
  }
 }
