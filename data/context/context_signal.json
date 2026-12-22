@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-22T04:23:16Z",
+ "generated_utc": "2026-12-22T05:22:18Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.197,
- "event_risk": 0.128,
+ "event_risk": 0.133,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.076,
+   "riesgo": 0.08,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.056,
+   "riesgo": 0.058,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.238,
+   "aporte": -0.237,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.229,
+   "aporte": -0.228,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.228,
+   "aporte": 0.226,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.124,
+   "aporte": 0.123,
    "fuente": "noticia"
   },
   {
@@ -113,7 +113,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.087,
+   "aporte": 0.086,
    "fuente": "noticia"
   }
  ],
@@ -151,6 +151,40 @@
    "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
    "url": "https://mempool.space/tx/f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
    "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-180c6d752a36e69f0ab652ac62263af2ef38c7edc76b4f44c710d868d73b6c86",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "180c6d752a36e69f0ab652ac62263af2ef38c7edc76b4f44c710d868d73b6c86",
+   "block_height": 981133,
+   "block_time_utc": "2026-12-22T05:00:07Z",
+   "detected_utc": "2026-12-22T05:22:32Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.81,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/180c6d752a36e69f0ab652ac62263af2ef38c7edc76b4f44c710d868d73b6c86",
+   "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-47d9e08cddce86c8b75d7b37e4d5ace77732d1bda2237267ff99f7cbcbdce598",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "47d9e08cddce86c8b75d7b37e4d5ace77732d1bda2237267ff99f7cbcbdce598",
+   "block_height": 981134,
+   "block_time_utc": "2026-12-22T05:14:14Z",
+   "detected_utc": "2026-12-22T05:22:44Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.81,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/47d9e08cddce86c8b75d7b37e4d5ace77732d1bda2237267ff99f7cbcbdce598",
+   "action": "CAUTION"
   }
  ],
  "cause": "onchain",
@@ -164,6 +198,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.98
+  "stablecoins_30d_pct": -0.97
  }
 }
