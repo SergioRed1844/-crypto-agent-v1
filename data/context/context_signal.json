@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-22T01:25:38Z",
+ "generated_utc": "2026-12-22T02:22:37Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.943,
+ "size_mult": 0.941,
  "bias": -0.198,
- "event_risk": 0.113,
+ "event_risk": 0.118,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 57,
  "reasons": [
-  "Contexto neutral: sesgo -0.20, riesgo de evento 0.11"
+  "Contexto neutral: sesgo -0.20, riesgo de evento 0.12"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.067,
+   "riesgo": 0.07,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.049,
+   "riesgo": 0.051,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.24,
+   "aporte": -0.239,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.234,
+   "aporte": 0.232,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.231,
+   "aporte": -0.23,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.151,
+   "aporte": 0.15,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.125,
+   "aporte": 0.124,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.092,
+   "aporte": -0.091,
    "fuente": "noticia"
   },
   {
