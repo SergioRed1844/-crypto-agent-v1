@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-22T11:23:52Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-22T12:16:44Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.19 · riesgo de evento 0.18 · tamaño ×0.5 · compras permitidas
 
@@ -8,18 +8,18 @@ Actualizado 2026-12-22T11:23:52Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.102 |
-| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.075 |
+| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.106 |
+| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.078 |
 | Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.011 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.233 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.222 |
-| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.215 |
-| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.145 |
+| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.232 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.221 |
+| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.214 |
+| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.144 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.121 |
-| Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.119 |
+| Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.118 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.089 |
 | Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara  | 2026-12-01 | pro | +0.085 |
 
@@ -30,13 +30,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-22T11:23:52Z",
+ "inicio": "2026-12-22T12:16:44Z",
  "onchain": {
   "scanned": [
-   981165,
-   981166
+   981167,
+   981171
   ],
-  "calls": 15,
+  "calls": 119,
   "stopped": null,
   "nuevas": 0
  },
