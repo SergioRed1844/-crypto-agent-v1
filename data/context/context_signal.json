@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-22T03:26:51Z",
+ "generated_utc": "2026-12-22T04:23:16Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.197,
- "event_risk": 0.123,
+ "event_risk": 0.128,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.073,
+   "riesgo": 0.076,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.054,
+   "riesgo": 0.056,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -54,15 +54,6 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-fed-keeps-large-bank-capital-surcharges-at-2026-le-2026-12-21",
-   "date": "2026-12-21",
-   "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
-   "category": "MONETARY_POLICY",
-   "stance": "pro",
-   "aporte": 0.23,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-bitcoin-slips-below-46k-after-902m-in-weekly-etf-o-2026-12-21",
    "date": "2026-12-21",
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
@@ -72,12 +63,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-fed-keeps-large-bank-capital-surcharges-at-2026-le-2026-12-21",
+   "date": "2026-12-21",
+   "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.228,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-stablecoin-issuer-circle-plans-brazil-office-2026-12-14",
    "date": "2026-12-14",
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.15,
+   "aporte": 0.149,
    "fuente": "noticia"
   },
   {
@@ -134,6 +134,23 @@
    "detail_es": "Ballena dormida movió 1,890 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 6.1 años.",
    "url": "https://mempool.space/tx/eb3beb0bc6fc1918d5e9fb8825f79bde8093bf01a76b8fb0dcb37abb00615387",
    "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
+   "block_height": 981130,
+   "block_time_utc": "2026-12-22T03:30:40Z",
+   "detected_utc": "2026-12-22T04:23:20Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.81,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
+   "action": "CAUTION"
   }
  ],
  "cause": "onchain",
@@ -147,6 +164,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.97
+  "stablecoins_30d_pct": -0.98
  }
 }
