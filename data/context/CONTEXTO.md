@@ -1,21 +1,21 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-22T02:26:36Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-22T03:23:46Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: NEUTRAL** · sesgo -0.20 · riesgo de evento 0.12 · tamaño ×0.941 · compras permitidas
+**Estado: CAUTION** · sesgo -0.20 · riesgo de evento 0.12 · tamaño ×0.5 · compras permitidas
 
-- Contexto neutral: sesgo -0.20, riesgo de evento 0.12
+- Precaución: alerta on-chain media
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.07 |
-| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.051 |
+| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.073 |
+| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.054 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.239 |
-| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.232 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.230 |
+| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.230 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.150 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.124 |
 | Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.122 |
@@ -29,20 +29,23 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-22T02:26:36Z",
+ "inicio": "2026-12-22T03:23:46Z",
  "onchain": {
-  "scanned": null,
-  "calls": 1,
+  "scanned": [
+   981127,
+   981129
+  ],
+  "calls": 71,
   "stopped": null,
-  "nuevas": 0
+  "nuevas": 1
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 16,
-  "eventos": 2,
-  "urgentes": 0,
+  "titulares": 23,
+  "eventos": 5,
+  "urgentes": 2,
   "metodo": "gemini",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",
