@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-22T01:25:50+00:00 UTC** · 56 activos · contexto v4.2: **NEUTRAL** · último resumen: 2026-12-21
+Última corrida: **2026-12-22T02:24:51+00:00 UTC** · 56 activos · contexto v4.2: **NEUTRAL** · último resumen: 2026-12-21
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -35,7 +35,7 @@ Ninguno.
 | Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 40% | 89% | -0.0% |
 | Capitulación con miedo extremo | crypto | 90 d | 21 | 38% | 43% | 42% | 88% | -0.0% |
 | Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 40% | 58% | +0.2% |
-| Capitulación con miedo extremo | us | 30 d | 42 | 53% | 37% | 42% | 71% | +0.0% |
+| Capitulación con miedo extremo | us | 30 d | 42 | 53% | 37% | 41% | 71% | +0.0% |
 | Capitulación con miedo extremo | us | 90 d | 41 | 58% | 45% | 48% | 72% | +0.0% |
 | Choque del peso con BMV castigada | bmv | 7 d | 101 | 33% | 28% | 31% | 47% | +0.0% |
 | Choque del peso con BMV castigada | bmv | 30 d | 76 | 45% | 36% | 41% | 51% | +0.1% |
@@ -78,12 +78,12 @@ Ninguno.
 
 | Serie | OK | Último | Nota |
 |---|---|---|---|
-| AAPL | sí | 2026-12-18 | yahoo |
+| AAPL | sí | 2026-12-21 | yahoo |
 | AC.MX | sí | 2026-12-21 | yahoo |
 | ADA | sí | 2026-12-22 | binance |
 | ALSEA.MX | sí | 2026-12-21 | yahoo |
 | AMXB.MX | sí | 2026-12-21 | yahoo |
-| AMZN | sí | 2026-12-18 | yahoo |
+| AMZN | sí | 2026-12-21 | yahoo |
 | ASURB.MX | sí | 2026-12-21 | yahoo |
 | AVAX | sí | 2026-12-22 | binance |
 | BBAJIOO.MX | sí | 2026-12-21 | yahoo |
@@ -91,53 +91,53 @@ Ninguno.
 | BIMBOA.MX | sí | 2026-12-21 | yahoo |
 | BTC | sí | 2026-12-22 | binance |
 | CEMEXCPO.MX | sí | 2026-12-21 | yahoo |
-| DIA | sí | 2026-12-18 | yahoo |
+| DIA | sí | 2026-12-21 | yahoo |
 | DOGE | sí | 2026-12-22 | binance |
 | DOT | sí | 2026-12-22 | binance |
 | ETH | sí | 2026-12-22 | binance |
 | FEMSAUBD.MX | sí | 2026-12-21 | yahoo |
 | GAPB.MX | sí | 2026-12-21 | yahoo |
 | GFNORTEO.MX | sí | 2026-12-21 | yahoo |
-| GLD | sí | 2026-12-18 | yahoo |
+| GLD | sí | 2026-12-21 | yahoo |
 | GMEXICOB.MX | sí | 2026-12-21 | yahoo |
-| GOOGL | sí | 2026-12-18 | yahoo |
+| GOOGL | sí | 2026-12-21 | yahoo |
 | GRUMAB.MX | sí | 2026-12-21 | yahoo |
-| IWM | sí | 2026-12-18 | yahoo |
-| JPM | sí | 2026-12-18 | yahoo |
+| IWM | sí | 2026-12-21 | yahoo |
+| JPM | sí | 2026-12-21 | yahoo |
 | KIMBERA.MX | sí | 2026-12-21 | yahoo |
 | KOFUBL.MX | sí | 2026-12-21 | yahoo |
 | LINK | sí | 2026-12-22 | binance |
 | LIVEPOLC-1.MX | sí | 2026-12-21 | yahoo |
 | LTC | sí | 2026-12-22 | binance |
-| META | sí | 2026-12-18 | yahoo |
-| MSFT | sí | 2026-12-18 | yahoo |
+| META | sí | 2026-12-21 | yahoo |
+| MSFT | sí | 2026-12-21 | yahoo |
 | MXN=X | sí | 2026-12-22 | yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-21 | yahoo |
-| NVDA | sí | 2026-12-18 | yahoo |
+| NVDA | sí | 2026-12-21 | yahoo |
 | OMAB.MX | sí | 2026-12-21 | yahoo |
 | ORBIA.MX | sí | 2026-12-21 | yahoo |
 | PINFRA.MX | sí | 2026-12-21 | yahoo |
-| QQQ | sí | 2026-12-18 | yahoo |
-| SMH | sí | 2026-12-18 | yahoo |
+| QQQ | sí | 2026-12-21 | yahoo |
+| SMH | sí | 2026-12-21 | yahoo |
 | SOL | sí | 2026-12-22 | binance |
-| SPY | sí | 2026-12-18 | yahoo |
+| SPY | sí | 2026-12-21 | yahoo |
 | TRX | sí | 2026-12-22 | binance |
-| TSLA | sí | 2026-12-18 | yahoo |
+| TSLA | sí | 2026-12-21 | yahoo |
 | WALMEX.MX | sí | 2026-12-21 | yahoo |
-| WMT | sí | 2026-12-18 | yahoo |
-| XLE | sí | 2026-12-18 | yahoo |
-| XLF | sí | 2026-12-18 | yahoo |
-| XLI | sí | 2026-12-18 | yahoo |
-| XLK | sí | 2026-12-18 | yahoo |
-| XLP | sí | 2026-12-18 | yahoo |
-| XLU | sí | 2026-12-18 | yahoo |
-| XLV | sí | 2026-12-18 | yahoo |
-| XLY | sí | 2026-12-18 | yahoo |
-| XOM | sí | 2026-12-18 | yahoo |
+| WMT | sí | 2026-12-21 | yahoo |
+| XLE | sí | 2026-12-21 | yahoo |
+| XLF | sí | 2026-12-21 | yahoo |
+| XLI | sí | 2026-12-21 | yahoo |
+| XLK | sí | 2026-12-21 | yahoo |
+| XLP | sí | 2026-12-21 | yahoo |
+| XLU | sí | 2026-12-21 | yahoo |
+| XLV | sí | 2026-12-21 | yahoo |
+| XLY | sí | 2026-12-21 | yahoo |
+| XOM | sí | 2026-12-21 | yahoo |
 | XRP | sí | 2026-12-22 | binance |
 | ^MXX | sí | 2026-12-21 | yahoo |
 | ^VIX | sí | 2026-12-21 | yahoo |
-| contexto_v42 | sí | 2026-12-22T00:26:34Z | NEUTRAL |
+| contexto_v42 | sí | 2026-12-22T01:25:38Z | NEUTRAL |
 | fear_greed | sí | 2026-12-22 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-20 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-20 | wikimedia |
