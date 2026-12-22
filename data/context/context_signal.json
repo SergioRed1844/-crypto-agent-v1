@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-22T22:25:05Z",
+ "generated_utc": "2026-12-22T23:08:00Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.189,
- "event_risk": 0.276,
+ "event_risk": 0.284,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.162,
+   "riesgo": 0.167,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.118,
+   "riesgo": 0.122,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -49,7 +49,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.017,
+   "riesgo": 0.018,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -87,7 +87,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.212,
+   "aporte": -0.211,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.196,
+   "aporte": 0.195,
    "fuente": "noticia"
   },
   {
