@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-21T23:30:56Z",
- "state": "CAUTION",
+ "generated_utc": "2026-12-22T00:26:34Z",
+ "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.5,
- "bias": -0.284,
- "event_risk": 0.105,
- "extra_confluence": 2,
+ "size_mult": 0.945,
+ "bias": -0.198,
+ "event_risk": 0.109,
+ "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 61,
+ "confidence": 57,
  "reasons": [
-  "Precaución: sesgo -0.28"
+  "Contexto neutral: sesgo -0.20, riesgo de evento 0.11"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.062,
+   "riesgo": 0.065,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.046,
+   "riesgo": 0.047,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -54,12 +54,21 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-fed-keeps-large-bank-capital-surcharges-at-2026-le-2026-12-21",
+   "date": "2026-12-21",
+   "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.236,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-bitcoin-slips-below-46k-after-902m-in-weekly-etf-o-2026-12-21",
    "date": "2026-12-21",
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.233,
+   "aporte": -0.232,
    "fuente": "noticia"
   },
   {
@@ -106,19 +115,10 @@
    "stance": "pro",
    "aporte": 0.088,
    "fuente": "noticia"
-  },
-  {
-   "id": "news-gold-dips-to-two-week-low-as-dollar-yields-rise-fe-2026-12-16",
-   "date": "2026-12-16",
-   "title_es": "El oro cae a mínimos de dos semanas ante el alza del dólar y temores a la Fed",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.054,
-   "fuente": "noticia"
   }
  ],
  "alerts": [],
- "cause": "bias",
+ "cause": "none",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
@@ -126,7 +126,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 14
+   "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -0.91
