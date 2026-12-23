@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-23T22:47:37Z",
+ "generated_utc": "2026-12-23T22:52:06Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.284,
+ "bias": -0.285,
  "event_risk": 0.057,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 61,
  "reasons": [
-  "Precaución: sesgo -0.28"
+  "Precaución: sesgo -0.29"
  ],
  "upcoming": [
   {
@@ -45,12 +45,12 @@
  ],
  "recent": [
   {
-   "id": "news-pce-report-shows-core-inflation-at-3-year-high-new-2026-12-23",
+   "id": "news-us-inflation-stands-at-3-8-in-november-as-consumer-2026-12-23",
    "date": "2026-12-23",
-   "title_es": "Informe PCE muestra inflación subyacente en máximo de 3 años",
+   "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.267,
+   "aporte": -0.272,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.192,
+   "aporte": -0.191,
    "fuente": "noticia"
   },
   {

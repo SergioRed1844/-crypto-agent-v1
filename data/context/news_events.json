@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T22:47:37Z",
+ "updated_utc": "2026-12-23T22:52:06Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14369,6 +14369,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-23T14:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "cpi_inflation",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
+   "source_url": "http://www.jamaicantimes.com/news/279521173/us-inflation-stands-at-38-in-november-as-consumer-spending-picks-up",
+   "source_title": "jamaicantimes.com",
+   "confidence": 0.95,
+   "origin": "gemini/GDELT",
+   "id": "news-us-inflation-stands-at-3-8-in-november-as-consumer-2026-12-23",
+   "date": "2026-12-23",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-23T21:15:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "pce_inflation",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "La medida de inflación preferida de la Fed sube al 3,8% superando el objetivo",
+   "source_url": "https://www.wtvy.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/",
+   "source_title": "wtvy.com",
+   "confidence": 0.95,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-favored-inflation-measure-shows-prices-climbed-2026-12-23",
+   "date": "2026-12-23",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-23T21:15:00Z"
   }
  ]
 }
