@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T03:04:21Z",
+ "generated_utc": "2026-12-23T03:07:22Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.188,
- "event_risk": 0.329,
+ "event_risk": 0.33,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.196,
+   "riesgo": 0.197,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
