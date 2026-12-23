@@ -26,6 +26,7 @@ RET20_BANDA = float(os.environ.get("EMPUJE_RET20", "0")) or None  # si se da, el
 RSI_BANDA = 8.0
 SEPARA = 5
 HORIZ = (5, 10, 20)
+DISTANCIAS = (0.005, 0.01, 0.015, 0.02, 0.025, 0.03)  # lo que falta para la línea de venta (regla de venta anticipada)
 
 
 def rsi(c: pd.Series, n: int = 14) -> pd.Series:
@@ -74,6 +75,24 @@ def resumen(eps: list[dict]) -> dict:
             "P_ret_20d_pos": p(df["ret_20d"] > 0), "P_max20_5pct": p(df["max_20d"] >= .05), "P_max20_10pct": p(df["max_20d"] >= .10),
             "P_min20_menos5": p(df["min_20d"] <= -.05), "P_devuelve_5d": p(df["devuelve_5d"]),
             "max_20d_mediana": med("max_20d"), "min_20d_mediana": med("min_20d")}
+
+
+def venta_anticipada(eps: list[dict], distancias=DISTANCIAS, h: int = 20) -> dict:
+    """Regla de venta anticipada (23-dic-2026): con una venta límite a +d sobre el precio de hoy, cada caso parecido
+    vende en +d si su máximo a h días llega, y si no queda en su retorno a h días. EV < 0 = esperar rinde menos que
+    vender hoy. Solo cuenta con >= 30 casos."""
+    out = {}
+    for d in distancias:
+        if not eps:
+            out[f"{d:.3f}"] = {"n": 0}
+            continue
+        toca = [e[f"max_{h}d"] >= d for e in eps]
+        vals = [d if t else e[f"ret_{h}d"] for t, e in zip(toca, eps)]
+        no = [e[f"ret_{h}d"] for t, e in zip(toca, eps) if not t]
+        out[f"{d:.3f}"] = {"n": len(eps), "P_toca": round(float(np.mean(toca)), 3), "EV_esperar": round(float(np.mean(vals)), 4),
+                           "mediana_no_toca": round(float(np.median(no)), 4) if no else None,
+                           "vender_hoy": bool(len(eps) >= 30 and np.mean(vals) < 0)}
+    return out
 
 
 def indicadores(df: pd.DataFrame) -> dict:
@@ -138,6 +157,7 @@ def main(out_dir: str, tks: list[str]) -> None:
             continue
         eps = parecidos(df["Close"], ret20_banda=RET20_BANDA)
         res[t] = {"hoy": indicadores(df), "resumen": resumen(eps), "resumen_5a": resumen([e for e in eps if e["fecha"] >= "2021-12-01"]),
+                  "venta_anticipada": venta_anticipada(eps),
                   "parecidos": eps}
     (out / "empuje.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     for t in tks:

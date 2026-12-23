@@ -45,3 +45,12 @@ def test_flujo_y_banda_ret20():
     todos = em.parecidos(c2, subida_min=0.0, rsi_banda=100.0)
     filtrados = em.parecidos(c2, subida_min=0.0, rsi_banda=100.0, ret20_banda=0.02)
     assert len(filtrados) < len(todos)
+
+
+def test_venta_anticipada():
+    eps = [{"max_20d": 0.03, "ret_20d": 0.01}] * 20 + [{"max_20d": 0.0, "ret_20d": -0.2}] * 10
+    va = em.venta_anticipada(eps, distancias=(0.02,))["0.020"]
+    assert va["n"] == 30 and abs(va["P_toca"] - 2 / 3) < 1e-3
+    assert abs(va["EV_esperar"] - (20 * 0.02 - 10 * 0.2) / 30) < 1e-4 and va["vender_hoy"] is True
+    poco = em.venta_anticipada(eps[:20] + eps[20:25], distancias=(0.02,))["0.020"]
+    assert poco["vender_hoy"] is False  # menos de 30 casos: no decide
