@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T10:50:25Z",
+ "generated_utc": "2026-12-23T10:57:36Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.782,
+ "size_mult": 0.781,
  "bias": -0.18,
- "event_risk": 0.436,
+ "event_risk": 0.438,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.271,
+   "riesgo": 0.273,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.198,
+   "riesgo": 0.199,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"

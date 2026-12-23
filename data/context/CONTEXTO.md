@@ -1,15 +1,15 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-23T10:50:25Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-23T10:57:36Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: NEUTRAL** · sesgo -0.18 · riesgo de evento 0.44 · tamaño ×0.782 · compras permitidas
+**Estado: NEUTRAL** · sesgo -0.18 · riesgo de evento 0.44 · tamaño ×0.781 · compras permitidas
 
 - Contexto neutral: sesgo -0.18, riesgo de evento 0.44
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.271 |
-| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.198 |
+| Ingreso y gasto personal / PCE EE.UU. (nov-2026) | 2026-12-23T13:30:00Z | Dato macro | 0.279 | 0.273 |
+| PIB EE.UU. 3T-2026 (estimación tercera) | 2026-12-23T13:30:00Z | Dato macro | 0.204 | 0.199 |
 | Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.029 |
 | Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.006 |
 
@@ -31,13 +31,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-23T10:50:25Z",
+ "inicio": "2026-12-23T10:57:36Z",
  "onchain": {
   "scanned": [
-   981301,
-   981302
+   981303,
+   981303
   ],
-  "calls": 74,
+  "calls": 31,
   "stopped": null,
   "nuevas": 0
  },
