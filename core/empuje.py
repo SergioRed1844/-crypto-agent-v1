@@ -5,6 +5,8 @@ después en días parecidos de su propia historia. Día parecido: subida del dí
 de hoy y del mismo lado del promedio de 50 días; se toma uno por racha (separación mínima SEPARA días). Por día
 parecido guarda el retorno a 5/10/20 días y el máximo y mínimo dentro de 5 y 20 días, para medir cualquier umbral.
 El último día (hoy, a medio día si el mercado está abierto) no se cuenta. Datos: yfinance (ajustados).
+Flujo de dinero: CMF de 20 días, OBV de 20 días contra el volumen y volumen de días que suben contra días que bajan.
+Variables: EMPUJE_SUBIDA (subida mínima del día, 0.03) y EMPUJE_RET20 (banda del retorno de 20 días; 0 = sin filtro).
 Uso: python -m core.empuje OUT_DIR TICKER [TICKER...]
 """
 from __future__ import annotations
@@ -17,7 +19,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-SUBIDA_MIN = 0.03
+import os
+
+SUBIDA_MIN = float(os.environ.get("EMPUJE_SUBIDA", "0.03"))
+RET20_BANDA = float(os.environ.get("EMPUJE_RET20", "0")) or None  # si se da, el retorno de 20 días debe quedar a +-banda del de hoy
 RSI_BANDA = 8.0
 SEPARA = 5
 HORIZ = (5, 10, 20)
@@ -37,11 +42,14 @@ def macd(c: pd.Series) -> tuple[pd.Series, pd.Series, pd.Series]:
     return m, s, m - s
 
 
-def parecidos(c: pd.Series, subida_min=SUBIDA_MIN, rsi_banda=RSI_BANDA, separa=SEPARA, horiz=HORIZ) -> list[dict]:
+def parecidos(c: pd.Series, subida_min=SUBIDA_MIN, rsi_banda=RSI_BANDA, separa=SEPARA, horiz=HORIZ, ret20_banda=None) -> list[dict]:
     c = c.dropna()
     r, sma50, ret1 = rsi(c), c.rolling(50).mean(), c.pct_change()
+    ret20 = c.pct_change(20)
     lado = bool(c.iloc[-1] > sma50.iloc[-1]) if pd.notna(sma50.iloc[-1]) else True
     mask = (ret1 >= subida_min) & ((r - r.iloc[-1]).abs() <= rsi_banda) & ((c > sma50) == lado) & sma50.notna()
+    if ret20_banda:
+        mask &= (ret20 - ret20.iloc[-1]).abs() <= ret20_banda
     v, H, out, ult = c.to_numpy(float), max(horiz), [], -10**9
     for i in np.flatnonzero(mask.to_numpy()):
         if i >= len(v) - 1 or i - ult < separa or i + H >= len(v):
@@ -81,7 +89,17 @@ def indicadores(df: pd.DataFrame) -> dict:
         velas.append({"fecha": str(df.index[i].date()), "o": round(o, 2), "h": round(hi, 2), "l": round(lo, 2), "c": round(cl, 2),
                       "vol": int(v.iloc[i]), "cuerpo": round((cl - o) / rango, 2), "mecha_sup": round((hi - max(o, cl)) / rango, 2),
                       "ret": round(float(cl / c.iloc[i - 1] - 1), 4)})
-    return {"precio": round(float(ult), 2), "fecha": str(df.index[-1].date()), "rsi14": round(float(r.iloc[-1]), 1),
+    hi, lo = df["High"], df["Low"]
+    mfm = ((c - lo) - (hi - c)) / (hi - lo).replace(0, np.nan)
+    cmf20 = (mfm * v).rolling(20).sum() / v.rolling(20).sum()
+    obv = (np.sign(c.diff()).fillna(0) * v).cumsum()
+    up20 = v.iloc[-20:][c.diff().iloc[-20:] > 0].sum()
+    dn20 = v.iloc[-20:][c.diff().iloc[-20:] < 0].sum()
+    flujo = {"cmf20": round(float(cmf20.iloc[-1]), 3), "cmf20_hace5": round(float(cmf20.iloc[-6]), 3),
+             "obv_20d_vs_vol": round(float((obv.iloc[-1] - obv.iloc[-21]) / v.iloc[-21:-1].sum()), 3),
+             "vol_sube_vs_baja_20d": round(float(up20 / dn20), 2) if dn20 else None,
+             "ret_20d": round(float(c.iloc[-1] / c.iloc[-21] - 1), 4), "ret_5d": round(float(c.iloc[-1] / c.iloc[-6] - 1), 4)}
+    return {"precio": round(float(ult), 2), "fecha": str(df.index[-1].date()), "flujo": flujo, "rsi14": round(float(r.iloc[-1]), 1),
             "rsi14_ayer": round(float(r.iloc[-2]), 1), "rsi14_semanal": round(float(rsi(w).iloc[-1]), 1),
             "macd": round(float(m.iloc[-1]), 3), "macd_senal": round(float(s.iloc[-1]), 3), "macd_hist": round(float(h.iloc[-1]), 3),
             "macd_hist_5d": [round(float(x), 3) for x in h.iloc[-5:]],
@@ -112,13 +130,13 @@ def bajar_ohlc(t: str, start: str = "2010-01-01") -> pd.DataFrame | None:
 def main(out_dir: str, tks: list[str]) -> None:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
-    res = {"generado": pd.Timestamp.utcnow().isoformat(), "subida_min": SUBIDA_MIN, "rsi_banda": RSI_BANDA}
+    res = {"generado": pd.Timestamp.utcnow().isoformat(), "subida_min": SUBIDA_MIN, "rsi_banda": RSI_BANDA, "ret20_banda": RET20_BANDA}
     for t in tks:
         df = bajar_ohlc(t)
         if df is None:
             res[t] = None
             continue
-        eps = parecidos(df["Close"])
+        eps = parecidos(df["Close"], ret20_banda=RET20_BANDA)
         res[t] = {"hoy": indicadores(df), "resumen": resumen(eps), "resumen_5a": resumen([e for e in eps if e["fecha"] >= "2021-12-01"]),
                   "parecidos": eps}
     (out / "empuje.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))

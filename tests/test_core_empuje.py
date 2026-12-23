@@ -31,3 +31,17 @@ def test_indicadores():
     df = pd.DataFrame({"Open": c * .99, "High": c * 1.01, "Low": c * .98, "Close": c, "Volume": 1000}, index=idx)
     h = em.indicadores(df)
     assert h["precio"] == 100 and h["vs_sma20"] > 0 and len(h["velas"]) == 15
+
+
+def test_flujo_y_banda_ret20():
+    n = 400
+    idx = pd.bdate_range("2020-01-01", periods=n)
+    c = pd.Series(np.linspace(50, 100, n), index=idx)
+    df = pd.DataFrame({"Open": c * .99, "High": c * 1.01, "Low": c * .98, "Close": c, "Volume": 1000}, index=idx)
+    h = em.indicadores(df)
+    assert h["flujo"]["cmf20"] > 0 and h["flujo"]["vol_sube_vs_baja_20d"] is None
+    rng = np.random.default_rng(1)
+    c2 = pd.Series(100 * np.cumprod(1 + rng.normal(0.0005, 0.02, 1500)), index=pd.bdate_range("2015-01-01", periods=1500))
+    todos = em.parecidos(c2, subida_min=0.0, rsi_banda=100.0)
+    filtrados = em.parecidos(c2, subida_min=0.0, rsi_banda=100.0, ret20_banda=0.02)
+    assert len(filtrados) < len(todos)
