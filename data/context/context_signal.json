@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-23T15:53:42Z",
+ "generated_utc": "2026-12-23T16:52:46Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.296,
- "event_risk": 0.043,
+ "bias": -0.294,
+ "event_risk": 0.045,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 61,
  "reasons": [
-  "Precaución: sesgo -0.30"
+  "Precaución: sesgo -0.29"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.036,
+   "riesgo": 0.037,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.007,
+   "riesgo": 0.008,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Informe PCE muestra inflación subyacente en máximo de 3 años",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.308,
+   "aporte": -0.301,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.214,
+   "aporte": -0.213,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.197,
+   "aporte": -0.196,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.17,
+   "aporte": 0.168,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.129,
+   "aporte": 0.128,
    "fuente": "noticia"
   },
   {
@@ -113,7 +113,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.082,
+   "aporte": -0.081,
    "fuente": "noticia"
   }
  ],
@@ -129,6 +129,6 @@
    "fear_greed": 10
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.19
+  "stablecoins_30d_pct": -1.47
  }
 }
