@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T16:52:46Z",
+ "generated_utc": "2026-12-23T17:51:53Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.294,
- "event_risk": 0.045,
+ "bias": -0.292,
+ "event_risk": 0.046,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 61,
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.037,
+   "riesgo": 0.039,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Informe PCE muestra inflación subyacente en máximo de 3 años",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.301,
+   "aporte": -0.295,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.168,
+   "aporte": 0.167,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.109,
+   "aporte": -0.108,
    "fuente": "noticia"
   },
   {
@@ -129,6 +129,6 @@
    "fear_greed": 10
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.47
+  "stablecoins_30d_pct": -1.19
  }
 }
