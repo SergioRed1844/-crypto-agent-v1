@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T01:06:13Z",
+ "generated_utc": "2026-12-23T02:05:14Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.188,
- "event_risk": 0.306,
+ "event_risk": 0.317,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.181,
+   "riesgo": 0.188,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.132,
+   "riesgo": 0.138,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -49,7 +49,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.019,
+   "riesgo": 0.02,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.224,
+   "aporte": -0.223,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.21,
+   "aporte": -0.209,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.192,
+   "aporte": 0.19,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.137,
+   "aporte": 0.136,
    "fuente": "noticia"
   },
   {
@@ -141,7 +141,7 @@
    "title_es": "Bitcoin cayó a 58k por pánico sobre IA rompiendo criptografía; Anthropic aclara que no fue así",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.082,
+   "aporte": 0.081,
    "fuente": "noticia"
   }
  ],
