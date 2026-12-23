@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T13:55:10Z",
+ "updated_utc": "2026-12-23T14:54:14Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14327,6 +14327,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-22T01:15:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "INFLATION",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Informe PCE muestra inflación subyacente en máximo de 3 años",
+   "source_url": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+   "source_title": "wrno.iheart.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-pce-report-shows-core-inflation-at-3-year-high-new-2026-12-23",
+   "date": "2026-12-23",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "14:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-23T14:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "INFLATION",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Informe PCE muestra inflación subyacente en máximo de 3 años",
+   "source_url": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+   "source_title": "570wkbn.iheart.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-pce-report-shows-core-inflation-at-3-year-high-2026-12-23",
+   "date": "2026-12-23",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "14:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-23T14:30:00Z"
   }
  ]
 }
