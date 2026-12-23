@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T22:52:06Z",
+ "updated_utc": "2026-12-23T23:28:45Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14403,6 +14403,27 @@
    "confidence": 0.95,
    "origin": "gemini/GDELT",
    "id": "news-fed-favored-inflation-measure-shows-prices-climbed-2026-12-23",
+   "date": "2026-12-23",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-23T21:15:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "Labor Market",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Solicitudes semanales de subsidio por desempleo en EE.UU. se mantienen en 181.000",
+   "source_url": "http://www.irishsun.com/news/279521177/us-weekly-jobless-claims-hold-steady-at-181000",
+   "source_title": "irishsun.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-us-weekly-jobless-claims-hold-steady-at-181-000-2026-12-23",
    "date": "2026-12-23",
    "status": "happened",
    "scheduled": false,

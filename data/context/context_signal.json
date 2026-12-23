@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-23T22:52:06Z",
+ "generated_utc": "2026-12-23T23:28:45Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.285,
- "event_risk": 0.057,
+ "bias": -0.284,
+ "event_risk": 0.059,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 61,
  "reasons": [
-  "Precaución: sesgo -0.29"
+  "Precaución: sesgo -0.28"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.048,
+   "riesgo": 0.049,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.272,
+   "aporte": -0.268,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.21,
+   "aporte": -0.209,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.16,
+   "aporte": 0.159,
    "fuente": "noticia"
   },
   {
