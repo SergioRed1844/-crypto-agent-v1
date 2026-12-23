@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-23T04:03:55Z",
+ "generated_utc": "2026-12-23T05:02:44Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.188,
- "event_risk": 0.341,
+ "bias": -0.187,
+ "event_risk": 0.354,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.205,
+   "riesgo": 0.213,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.15,
+   "riesgo": 0.156,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -49,7 +49,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.022,
+   "riesgo": 0.023,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -63,7 +63,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.004,
+   "riesgo": 0.005,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.222,
+   "aporte": -0.221,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.207,
+   "aporte": -0.206,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.187,
+   "aporte": 0.186,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "Pérdida de paridad de USD1 pone a prueba reembolsos",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.085,
+   "aporte": -0.084,
    "fuente": "noticia"
   },
   {
@@ -146,23 +146,6 @@
   }
  ],
  "alerts": [
-  {
-   "id": "DORMANT_WHALE-f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
-   "block_height": 981130,
-   "block_time_utc": "2026-12-22T03:30:40Z",
-   "detected_utc": "2026-12-22T04:23:20Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.81,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/f6a0aded78911f6791a183becbcc2dd66bed8b4c40a9395b68f0d1f5e54bf56b",
-   "action": "CAUTION"
-  },
   {
    "id": "DORMANT_WHALE-180c6d752a36e69f0ab652ac62263af2ef38c7edc76b4f44c710d868d73b6c86",
    "type": "DORMANT_WHALE",
@@ -229,6 +212,23 @@
    "n_inputs": 1,
    "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
    "url": "https://mempool.space/tx/5c2fea6bbe13b1d2fc3cbfb8a91f4176f55165f6f863c1b185827f5c7bf910c3",
+   "action": "CAUTION"
+  },
+  {
+   "id": "DORMANT_WHALE-1bb42c101ee1dae658762a22c9a69f1c68148788d422a370aedaa04323230879",
+   "type": "DORMANT_WHALE",
+   "severity": "media",
+   "txid": "1bb42c101ee1dae658762a22c9a69f1c68148788d422a370aedaa04323230879",
+   "block_height": 981138,
+   "block_time_utc": "2026-12-22T06:02:56Z",
+   "detected_utc": "2026-12-22T06:21:51Z",
+   "btc_moved": 1000.0,
+   "max_age_years": 7.81,
+   "btc_aged_5y": 1000.0,
+   "btc_aged_10y": 0.0,
+   "n_inputs": 1,
+   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
+   "url": "https://mempool.space/tx/1bb42c101ee1dae658762a22c9a69f1c68148788d422a370aedaa04323230879",
    "action": "CAUTION"
   }
  ],
