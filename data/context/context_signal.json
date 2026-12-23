@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-23T07:05:22Z",
- "state": "CAUTION",
+ "generated_utc": "2026-12-23T08:00:22Z",
+ "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.5,
+ "size_mult": 0.803,
  "bias": -0.181,
- "event_risk": 0.381,
- "extra_confluence": 2,
+ "event_risk": 0.394,
+ "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 57,
  "reasons": [
-  "Precaución: alerta on-chain media"
+  "Contexto neutral: sesgo -0.18, riesgo de evento 0.39"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.232,
+   "riesgo": 0.241,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.17,
+   "riesgo": 0.176,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -49,7 +49,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.025,
+   "riesgo": 0.026,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.22,
+   "aporte": -0.219,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.183,
+   "aporte": 0.181,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.134,
+   "aporte": 0.133,
    "fuente": "noticia"
   },
   {
@@ -145,43 +145,8 @@
    "fuente": "noticia"
   }
  ],
- "alerts": [
-  {
-   "id": "DORMANT_WHALE-f5c9e782965bd7d42ce0f040b9cf102ea5c93b65e35b0f775ce36c20939c0a9a",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "f5c9e782965bd7d42ce0f040b9cf102ea5c93b65e35b0f775ce36c20939c0a9a",
-   "block_height": 981140,
-   "block_time_utc": "2026-12-22T06:27:19Z",
-   "detected_utc": "2026-12-22T07:20:36Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.81,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/f5c9e782965bd7d42ce0f040b9cf102ea5c93b65e35b0f775ce36c20939c0a9a",
-   "action": "CAUTION"
-  },
-  {
-   "id": "DORMANT_WHALE-ea7278e10aadaa661ff97a6e513430dd54a605d5d1c68bddc5805b97b74abc19",
-   "type": "DORMANT_WHALE",
-   "severity": "media",
-   "txid": "ea7278e10aadaa661ff97a6e513430dd54a605d5d1c68bddc5805b97b74abc19",
-   "block_height": 981141,
-   "block_time_utc": "2026-12-22T06:34:41Z",
-   "detected_utc": "2026-12-22T07:20:42Z",
-   "btc_moved": 1000.0,
-   "max_age_years": 7.81,
-   "btc_aged_5y": 1000.0,
-   "btc_aged_10y": 0.0,
-   "n_inputs": 1,
-   "detail_es": "Ballena dormida movió 1,000 BTC con ≥5 años (0 con ≥10); el input más viejo tenía 7.8 años.",
-   "url": "https://mempool.space/tx/ea7278e10aadaa661ff97a6e513430dd54a605d5d1c68bddc5805b97b74abc19",
-   "action": "CAUTION"
-  }
- ],
- "cause": "onchain",
+ "alerts": [],
+ "cause": "none",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
