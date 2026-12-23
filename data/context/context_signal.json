@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-22T23:13:43Z",
+ "generated_utc": "2026-12-23T00:07:05Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.189,
- "event_risk": 0.285,
+ "event_risk": 0.295,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 57,
@@ -21,7 +21,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.279,
-   "riesgo": 0.167,
+   "riesgo": 0.174,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -35,7 +35,7 @@
    "category": "MACRO_DATA",
    "status": "confirmed",
    "magnitud": 0.204,
-   "riesgo": 0.122,
+   "riesgo": 0.127,
    "ventana": [
     "2026-12-23T11:30:00Z",
     "2026-12-23T14:30:00Z"
@@ -49,7 +49,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.018,
+   "riesgo": 0.019,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.225,
+   "aporte": -0.224,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.195,
+   "aporte": 0.194,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.138,
+   "aporte": 0.137,
    "fuente": "noticia"
   },
   {
@@ -123,7 +123,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.115,
+   "aporte": -0.114,
    "fuente": "noticia"
   },
   {
@@ -240,7 +240,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 12
+   "fear_greed": 10
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -0.97
