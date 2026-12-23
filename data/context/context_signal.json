@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T23:28:45Z",
+ "generated_utc": "2026-12-23T23:46:55Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.049,
+   "riesgo": 0.05,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.268,
+   "aporte": -0.267,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "anti",
-   "aporte": -0.107,
+   "aporte": -0.106,
    "fuente": "noticia"
   },
   {
