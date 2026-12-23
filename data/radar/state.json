@@ -518,7 +518,6 @@
   }
  },
  "runs": [
-  "2026-12-21T09:38:03+00:00",
   "2026-12-21T10:37:13+00:00",
   "2026-12-21T11:36:17+00:00",
   "2026-12-21T11:37:06+00:00",
@@ -577,9 +576,10 @@
   "2026-12-23T02:05:23+00:00",
   "2026-12-23T03:04:30+00:00",
   "2026-12-23T03:05:29+00:00",
-  "2026-12-23T04:04:05+00:00"
+  "2026-12-23T04:04:05+00:00",
+  "2026-12-23T05:02:52+00:00"
  ],
- "last_scan_utc": "2026-12-23T04:04:05+00:00",
+ "last_scan_utc": "2026-12-23T05:02:52+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -888,7 +888,7 @@
   },
   "wiki_en_Stock_market_crash": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_en_Inflation": {
@@ -923,12 +923,12 @@
   },
   "wiki_es_Inflación": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_es_Devaluación": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_es_Desempleo": {
@@ -938,12 +938,12 @@
   },
   "wiki_en_Bitcoin": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_en_Ethereum": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_en_Solana__blockchain_platform_": {
@@ -953,22 +953,22 @@
   },
   "wiki_en_Ripple_Labs": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
    "ok": true,
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "nota": "wikimedia"
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-23T03:07:22Z",
+   "last": "2026-12-23T04:03:55Z",
    "nota": "CAUTION"
   }
  },
