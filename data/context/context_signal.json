@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-23T21:48:32Z",
+ "generated_utc": "2026-12-23T22:47:37Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.285,
- "event_risk": 0.055,
+ "bias": -0.284,
+ "event_risk": 0.057,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 61,
  "reasons": [
-  "Precaución: sesgo -0.29"
+  "Precaución: sesgo -0.28"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.046,
+   "riesgo": 0.048,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.009,
+   "riesgo": 0.01,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Informe PCE muestra inflación subyacente en máximo de 3 años",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.272,
+   "aporte": -0.267,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.162,
+   "aporte": 0.16,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.126,
+   "aporte": 0.125,
    "fuente": "noticia"
   },
   {
