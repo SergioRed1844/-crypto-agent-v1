@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-24T22:32:16Z",
+ "generated_utc": "2026-12-24T23:26:57Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.924,
- "bias": 0.027,
- "event_risk": 0.151,
+ "size_mult": 0.922,
+ "bias": 0.026,
+ "event_risk": 0.157,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
  "reasons": [
-  "Contexto neutral: sesgo +0.03, riesgo de evento 0.15"
+  "Contexto neutral: sesgo +0.03, riesgo de evento 0.16"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.128,
+   "riesgo": 0.133,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.026,
+   "riesgo": 0.027,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.312,
+   "aporte": 0.31,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.256,
+   "aporte": 0.252,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.236,
+   "aporte": -0.232,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.131,
+   "aporte": 0.13,
    "fuente": "noticia"
   },
   {
@@ -113,7 +113,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.102,
+   "aporte": 0.101,
    "fuente": "noticia"
   }
  ],
