@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-24T10:42:17Z",
+ "generated_utc": "2026-12-24T11:36:53Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.953,
- "bias": -0.11,
- "event_risk": 0.093,
+ "size_mult": 0.952,
+ "bias": -0.111,
+ "event_risk": 0.097,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 54,
  "reasons": [
-  "Contexto neutral: sesgo -0.11, riesgo de evento 0.09"
+  "Contexto neutral: sesgo -0.11, riesgo de evento 0.10"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.078,
+   "riesgo": 0.081,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.016,
+   "riesgo": 0.017,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.328,
+   "aporte": 0.322,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.212,
+   "aporte": -0.208,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.145,
+   "aporte": 0.144,
    "fuente": "noticia"
   },
   {
