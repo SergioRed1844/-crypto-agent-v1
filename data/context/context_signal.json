@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-24T16:32:54Z",
+ "generated_utc": "2026-12-24T17:31:52Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.941,
- "bias": -0.119,
- "event_risk": 0.118,
+ "size_mult": 0.938,
+ "bias": -0.12,
+ "event_risk": 0.123,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 54,
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.1,
+   "riesgo": 0.104,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.02,
+   "riesgo": 0.021,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.291,
+   "aporte": 0.285,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.199,
+   "aporte": -0.198,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.188,
+   "aporte": -0.184,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.178,
+   "aporte": -0.177,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.138,
+   "aporte": 0.137,
    "fuente": "noticia"
   },
   {
