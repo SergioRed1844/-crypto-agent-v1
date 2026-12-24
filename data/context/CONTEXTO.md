@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-24T14:34:06Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-24T14:39:03Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: NEUTRAL** · sesgo -0.11 · riesgo de evento 0.11 · tamaño ×0.945 · compras permitidas
 
@@ -13,7 +13,7 @@ Actualizado 2026-12-24T14:34:06Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.303 |
+| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.302 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.200 |
 | La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.196 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.179 |
@@ -29,13 +29,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-24T14:34:06Z",
+ "inicio": "2026-12-24T14:39:03Z",
  "onchain": {
   "scanned": [
-   981435,
-   981442
+   981443,
+   981443
   ],
-  "calls": 148,
+  "calls": 19,
   "stopped": null,
   "nuevas": 0
  },
