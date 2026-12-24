@@ -518,7 +518,6 @@
   }
  },
  "runs": [
-  "2026-12-22T10:18:29+00:00",
   "2026-12-22T11:17:28+00:00",
   "2026-12-22T11:18:10+00:00",
   "2026-12-22T12:01:38+00:00",
@@ -577,9 +576,10 @@
   "2026-12-24T01:45:30+00:00",
   "2026-12-24T02:44:23+00:00",
   "2026-12-24T02:45:06+00:00",
-  "2026-12-24T04:42:55+00:00"
+  "2026-12-24T04:42:55+00:00",
+  "2026-12-24T05:41:59+00:00"
  ],
- "last_scan_utc": "2026-12-24T04:42:55+00:00",
+ "last_scan_utc": "2026-12-24T05:41:59+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -908,7 +908,7 @@
   },
   "wiki_en_Financial_crisis": {
    "ok": true,
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "nota": "wikimedia"
   },
   "wiki_es_Recesión": {
@@ -923,7 +923,7 @@
   },
   "wiki_es_Inflación": {
    "ok": true,
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "nota": "wikimedia"
   },
   "wiki_es_Devaluación": {
@@ -933,7 +933,7 @@
   },
   "wiki_es_Desempleo": {
    "ok": true,
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "nota": "wikimedia"
   },
   "wiki_en_Bitcoin": {
@@ -958,17 +958,17 @@
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
    "ok": true,
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "nota": "wikimedia"
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-24T03:44:41Z",
+   "last": "2026-12-24T04:42:37Z",
    "nota": "CAUTION"
   }
  },
