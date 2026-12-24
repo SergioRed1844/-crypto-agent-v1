@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-24T22:27:38Z",
+ "generated_utc": "2026-12-24T22:32:16Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.925,
+ "size_mult": 0.924,
  "bias": 0.027,
  "event_risk": 0.151,
  "extra_confluence": 0,
@@ -50,7 +50,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.313,
+   "aporte": 0.312,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.257,
+   "aporte": 0.256,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.237,
+   "aporte": -0.236,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.174,
+   "aporte": -0.173,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.132,
+   "aporte": 0.131,
    "fuente": "noticia"
   },
   {
