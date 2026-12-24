@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-24T03:40:47Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-24T03:44:41Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.28 · riesgo de evento 0.07 · tamaño ×0.5 · compras permitidas
 
@@ -8,7 +8,7 @@ Actualizado 2026-12-24T03:40:47Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.058 |
+| Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.059 |
 | Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.012 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
@@ -29,13 +29,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-24T03:40:47Z",
+ "inicio": "2026-12-24T03:44:41Z",
  "onchain": {
   "scanned": [
-   981383,
-   981384
+   981385,
+   981385
   ],
-  "calls": 109,
+  "calls": 21,
   "stopped": null,
   "nuevas": 0
  },
