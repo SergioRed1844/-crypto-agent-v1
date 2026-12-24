@@ -1,28 +1,27 @@
-# Alerta de pumps tipo DODO — 2026-12-23 (2:00 CDMX)
+# Alerta de pumps tipo DODO — 2026-12-24 (2:00 CDMX)
 
-**Resumen:** 3 criptos chicas de Binance subieron ≥12% en 24 h; 2 con dinero concentrado (patrón DODO). **Ninguna llega a 80% de probabilidad: no hay entrada por la regla.**
+**Resumen:** 2 criptos chicas de Binance subieron ≥12% en 24 h; 2 con dinero concentrado (patrón DODO). **Ninguna llega a 80% de probabilidad: no hay entrada por la regla.**
 
-BTC US$47,436 (+5.5% en 24 h, +7.6% en 7 días).
+BTC US$48,153 (+1.9% en 24 h, +7.1% en 7 días).
 
 | Moneda | Sube 24 h | Volumen vs 30 d | 3 horas top | Fuera de USDT | Compras agresivas | Libro ±2% compras / ventas | P(corto) | P(largo) | Casos | Noticia |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **DIA** (DIA, cap 34.5 M) | +178% | 53.58x | 99% | 1% | 47% | US$21,860 / US$6,243 | 50% | 40% | 170 | ver abajo |
-| **ALLO** (Allora, cap 51.9 M) | +12% | 0.51x | 44% | 34% | 51% | US$26,813 / US$19,776 | 33% | 43% | 375 | ver abajo |
-| **STRK** (Starknet, cap 454.4 M) | +18% | 1.29x | 34% | 25% | 50% | US$134,231 / US$85,231 | 47% | 38% | 130 | sin revisar |
+| **BMT** (Bubblemaps, cap 14.4 M) | +28% | 3.54x | 70% | 54% | 50% | US$43,447 / US$36,027 | 42% | 41% | 89 | ver abajo |
+| **ZIL** (Zilliqa, cap 21.9 M) | +24% | 5.17x | 32% | 55% | 51% | US$17,720 / US$11,891 | 48% | 42% | 79 | ver abajo |
 
-- **DIA**: Sí, la subida se debe a que el exchange surcoreano Upbit anunció la incorporación y soporte comercial de DIA en sus mercados de KRW (won surcoreano), BTC y USDT. Este anuncio de listado provocó una reacción inmediata de compra que disparó su precio más de un 170%. [pluang.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHy8eYArHjhsUkBWl3i8gtZ1iwBA-3IZ1KYdYKsCXpvUAk5itaZ51ESvq36NqD0D3-wWuwlUuosZ5u77HQP1xnCrx8F_gfY_GC3iu2poSq7v5Nq45ce4RgFtQa3mKxKd_H4q694aDVMuUMOkXQPNvPgcSk__KHeZhsu91b_bQ2x51uJrZhNuryT7lsZs04=); [biggo.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_wnuLEgfIznqlVn8b4SiaIEs1fnBkcYLh06eE7oyxd7ByEbGDqPeq1M25izF-fDhOtQ7wgBl5YOV1wujWGlDFixKOXkyJYi9sZCd456u1OAZtyutlsQBVlJY4570jG9Y4Mf-LZ5Eo4mXf16grKe0lSXv95cXw4PM=); [tokenpost.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIeQlTBomqzN_bBJ14B8yVF84oHQ6W0mGiKqF0Ybv_WIbpst0CpGKUXE-DLpHC_r4uEXGzVJRM1OFD2lxLICgl81qbwxp9ajzzLy77qcw8PPDlubDHsGRbqNXYaikXZ9lPY9w=)
-- DIA — concentración: volumen ≥2x, 40%+ del volumen en 3 horas; pares: BTC US$0.08 M
+- **BMT**: No se encontraron noticias en las últimas 72 horas sobre listados en grandes exchanges (Binance, Upbit, Coinbase), alianzas, recompras, quemas ni hackeos que expliquen la subida. El impulso reciente parece deberse a especulación tras la repercusión de sus últimas investigaciones de análisis *on-chain*, sin anuncios fundamentales sobre el token. [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeG8_A2BONtM5rkJFZ8HrlQrxtESW-m-bzcNWDSU6a7GJZuprOxOFFvMICIfJY6ScyUpOTjVqdlfsFDcNuwQfNdL05x1I3C2_ooHGSpZIiryeM0im4sm6DFkEBCbGMQipDNSwUOgeSsSkn1Sn6ua8VHg==); [newcoinlistings.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtJ7MbFSGiLUM4ih-4l-TtFCFsaMRFxZDwhyYY5GTiaujQ4JjfP_PWDX-sHb2JVGztjdfed_MWX4wMeuCUvEpBsk1_7_uQpN4jVysNHzT3So1XXJXY2v0sjIVFUbI1uDyTdJdn); [binance.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-aR5kXL4WG-NCJjK8unexEoHGuZCSLXy_Ir_4qB3IfXiv9BtVZcW-B1P05HE6_k4bo079slpaMTg9Fu_Uwd-SH0bMZgJxinacx30ZGko7_B3gqjx--deIuVy2ipqEATWnIaO878ljm3Zn)
+- BMT — concentración: volumen ≥2x, 40%+ del volumen en 3 horas, 40%+ fuera de USDT; pares: TRY US$5.33 M, FDUSD US$0.37 M, USDC US$0.12 M
 
-- **ALLO**: No se encontró ninguna noticia relevante en las últimas 72 horas (como listados en Binance, Upbit o Coinbase, quemas de tokens, alianzas o actualizaciones importantes) que justifique la subida. El movimiento de precio parece responder a rebotes técnicos y especulación dentro del sector de tokens de inteligencia artificial. [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHYClxM4n57cJjxbROPthTj4MI4aX0IaVEbVP_Yyk-IvaWyApz3BSS-TcrVfo6cRkZ4nAt_9OvBGbt0uId5QuLXnIdFZ1naD25whfKa7ZOn5SJGkPSB45N1INHzHgzYH1QxeII8SKzDcnWySLg); [binance.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0nn_C38ScJU0IutOOud_qh7SxjDe4lT9e3MO9aZvjYs7HGo8bw0nGSUlxPq4FDICf7l_Ct8SF1x5AtGyT3JczbjsoLQUgkYejUErHSZOX9JwIeeUTgU4Kz1NkXJMwbdYn2ows); [binance.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG--7SE6TR1-BLpImGLXmOw5WjXIFsInj_u43cElNRTH4nlaC_ThnyIeWflCSDQC-WlHiLxzA6eZ1IdOn6utosFbrcfW_jlhbv3jchuNwYfDRNDaiILWd1UBqZg7PQwoKXJZTGcSgM=)
-- ALLO — concentración: 40%+ del volumen en 3 horas; pares: TRY US$0.72 M, USDC US$0.05 M
+- **ZIL**: No se encontraron anuncios de nuevos listados, alianzas ni recompras en las últimas 72 horas que justifiquen directamente el alza. El movimiento se atribuye al avance en el proceso de migración de ZIL hacia la red Ethereum (como token ERC-20, respaldado por Binance) tras la congelación de su cadena nativa, sumado a liquidaciones de posiciones corta [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9ebiV-9IQWSZSH6CIvFClpUdxve1j537ZOEqpZvrJwJtcAenazGBg13i4YKEjhvidTwuipWBv6E9gAkKesGTWBiTqgP-TmzqHONMiFUnRSDHnd4A8albVk19abHU_ap3V3kjIuY0UqxCXF3U6); [coinmarketcap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqQTZKHidI0ed1ZPChe3UGkRVqPIrtLNcWkzoR54s1Kap7WH4d7kpOq39MKyIYnHBLWu6MkjJX-XEnGG06xWPvwDkonEkqCzowzK6qc4SGu9fGUUDwuzSW0mkMQrMemHwda3zDrq-XUG7cwxZO)
+- ZIL — concentración: volumen ≥2x, 40%+ fuera de USDT; pares: TRY US$3.56 M, BTC US$0.34 M, ETH US$0.3 M, EUR US$0.0 M
 
 ## Cómo leerlo
 - **P(corto)**: en casos parecidos (subida ≥12% con volumen ≥2x), probabilidad de que bajara 15% antes de subir 15% en 7 días. **P(largo)**: que subiera 15% antes de bajar 15%. Si tocaba ambos el mismo día cuenta como pérdida.
 - **Señal ≥80%**: probabilidad ≥80% con ≥30 casos en su celda (tamaño de la subida × volumen × lo que ya había subido en 30 días).
 - **Fuera de USDT**: parte del volumen en otros pares (liras turcas, USDC, etc.). **Compras agresivas**: parte del volumen que fue compra a mercado.
-- **Validación fuera de muestra (corto, eventos de 2026, n=1486)**: tasa real 42%; casos con probabilidad ≥80%: 0.
-- **Validación fuera de muestra (largo, eventos de 2026, n=1486)**: tasa real 38%; casos con probabilidad ≥80%: 0.
-- Mejores celdas para corto (≥30 casos): 35%+ · 8x+ · venía bajando: 50% (n=170); 35%+ · 8x+ · 0-50%: 50% (n=135); 20-35% · 8x+ · venía bajando: 49% (n=173)
-- Mejores celdas para largo (≥30 casos): 20-35% · 4-8x · ya subió 50%+: 51% (n=76); 20-35% · 8x+ · ya subió 50%+: 49% (n=45); 20-35% · 4-8x · venía bajando: 48% (n=133)
+- **Validación fuera de muestra (corto, eventos de 2026, n=1475)**: tasa real 42%; casos con probabilidad ≥80%: 0.
+- **Validación fuera de muestra (largo, eventos de 2026, n=1475)**: tasa real 38%; casos con probabilidad ≥80%: 0.
+- Mejores celdas para corto (≥30 casos): 35%+ · 8x+ · venía bajando: 50% (n=170); 35%+ · 8x+ · 0-50%: 49% (n=136); 35%+ · 8x+ · ya subió 50%+: 49% (n=59)
+- Mejores celdas para largo (≥30 casos): 20-35% · 4-8x · ya subió 50%+: 51% (n=76); 20-35% · 8x+ · ya subió 50%+: 49% (n=45); 20-35% · 4-8x · venía bajando: 48% (n=132)
 
 Solo alerta con datos públicos de Binance; no es recomendación ni opera nada. Bitso no permite ventas en corto.

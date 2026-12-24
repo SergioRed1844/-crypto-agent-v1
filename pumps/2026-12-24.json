@@ -1,0 +1,263 @@
+{
+ "generado": "2026-12-24T08:39:37.165666+00:00",
+ "fecha_cdmx": "2026-12-24",
+ "prueba": false,
+ "n_eventos": 3308,
+ "validacion": {
+  "corto": {
+   "n_train": 1833,
+   "n_test": 1475,
+   "tasa_test": 0.415,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1356,
+     "pred": 0.415,
+     "real": 0.418
+    },
+    "0.5-0.6": {
+     "n": 119,
+     "pred": 0.533,
+     "real": 0.378
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1833,
+   "n_test": 1475,
+   "tasa_test": 0.376,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1417,
+     "pred": 0.409,
+     "real": 0.376
+    },
+    "0.5-0.6": {
+     "n": 58,
+     "pred": 0.54,
+     "real": 0.379
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 170,
+    "tasa": 0.5,
+    "prob": 0.499
+   },
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 136,
+    "tasa": 0.493,
+    "prob": 0.493
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 59,
+    "tasa": 0.492,
+    "prob": 0.492
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 172,
+    "tasa": 0.483,
+    "prob": 0.48
+   },
+   {
+    "celda": "20-35% · 4-8x · 0-50%",
+    "n": 79,
+    "tasa": 0.494,
+    "prob": 0.478
+   },
+   {
+    "celda": "20-35% · 2-4x · ya subió 50%+",
+    "n": 51,
+    "tasa": 0.49,
+    "prob": 0.47
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 76,
+    "tasa": 0.526,
+    "prob": 0.514
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.511,
+    "prob": 0.486
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 132,
+    "tasa": 0.485,
+    "prob": 0.483
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 94,
+    "tasa": 0.457,
+    "prob": 0.451
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 161,
+    "tasa": 0.447,
+    "prob": 0.445
+   },
+   {
+    "celda": "12-20% · 2-4x · 0-50%",
+    "n": 369,
+    "tasa": 0.436,
+    "prob": 0.433
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "BMTUSDT",
+   "base": "BMT",
+   "nombre": "Bubblemaps",
+   "cap_m": 14.4,
+   "precio": 0.01867,
+   "sube_24h": 0.2752732240437157,
+   "vol24_m": 4.97,
+   "vol_vs_30d": 3.54,
+   "top3_horas": 0.7,
+   "compras_agresivas": 0.5,
+   "prev30": -0.2777503700049334,
+   "rsi_1h": 85.2,
+   "pares_usd": {
+    "TRY": 5.33,
+    "FDUSD": 0.37,
+    "USDC": 0.12
+   },
+   "par_no_usdt": 0.54,
+   "libro": {
+    "mid": 0.01867,
+    "spread": 0.001071811361200492,
+    "compras_2pct_usd": 43447,
+    "ventas_2pct_usd": 36027
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 2-4x · venía bajando",
+   "p_corto": 0.41602238852865076,
+   "p_largo": 0.4072902783945917,
+   "n_celda": 89,
+   "n_padre": 242,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron noticias en las últimas 72 horas sobre listados en grandes exchanges (Binance, Upbit, Coinbase), alianzas, recompras, quemas ni hackeos que expliquen la subida. El impulso reciente parece deberse a especulación tras la repercusión de sus últimas investigaciones de análisis *on-chain*, sin anuncios fundamentales sobre el token.",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeG8_A2BONtM5rkJFZ8HrlQrxtESW-m-bzcNWDSU6a7GJZuprOxOFFvMICIfJY6ScyUpOTjVqdlfsFDcNuwQfNdL05x1I3C2_ooHGSpZIiryeM0im4sm6DFkEBCbGMQipDNSwUOgeSsSkn1Sn6ua8VHg=="
+     },
+     {
+      "titulo": "newcoinlistings.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtJ7MbFSGiLUM4ih-4l-TtFCFsaMRFxZDwhyYY5GTiaujQ4JjfP_PWDX-sHb2JVGztjdfed_MWX4wMeuCUvEpBsk1_7_uQpN4jVysNHzT3So1XXJXY2v0sjIVFUbI1uDyTdJdn"
+     },
+     {
+      "titulo": "binance.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-aR5kXL4WG-NCJjK8unexEoHGuZCSLXy_Ir_4qB3IfXiv9BtVZcW-B1P05HE6_k4bo079slpaMTg9Fu_Uwd-SH0bMZgJxinacx30ZGko7_B3gqjx--deIuVy2ipqEATWnIaO878ljm3Zn"
+     }
+    ]
+   }
+  },
+  {
+   "sym": "ZILUSDT",
+   "base": "ZIL",
+   "nombre": "Zilliqa",
+   "cap_m": 21.9,
+   "precio": 0.001121,
+   "sube_24h": 0.23867403314917124,
+   "vol24_m": 3.39,
+   "vol_vs_30d": 5.17,
+   "top3_horas": 0.32,
+   "compras_agresivas": 0.51,
+   "prev30": 0.1861074705111403,
+   "rsi_1h": 71.9,
+   "pares_usd": {
+    "TRY": 3.56,
+    "BTC": 0.34,
+    "ETH": 0.3,
+    "EUR": 0.0
+   },
+   "par_no_usdt": 0.55,
+   "libro": {
+    "mid": 0.00112,
+    "spread": 0.0017873100983021306,
+    "compras_2pct_usd": 17720,
+    "ventas_2pct_usd": 11891
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 4-8x · 0-50%",
+   "p_corto": 0.4783919774816967,
+   "p_largo": 0.4179711042145477,
+   "n_celda": 79,
+   "n_padre": 287,
+   "senal": null,
+   "noticia": {
+    "resumen": "No se encontraron anuncios de nuevos listados, alianzas ni recompras en las últimas 72 horas que justifiquen directamente el alza. El movimiento se atribuye al avance en el proceso de migración de ZIL hacia la red Ethereum (como token ERC-20, respaldado por Binance) tras la congelación de su cadena nativa, sumado a liquidaciones de posiciones corta",
+    "fuentes": [
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9ebiV-9IQWSZSH6CIvFClpUdxve1j537ZOEqpZvrJwJtcAenazGBg13i4YKEjhvidTwuipWBv6E9gAkKesGTWBiTqgP-TmzqHONMiFUnRSDHnd4A8albVk19abHU_ap3V3kjIuY0UqxCXF3U6"
+     },
+     {
+      "titulo": "coinmarketcap.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqQTZKHidI0ed1ZPChe3UGkRVqPIrtLNcWkzoR54s1Kap7WH4d7kpOq39MKyIYnHBLWu6MkjJX-XEnGG06xWPvwDkonEkqCzowzK6qc4SGu9fGUUDwuzSW0mkMQrMemHwda3zDrq-XUG7cwxZO"
+     }
+    ]
+   }
+  }
+ ],
+ "btc": {
+  "precio": 48153.18,
+  "r24": 0.01948,
+  "r7": 0.0713454408087526
+ }
+}
