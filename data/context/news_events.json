@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-24T04:42:37Z",
+ "updated_utc": "2026-12-24T05:41:46Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14432,6 +14432,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-23T21:15:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "INFLATION_MARKETS",
+   "country": "US",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
+   "source_url": "http://www.philippinetimes.com/news/279521471/u-s-stocks-extend-rally-wednesday-shrugging-off-disappointing-inflation-data",
+   "source_title": "philippinetimes.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-u-s-stocks-extend-rally-wednesday-shrugging-off-di-2026-12-24",
+   "date": "2026-12-24",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "01:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-24T01:15:00Z"
   }
  ]
 }
