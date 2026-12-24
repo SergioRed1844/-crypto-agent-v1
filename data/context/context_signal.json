@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-24T11:36:53Z",
+ "generated_utc": "2026-12-24T11:54:47Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.952,
+ "size_mult": 0.951,
  "bias": -0.111,
- "event_risk": 0.097,
+ "event_risk": 0.098,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 54,
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.081,
+   "riesgo": 0.082,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.322,
+   "aporte": 0.32,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.208,
+   "aporte": -0.207,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.182,
+   "aporte": -0.181,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.119,
+   "aporte": 0.118,
    "fuente": "noticia"
   },
   {
