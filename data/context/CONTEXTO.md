@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-24T02:44:11Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-24T02:48:16Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.28 · riesgo de evento 0.07 · tamaño ×0.5 · compras permitidas
 
@@ -13,7 +13,7 @@ Actualizado 2026-12-24T02:44:11Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.251 |
+| La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.250 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.207 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.188 |
 | La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.155 |
@@ -29,21 +29,21 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-24T02:44:11Z",
+ "inicio": "2026-12-24T02:48:16Z",
  "onchain": {
   "scanned": [
-   981375,
-   981381
+   981382,
+   981382
   ],
-  "calls": 78,
+  "calls": 46,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 4,
-  "eventos": 0,
-  "urgentes": 0,
+  "titulares": 22,
+  "eventos": 4,
+  "urgentes": 2,
   "metodo": "gemini",
   "agregados": 0
  },

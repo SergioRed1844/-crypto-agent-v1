@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T02:44:11Z",
+ "generated_utc": "2026-12-24T02:48:16Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -50,7 +50,7 @@
    "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.251,
+   "aporte": -0.25,
    "fuente": "noticia"
   },
   {
