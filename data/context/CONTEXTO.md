@@ -1,8 +1,8 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-24T10:37:28Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-24T10:42:17Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: NEUTRAL** · sesgo -0.11 · riesgo de evento 0.09 · tamaño ×0.954 · compras permitidas
+**Estado: NEUTRAL** · sesgo -0.11 · riesgo de evento 0.09 · tamaño ×0.953 · compras permitidas
 
 - Contexto neutral: sesgo -0.11, riesgo de evento 0.09
 
@@ -13,8 +13,8 @@ Actualizado 2026-12-24T10:37:28Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.329 |
-| La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.213 |
+| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.328 |
+| La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.212 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.202 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.182 |
 | La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.145 |
@@ -29,13 +29,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-24T10:37:28Z",
+ "inicio": "2026-12-24T10:42:17Z",
  "onchain": {
-  "scanned": [
-   981419,
-   981425
-  ],
-  "calls": 93,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
