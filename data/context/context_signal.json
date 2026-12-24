@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-24T06:40:50Z",
+ "generated_utc": "2026-12-24T06:45:22Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.961,
+ "size_mult": 0.96,
  "bias": -0.105,
  "event_risk": 0.079,
  "extra_confluence": 0,
@@ -50,7 +50,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.357,
+   "aporte": 0.356,
    "fuente": "noticia"
   },
   {
