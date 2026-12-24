@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-24T17:31:52Z",
+ "generated_utc": "2026-12-24T18:31:02Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.938,
- "bias": -0.12,
- "event_risk": 0.123,
+ "size_mult": 0.936,
+ "bias": 0.03,
+ "event_risk": 0.128,
  "extra_confluence": 0,
  "vote": "FLAT",
- "confidence": 54,
+ "confidence": 51,
  "reasons": [
-  "Contexto neutral: sesgo -0.12, riesgo de evento 0.12"
+  "Contexto neutral: sesgo +0.03, riesgo de evento 0.13"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.104,
+   "riesgo": 0.108,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.021,
+   "riesgo": 0.022,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -45,12 +45,30 @@
  ],
  "recent": [
   {
+   "id": "news-wall-street-ticks-higher-on-china-trade-truce-exte-2026-12-24",
+   "date": "2026-12-24",
+   "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
+   "category": "TRADE",
+   "stance": "pro",
+   "aporte": 0.323,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-u-s-stocks-extend-rally-wednesday-shrugging-off-di-2026-12-24",
    "date": "2026-12-24",
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.285,
+   "aporte": 0.279,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-fed-favored-inflation-measure-shows-prices-climbed-2026-12-24",
+   "date": "2026-12-24",
+   "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.257,
    "fuente": "noticia"
   },
   {
@@ -63,21 +81,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-us-inflation-stands-at-3-8-in-november-as-consumer-2026-12-23",
-   "date": "2026-12-23",
-   "title_es": "La inflación de EE. UU. se ubica en el 3,8% en noviembre",
-   "category": "MACRO_DATA",
-   "stance": "anti",
-   "aporte": -0.184,
-   "fuente": "noticia"
-  },
-  {
    "id": "news-bitcoin-slips-below-46k-after-902m-in-weekly-etf-o-2026-12-21",
    "date": "2026-12-21",
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.177,
+   "aporte": -0.176,
    "fuente": "noticia"
   },
   {
@@ -86,7 +95,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.137,
+   "aporte": 0.136,
    "fuente": "noticia"
   },
   {
@@ -95,7 +104,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.116,
+   "aporte": 0.115,
    "fuente": "noticia"
   },
   {
@@ -105,15 +114,6 @@
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
    "aporte": 0.103,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-bitcoin-weakens-as-macro-headwinds-compound-securi-2026-12-15",
-   "date": "2026-12-15",
-   "title_es": "Bitcoin se debilita ante vientos en contra macroeconómicos y temores de seguridad",
-   "category": "CRYPTO_STRUCTURAL",
-   "stance": "anti",
-   "aporte": -0.101,
    "fuente": "noticia"
   }
  ],
@@ -129,6 +129,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.47
+  "stablecoins_30d_pct": -1.46
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-24T17:31:52Z",
+ "updated_utc": "2026-12-24T18:31:02Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14453,6 +14453,69 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-24T01:15:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "",
+   "country": "GLOBAL",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Inicia cese al fuego temporal entre Ucrania y Rusia",
+   "source_url": "https://www.ghanamma.com/2026/12/24/holiday-travel-faces-major-chaos-and-temporary-ceasefire-begins-in-ukraine-russia-9/",
+   "source_title": "ghanamma.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-holiday-travel-faces-major-chaos-and-temporary-cea-2026-12-24",
+   "date": "2026-12-24",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "16:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-24T16:00:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
+   "source_url": "https://www.phillytrib.com/news/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-central-banks-target/article_a1a45880-7b44-4489-9c2e-b75e30adb5f1.html",
+   "source_title": "phillytrib.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-fed-favored-inflation-measure-shows-prices-climbed-2026-12-24",
+   "date": "2026-12-24",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "16:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-24T16:45:00Z"
+  },
+  {
+   "category": "TRADE",
+   "subcategory": "",
+   "country": "GLOBAL",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
+   "source_url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
+   "source_title": "ktvo.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-wall-street-ticks-higher-on-china-trade-truce-exte-2026-12-24",
+   "date": "2026-12-24",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "16:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-24T16:45:00Z"
   }
  ]
 }
