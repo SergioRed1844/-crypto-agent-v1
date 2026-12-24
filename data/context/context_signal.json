@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-24T20:29:30Z",
+ "generated_utc": "2026-12-24T21:28:29Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.93,
- "bias": 0.028,
- "event_risk": 0.139,
+ "size_mult": 0.928,
+ "bias": 0.027,
+ "event_risk": 0.145,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 51,
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.118,
+   "riesgo": 0.123,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.024,
+   "riesgo": 0.025,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.318,
+   "aporte": 0.315,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.268,
+   "aporte": 0.262,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.246,
+   "aporte": -0.241,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.175,
+   "aporte": -0.174,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.134,
+   "aporte": 0.133,
    "fuente": "noticia"
   },
   {
@@ -129,6 +129,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -1.46
+  "stablecoins_30d_pct": -1.45
  }
 }
