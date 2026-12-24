@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T23:28:49Z",
+ "generated_utc": "2026-12-24T23:48:49Z",
  "fear_greed": {
   "value": 13,
   "label": "Extreme Fear",
@@ -18,19 +18,19 @@
   "fr-presidential-r1-2027": {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "outcomes": {
-    "Yes": 0.3005,
-    "No": 0.6995
+    "Yes": 0.3045,
+    "No": 0.6955
    },
-   "volume": 12900897.641877,
+   "volume": 12902217.758074,
    "slug": "next-french-presidential-election"
   },
   "fr-presidential-r2-2027": {
    "question": "Will David Lisnard win the 2027 French presidential election?",
    "outcomes": {
-    "Yes": 0.3005,
-    "No": 0.6995
+    "Yes": 0.3045,
+    "No": 0.6955
    },
-   "volume": 12900897.641877,
+   "volume": 12902217.758074,
    "slug": "next-french-presidential-election"
   },
   "us-primaries-2028": {
