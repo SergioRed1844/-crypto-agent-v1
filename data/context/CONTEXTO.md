@@ -1,23 +1,23 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-24T01:45:08Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-24T02:44:11Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: CAUTION** · sesgo -0.28 · riesgo de evento 0.06 · tamaño ×0.5 · compras permitidas
+**Estado: CAUTION** · sesgo -0.28 · riesgo de evento 0.07 · tamaño ×0.5 · compras permitidas
 
 - Precaución: sesgo -0.28
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.054 |
-| Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.011 |
+| Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.056 |
+| Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.012 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.256 |
-| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.208 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.189 |
-| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.156 |
-| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.124 |
+| La inflación de EE. UU. se ubica en el 3,8% en noviembre | 2026-12-23 | anti | -0.251 |
+| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.207 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.188 |
+| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.155 |
+| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.123 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.108 |
 | Bitcoin se debilita ante vientos en contra macroeconómicos y temores de segurida | 2026-12-15 | anti | -0.106 |
 | Pérdida de paridad de USD1 pone a prueba reembolsos | 2026-12-01 | anti | -0.079 |
@@ -29,21 +29,21 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-24T01:45:08Z",
+ "inicio": "2026-12-24T02:44:11Z",
  "onchain": {
   "scanned": [
-   981368,
-   981374
+   981375,
+   981381
   ],
-  "calls": 100,
+  "calls": 78,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 22,
-  "eventos": 3,
-  "urgentes": 2,
+  "titulares": 4,
+  "eventos": 0,
+  "urgentes": 0,
   "metodo": "gemini",
   "agregados": 0
  },
