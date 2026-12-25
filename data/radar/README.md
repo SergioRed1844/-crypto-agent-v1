@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-25T12:16:27+00:00 UTC** · 56 activos · contexto v4.2: **NEUTRAL** · último resumen: 2026-12-24
+Última corrida: **2026-12-25T14:14:39+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-25
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -60,7 +60,7 @@ Ninguno.
 | Pánico sin daño real | bmv | 90 d | 36 | 47% | 44% | 45% | 66% | +0.0% |
 | Pánico sin daño real | crypto | 7 d | 25 | 43% | 41% | 41% | 74% | -0.0% |
 | Pánico sin daño real | crypto | 30 d | 20 | 25% | 43% | 39% | 82% | -0.0% |
-| Pánico sin daño real | crypto | 90 d | 19 | 42% | 45% | 45% | 78% | -0.0% |
+| Pánico sin daño real | crypto | 90 d | 19 | 42% | 45% | 45% | 79% | -0.0% |
 | Pánico sin daño real | us | 7 d | 87 | 41% | 26% | 35% | 37% | +0.1% |
 | Pánico sin daño real | us | 30 d | 62 | 47% | 34% | 41% | 44% | +0.2% |
 | Pánico sin daño real | us | 90 d | 61 | 47% | 41% | 45% | 45% | +0.1% |
@@ -70,9 +70,9 @@ Ninguno.
 | Retroceso dentro de tendencia alcista | crypto | 7 d | 80 | 45% | 41% | 43% | 52% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 30 d | 42 | 39% | 42% | 41% | 68% | +0.0% |
 | Retroceso dentro de tendencia alcista | crypto | 90 d | 41 | 39% | 44% | 42% | 69% | +0.0% |
-| Retroceso dentro de tendencia alcista | us | 7 d | 426 | 38% | 33% | 37% | 18% | +0.2% |
-| Retroceso dentro de tendencia alcista | us | 30 d | 202 | 41% | 39% | 40% | 31% | +0.1% |
-| Retroceso dentro de tendencia alcista | us | 90 d | 200 | 48% | 45% | 47% | 31% | +0.1% |
+| Retroceso dentro de tendencia alcista | us | 7 d | 427 | 38% | 33% | 37% | 18% | +0.2% |
+| Retroceso dentro de tendencia alcista | us | 30 d | 203 | 41% | 39% | 40% | 31% | +0.1% |
+| Retroceso dentro de tendencia alcista | us | 90 d | 201 | 48% | 45% | 47% | 30% | +0.1% |
 
 ## Salud de fuentes
 
@@ -137,7 +137,7 @@ Ninguno.
 | XRP | sí | 2026-12-25 | binance |
 | ^MXX | sí | 2026-12-24 | yahoo |
 | ^VIX | sí | 2026-12-24 | yahoo |
-| contexto_v42 | sí | 2026-12-25T11:17:07Z | NEUTRAL |
+| contexto_v42 | sí | 2026-12-25T13:15:19Z | CAUTION |
 | fear_greed | sí | 2026-12-25 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-24 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-24 | wikimedia |
