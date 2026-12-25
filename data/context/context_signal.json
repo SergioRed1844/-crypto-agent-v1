@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-25T06:54:38Z",
+ "generated_utc": "2026-12-25T07:20:33Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.897,
- "bias": 0.026,
+ "bias": 0.025,
  "event_risk": 0.206,
  "extra_confluence": 0,
  "vote": "FLAT",
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.037,
+   "riesgo": 0.038,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.291,
+   "aporte": 0.29,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.215,
+   "aporte": 0.213,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.198,
+   "aporte": -0.197,
    "fuente": "noticia"
   },
   {
@@ -86,7 +86,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.168,
+   "aporte": -0.167,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.123,
+   "aporte": 0.122,
    "fuente": "noticia"
   },
   {
