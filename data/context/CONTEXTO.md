@@ -1,10 +1,10 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-25T06:20:51Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-25T06:25:18Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: NEUTRAL** · sesgo +0.03 · riesgo de evento 0.20 · tamaño ×0.898 · compras permitidas
+**Estado: NEUTRAL** · sesgo +0.03 · riesgo de evento 0.20 · tamaño ×0.897 · compras permitidas
 
-- Contexto neutral: sesgo +0.03, riesgo de evento 0.20
+- Contexto neutral: sesgo +0.03, riesgo de evento 0.21
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Actualizado 2026-12-25T06:20:51Z UTC. Se recalcula cada hora; el calendario y lo
 |---|---|---|---|
 | Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.293 |
 | Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.218 |
-| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.201 |
+| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.200 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.191 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.168 |
 | La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.123 |
@@ -29,13 +29,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-25T06:20:51Z",
+ "inicio": "2026-12-25T06:25:18Z",
  "onchain": {
-  "scanned": [
-   981517,
-   981521
-  ],
-  "calls": 79,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
