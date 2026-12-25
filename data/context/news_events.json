@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T12:16:14Z",
+ "updated_utc": "2026-12-25T13:15:19Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14516,6 +14516,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-24T16:45:00Z"
+  },
+  {
+   "category": "FINANCIAL_CRISIS",
+   "subcategory": "credit_risk",
+   "country": "GLOBAL",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
+   "source_url": "http://www.afghanistannews.net/news/279524248/credit-risks-set-to-widen-across-global-sectors-in-2027-amid-ai-and-geopolitical-uncertainty-fitch",
+   "source_title": "afghanistannews.net",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-credit-risks-set-to-widen-across-global-sectors-in-2026-12-25",
+   "date": "2026-12-25",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "10:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-25T10:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "interest_rates",
+   "country": "JP",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante inflación",
+   "source_url": "http://www.irishsun.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "source_title": "irishsun.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-japan-faces-higher-debt-burden-as-inflation-fuels-2026-12-25",
+   "date": "2026-12-25",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "12:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-25T12:00:00Z"
   }
  ]
 }

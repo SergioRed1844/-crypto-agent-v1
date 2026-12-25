@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-25T12:16:14Z",
- "state": "NEUTRAL",
+ "generated_utc": "2026-12-25T13:15:19Z",
+ "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.977,
- "bias": 0.021,
- "event_risk": 0.047,
- "extra_confluence": 0,
+ "size_mult": 0.5,
+ "bias": -0.248,
+ "event_risk": 0.048,
+ "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 50,
+ "confidence": 59,
  "reasons": [
-  "Contexto neutral: sesgo +0.02, riesgo de evento 0.05"
+  "Precaución: sesgo -0.25"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.047,
+   "riesgo": 0.048,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -31,12 +31,21 @@
  ],
  "recent": [
   {
+   "id": "news-credit-risks-set-to-widen-across-global-sectors-in-2026-12-25",
+   "date": "2026-12-25",
+   "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
+   "category": "FINANCIAL_CRISIS",
+   "stance": "anti",
+   "aporte": -0.404,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-wall-street-ticks-higher-on-china-trade-truce-exte-2026-12-24",
    "date": "2026-12-24",
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.279,
+   "aporte": 0.276,
    "fuente": "noticia"
   },
   {
@@ -45,7 +54,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.193,
+   "aporte": 0.189,
    "fuente": "noticia"
   },
   {
@@ -63,7 +72,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.177,
+   "aporte": -0.174,
    "fuente": "noticia"
   },
   {
@@ -72,7 +81,16 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.164,
+   "aporte": -0.163,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-japan-faces-higher-debt-burden-as-inflation-fuels-2026-12-25",
+   "date": "2026-12-25",
+   "title_es": "Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante inflación",
+   "category": "MONETARY_POLICY",
+   "stance": "anti",
+   "aporte": -0.148,
    "fuente": "noticia"
   },
   {
@@ -81,30 +99,12 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.117,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-stablecoin-issuer-circle-plans-brazil-office-2026-12-14",
-   "date": "2026-12-14",
-   "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
-   "category": "INSTITUTIONAL_ADOPTION",
-   "stance": "pro",
-   "aporte": 0.107,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-fdic-shutters-6bn-indiana-lender-in-biggest-bank-f-2026-11-28",
-   "date": "2026-11-28",
-   "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
-   "category": "FINANCIAL_CRISIS",
-   "stance": "pro",
-   "aporte": 0.097,
+   "aporte": 0.116,
    "fuente": "noticia"
   }
  ],
  "alerts": [],
- "cause": "none",
+ "cause": "bias",
  "mode": "completo",
  "stale": false,
  "weights_source": "weights.json (estudio de eventos)",
