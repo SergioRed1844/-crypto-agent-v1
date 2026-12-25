@@ -1,24 +1,24 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-25T02:28:21Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-25T03:23:55Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: NEUTRAL** · sesgo +0.03 · riesgo de evento 0.18 · tamaño ×0.911 · compras permitidas
+**Estado: NEUTRAL** · sesgo +0.03 · riesgo de evento 0.18 · tamaño ×0.908 · compras permitidas
 
-- Contexto neutral: sesgo +0.03, riesgo de evento 0.18
+- Contexto neutral: sesgo +0.02, riesgo de evento 0.18
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.151 |
-| Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.031 |
+| Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit) | 2026-12-25T08:00:00Z | Vencimiento de derivados | 0.175 | 0.157 |
+| Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.032 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.302 |
-| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.236 |
-| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.218 |
-| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.193 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.171 |
-| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.127 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.300 |
+| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.232 |
+| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.213 |
+| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.192 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.170 |
+| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.126 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.111 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.100 |
 
@@ -29,10 +29,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-25T02:28:21Z",
+ "inicio": "2026-12-25T03:23:55Z",
  "onchain": {
-  "scanned": null,
-  "calls": 1,
+  "scanned": [
+   981498,
+   981505
+  ],
+  "calls": 93,
   "stopped": null,
   "nuevas": 0
  },
