@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T14:14:26Z",
+ "generated_utc": "2026-12-25T14:18:31Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.163,
+   "aporte": -0.162,
    "fuente": "noticia"
   },
   {

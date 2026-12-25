@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-25T14:14:26Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-25T14:18:31Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.25 · riesgo de evento 0.05 · tamaño ×0.5 · compras permitidas
 
@@ -17,7 +17,7 @@ Actualizado 2026-12-25T14:14:26Z UTC. Se recalcula cada hora; el calendario y lo
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.186 |
 | Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.185 |
 | Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.170 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.163 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.162 |
 | Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante in | 2026-12-25 | anti | -0.147 |
 | La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.115 |
 
@@ -28,13 +28,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-25T14:14:26Z",
+ "inicio": "2026-12-25T14:18:31Z",
  "onchain": {
   "scanned": [
-   981554,
-   981558
+   981559,
+   981559
   ],
-  "calls": 98,
+  "calls": 26,
   "stopped": null,
   "nuevas": 0
  },
@@ -42,7 +42,7 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
   "titulares": 8,
   "eventos": 2,
-  "urgentes": 1,
+  "urgentes": 0,
   "metodo": "gemini",
   "agregados": 0
  },
