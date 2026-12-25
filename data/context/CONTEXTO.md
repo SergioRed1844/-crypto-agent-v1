@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-25T09:18:39Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-25T10:17:45Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: NEUTRAL** · sesgo +0.02 · riesgo de evento 0.04 · tamaño ×0.979 · compras permitidas
 
@@ -8,16 +8,16 @@ Actualizado 2026-12-25T09:18:39Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.041 |
+| Vencimiento mensual de futuros de BTC en CME | 2026-12-25T16:00:00Z | Vencimiento de derivados | 0.05 | 0.043 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.286 |
-| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.205 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.283 |
+| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.201 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.189 |
-| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.189 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.166 |
-| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.120 |
+| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.185 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.165 |
+| La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.119 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.108 |
 | FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos | 2026-11-28 | pro | +0.098 |
 
@@ -28,13 +28,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-25T09:18:39Z",
+ "inicio": "2026-12-25T10:17:45Z",
  "onchain": {
   "scanned": [
-   981534,
-   981538
+   981539,
+   981541
   ],
-  "calls": 99,
+  "calls": 56,
   "stopped": null,
   "nuevas": 0
  },
