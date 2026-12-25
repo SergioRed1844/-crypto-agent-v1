@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-25T04:22:50Z",
+ "generated_utc": "2026-12-25T05:21:44Z",
  "state": "NEUTRAL",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
- "size_mult": 0.904,
- "bias": 0.024,
- "event_risk": 0.192,
+ "size_mult": 0.9,
+ "bias": 0.023,
+ "event_risk": 0.199,
  "extra_confluence": 0,
  "vote": "FLAT",
  "confidence": 50,
  "reasons": [
-  "Contexto neutral: sesgo +0.02, riesgo de evento 0.19"
+  "Contexto neutral: sesgo +0.02, riesgo de evento 0.20"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.175,
-   "riesgo": 0.164,
+   "riesgo": 0.17,
    "ventana": [
     "2026-12-25T06:00:00Z",
     "2026-12-25T09:00:00Z"
@@ -35,7 +35,7 @@
    "category": "DERIVATIVES_EXPIRY",
    "status": "confirmed",
    "magnitud": 0.05,
-   "riesgo": 0.033,
+   "riesgo": 0.035,
    "ventana": [
     "2026-12-25T14:00:00Z",
     "2026-12-25T17:00:00Z"
@@ -50,7 +50,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.298,
+   "aporte": 0.295,
    "fuente": "noticia"
   },
   {
@@ -59,7 +59,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.227,
+   "aporte": 0.222,
    "fuente": "noticia"
   },
   {
@@ -68,7 +68,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.209,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {
@@ -77,7 +77,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.192,
+   "aporte": -0.191,
    "fuente": "noticia"
   },
   {
@@ -95,7 +95,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.125,
+   "aporte": 0.124,
    "fuente": "noticia"
   },
   {
@@ -104,7 +104,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.111,
+   "aporte": 0.11,
    "fuente": "noticia"
   },
   {
@@ -113,7 +113,7 @@
    "title_es": "FDIC cierra banco de 6.000 millones en Indiana, la mayor quiebra bancaria en dos años",
    "category": "FINANCIAL_CRISIS",
    "stance": "pro",
-   "aporte": 0.1,
+   "aporte": 0.099,
    "fuente": "noticia"
   }
  ],
