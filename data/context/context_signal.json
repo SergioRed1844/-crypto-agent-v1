@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T20:09:28Z",
+ "generated_utc": "2026-12-25T20:50:04Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.396,
+   "aporte": -0.395,
    "fuente": "noticia"
   },
   {
@@ -30,7 +30,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.261,
+   "aporte": 0.26,
    "fuente": "noticia"
   },
   {
@@ -48,7 +48,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.163,
+   "aporte": 0.161,
    "fuente": "noticia"
   },
   {
@@ -57,7 +57,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.159,
+   "aporte": -0.158,
    "fuente": "noticia"
   },
   {
@@ -66,7 +66,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.151,
+   "aporte": -0.148,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.14,
+   "aporte": -0.139,
    "fuente": "noticia"
   },
   {
@@ -84,7 +84,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.11,
+   "aporte": 0.109,
    "fuente": "noticia"
   }
  ],
