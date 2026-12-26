@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-26T07:59:29Z",
+ "updated_utc": "2026-12-26T08:58:52Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14558,6 +14558,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-25T12:00:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "exchange_bug",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Coinbase confirma robo de fondos corporativos por fallo en la plataforma",
+   "source_url": "https://www.forexcrunch.com/blog/2026/12/26/coinbase-corporate-cash-stolen-platform-bug/",
+   "source_title": "forexcrunch.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-coinbase-confirms-corporate-cash-stolen-via-platfo-2026-12-26",
+   "date": "2026-12-26",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "06:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-26T06:30:00Z"
   }
  ]
 }
