@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-25T23:10:16Z",
+ "generated_utc": "2026-12-26T00:09:24Z",
  "fear_greed": {
   "value": 15,
   "label": "Extreme Fear",
-  "avg_7d": 12.7,
-  "avg_30d": 9.6
+  "avg_7d": 13.1,
+  "avg_30d": 9.8
  },
  "stablecoins": {
-  "total_usd": 278822519005,
+  "total_usd": 278813189288,
   "chg_7d_pct": -0.47,
-  "chg_30d_pct": -0.98
+  "chg_30d_pct": -0.99
  },
  "fred": {
   "status": "sin FRED_API_KEY"
@@ -21,7 +21,7 @@
     "Yes": 0.2935,
     "No": 0.7065
    },
-   "volume": 12968381.170558,
+   "volume": 12968674.710558,
    "slug": "next-french-presidential-election"
   },
   "fr-presidential-r2-2027": {
@@ -30,7 +30,7 @@
     "Yes": 0.2935,
     "No": 0.7065
    },
-   "volume": 12968381.170558,
+   "volume": 12968674.710558,
    "slug": "next-french-presidential-election"
   },
   "us-primaries-2028": {
