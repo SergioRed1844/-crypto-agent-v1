@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-26T10:57:05Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-26T11:56:12Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.31 · riesgo de evento 0.00 · tamaño ×0.5 · compras permitidas
 
@@ -8,14 +8,14 @@ Actualizado 2026-12-26T10:57:05Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.379 |
-| Coinbase confirma robo de fondos corporativos por fallo en la plataforma | 2026-12-26 | anti | -0.234 |
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.231 |
+| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.378 |
+| Coinbase confirma robo de fondos corporativos por fallo en la plataforma | 2026-12-26 | anti | -0.233 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.229 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.175 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.149 |
-| Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante in | 2026-12-25 | anti | -0.124 |
-| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.120 |
-| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.111 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.148 |
+| Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante in | 2026-12-25 | anti | -0.123 |
+| Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.118 |
+| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.108 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -24,27 +24,27 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-26T10:57:05Z",
+ "inicio": "2026-12-26T11:56:12Z",
  "onchain": {
   "scanned": [
-   981673,
-   981677
+   981678,
+   981684
   ],
-  "calls": 55,
+  "calls": 87,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 2,
-  "eventos": 1,
-  "urgentes": 1,
+  "titulares": 0,
+  "eventos": 0,
+  "urgentes": 0,
   "metodo": "gemini",
   "agregados": 0
  },
  "gemini": {
-  "model": "gemini-3.8-flash",
-  "ok": 1,
+  "model": null,
+  "ok": 0,
   "errors": []
  },
  "macro_fuentes_ok": 2
