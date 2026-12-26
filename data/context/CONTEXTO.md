@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-26T06:01:01Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-26T06:05:35Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.24 · riesgo de evento 0.00 · tamaño ×0.5 · compras permitidas
 
@@ -14,7 +14,7 @@ Actualizado 2026-12-26T06:01:01Z UTC. Se recalcula cada hora; el calendario y lo
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.152 |
 | Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.133 |
 | Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante in | 2026-12-25 | anti | -0.129 |
-| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.123 |
+| Medida de inflación favorita de la Fed sube a 3,8% superando la meta | 2026-12-24 | anti | -0.122 |
 | La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027 | 2026-12-21 | pro | +0.101 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -24,13 +24,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-26T06:01:01Z",
+ "inicio": "2026-12-26T06:05:35Z",
  "onchain": {
-  "scanned": [
-   981643,
-   981649
-  ],
-  "calls": 72,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
