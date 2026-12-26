@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-26T04:02:46Z",
+ "generated_utc": "2026-12-26T05:01:54Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.244,
+ "bias": -0.243,
  "event_risk": 0.0,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -21,7 +21,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.387,
+   "aporte": -0.386,
    "fuente": "noticia"
   },
   {
@@ -30,7 +30,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.244,
+   "aporte": 0.242,
    "fuente": "noticia"
   },
   {
@@ -39,7 +39,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.179,
+   "aporte": -0.178,
    "fuente": "noticia"
   },
   {
@@ -57,7 +57,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.139,
+   "aporte": 0.136,
    "fuente": "noticia"
   },
   {
@@ -66,7 +66,7 @@
    "title_es": "Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.131,
+   "aporte": -0.13,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "Medida de inflación favorita de la Fed sube a 3,8% superando la meta",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.128,
+   "aporte": -0.125,
    "fuente": "noticia"
   },
   {
@@ -84,7 +84,7 @@
    "title_es": "La Fed mantiene recargos de capital para grandes bancos sin cambios hasta 2027",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.103,
+   "aporte": 0.102,
    "fuente": "noticia"
   }
  ],
