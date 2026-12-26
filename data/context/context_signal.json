@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-26T09:57:48Z",
+ "generated_utc": "2026-12-26T10:01:39Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -39,7 +39,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.233,
+   "aporte": 0.232,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflación",
    "category": "MACRO_DATA",
    "stance": "pro",
-   "aporte": 0.123,
+   "aporte": 0.122,
    "fuente": "noticia"
   },
   {
