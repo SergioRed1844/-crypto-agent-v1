@@ -518,7 +518,6 @@
   }
  },
  "runs": [
-  "2026-12-24T11:36:56+00:00",
   "2026-12-24T12:36:09+00:00",
   "2026-12-24T13:35:15+00:00",
   "2026-12-24T14:34:16+00:00",
@@ -577,9 +576,10 @@
   "2026-12-26T05:02:02+00:00",
   "2026-12-26T06:01:10+00:00",
   "2026-12-26T06:02:05+00:00",
-  "2026-12-26T07:00:34+00:00"
+  "2026-12-26T07:00:34+00:00",
+  "2026-12-26T07:59:44+00:00"
  ],
- "last_scan_utc": "2026-12-26T07:00:34+00:00",
+ "last_scan_utc": "2026-12-26T07:59:44+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -967,9 +967,9 @@
    "nota": "wikimedia"
   },
   "contexto_v42": {
-   "ok": false,
-   "last": null,
-   "nota": "falló: HTTPStatusError: Server error '503 Backend.max_conn reached' for url 'https://raw.githubusercontent.com/SergioRed1844/-crypto-agent-v1/v4"
+   "ok": true,
+   "last": "2026-12-26T07:00:24Z",
+   "nota": "CAUTION"
   }
  },
  "skipped": [],
