@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T13:55:13Z",
+ "generated_utc": "2026-12-27T14:33:41Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.35,
+   "aporte": -0.349,
    "fuente": "noticia"
   },
   {
@@ -30,7 +30,7 @@
    "title_es": "Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.227,
+   "aporte": -0.226,
    "fuente": "noticia"
   },
   {
@@ -39,7 +39,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.184,
+   "aporte": 0.183,
    "fuente": "noticia"
   },
   {
@@ -48,7 +48,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.162,
+   "aporte": -0.161,
    "fuente": "noticia"
   },
   {
@@ -57,7 +57,7 @@
    "title_es": "Minutas de la Fed en el foco ante posible subida de tasas en enero de 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.145,
+   "aporte": -0.144,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "Coinbase confirma robo de fondos corporativos por fallo en la plataforma",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.1,
+   "aporte": -0.099,
    "fuente": "noticia"
   },
   {
