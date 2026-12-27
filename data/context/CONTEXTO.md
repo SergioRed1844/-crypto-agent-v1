@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-27T08:38:55Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-27T09:37:39Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.00 · tamaño ×0.5 · compras permitidas
 
@@ -8,13 +8,13 @@ Actualizado 2026-12-27T08:38:55Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.355 |
-| Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos | 2026-12-27 | anti | -0.234 |
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.193 |
+| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.354 |
+| Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos | 2026-12-27 | anti | -0.232 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.191 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.164 |
-| Japón enfrenta mayor carga de deuda ante expectativas de alzas de tasas | 2026-12-27 | anti | -0.145 |
+| Japón enfrenta mayor carga de deuda ante expectativas de alzas de tasas | 2026-12-27 | anti | -0.144 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.136 |
-| Coinbase confirma robo de fondos corporativos por fallo en la plataforma | 2026-12-26 | anti | -0.103 |
+| Coinbase confirma robo de fondos corporativos por fallo en la plataforma | 2026-12-26 | anti | -0.102 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.089 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -24,13 +24,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-27T08:38:55Z",
+ "inicio": "2026-12-27T09:37:39Z",
  "onchain": {
   "scanned": [
-   981809,
-   981814
+   981815,
+   981819
   ],
-  "calls": 85,
+  "calls": 71,
   "stopped": null,
   "nuevas": 0
  },
