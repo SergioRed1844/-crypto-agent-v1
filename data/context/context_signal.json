@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-27T20:28:27Z",
+ "generated_utc": "2026-12-27T21:27:34Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.336,
- "event_risk": 0.011,
+ "event_risk": 0.012,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.011,
+   "riesgo": 0.012,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -36,7 +36,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.343,
+   "aporte": -0.342,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.218,
+   "aporte": -0.217,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.174,
+   "aporte": 0.173,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.159,
+   "aporte": -0.158,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Minutas de la Fed en el foco ante posible subida de tasas en enero de 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.137,
+   "aporte": -0.136,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.13,
+   "aporte": -0.129,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "Coinbase confirma robo de fondos corporativos por fallo en la plataforma",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.096,
+   "aporte": -0.095,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.085,
+   "aporte": 0.084,
    "fuente": "noticia"
   }
  ],
