@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-27T10:37:07Z",
+ "generated_utc": "2026-12-27T11:36:12Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.34,
+ "bias": -0.339,
  "event_risk": 0.0,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -21,7 +21,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.353,
+   "aporte": -0.352,
    "fuente": "noticia"
   },
   {
@@ -30,7 +30,7 @@
    "title_es": "Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.231,
+   "aporte": -0.23,
    "fuente": "noticia"
   },
   {
@@ -39,7 +39,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.189,
+   "aporte": 0.188,
    "fuente": "noticia"
   },
   {
@@ -57,7 +57,7 @@
    "title_es": "Japón enfrenta mayor carga de deuda ante expectativas de alzas de tasas",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.142,
+   "aporte": -0.141,
    "fuente": "noticia"
   },
   {
@@ -75,7 +75,7 @@
    "title_es": "Coinbase confirma robo de fondos corporativos por fallo en la plataforma",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.102,
+   "aporte": -0.101,
    "fuente": "noticia"
   },
   {
