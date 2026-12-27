@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T17:30:55Z",
+ "updated_utc": "2026-12-27T17:35:27Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14726,6 +14726,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-27T12:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "FED_MINUTES",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Las minutas de la Fed marcarán el cierre del año para Wall Street",
+   "source_url": "https://www.businessday.co.za/markets/2026-12-27-wall-street-week-ahead-fed-minutes-to-close-out-volatile-year-for-us-stocks/",
+   "source_title": "businessday.co.za",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-wall-street-week-ahead-fed-minutes-to-close-out-vo-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "15:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T15:30:00Z"
   }
  ]
 }
