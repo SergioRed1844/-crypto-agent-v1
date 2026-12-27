@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-27T01:44:36Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-27T01:48:56Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.30 · riesgo de evento 0.00 · tamaño ×0.5 · compras permitidas
 
@@ -14,7 +14,7 @@ Actualizado 2026-12-27T01:44:36Z UTC. Se recalcula cada hora; el calendario y lo
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.168 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.140 |
 | Japón enfrenta mayor carga de deuda por expectativas de subidas de tipos ante in | 2026-12-25 | anti | -0.109 |
-| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.092 |
+| Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.091 |
 | Las acciones de EE. UU. extienden su avance ignorando datos negativos de inflaci | 2026-12-24 | pro | +0.088 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -24,19 +24,19 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-27T01:44:36Z",
+ "inicio": "2026-12-27T01:48:56Z",
  "onchain": {
   "scanned": [
-   981763,
-   981770
+   981771,
+   981772
   ],
-  "calls": 88,
+  "calls": 15,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 5,
+  "titulares": 4,
   "eventos": 1,
   "urgentes": 0,
   "metodo": "gemini",
