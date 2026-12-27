@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T04:41:58Z",
+ "updated_utc": "2026-12-27T05:41:05Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14579,6 +14579,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-26T06:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "Interest Rates",
+   "country": "JP",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Japón enfrenta mayor carga de deuda ante expectativas de alzas de tasas",
+   "source_url": "http://www.londonmercury.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "source_title": "londonmercury.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-japan-faces-higher-debt-burden-as-inflation-fuels-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "04:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T04:30:00Z"
   }
  ]
 }
