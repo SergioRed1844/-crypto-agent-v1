@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-27T21:27:34Z",
+ "generated_utc": "2026-12-27T21:31:32Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.336,
+ "bias": -0.338,
  "event_risk": 0.012,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -40,12 +40,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-coinbase-hacked-attackers-steal-corporate-funds-as-2026-12-27",
+   "id": "news-coinbase-says-hackers-exploited-bug-to-steal-corpo-2026-12-27",
    "date": "2026-12-27",
-   "title_es": "Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos",
+   "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.217,
+   "aporte": -0.234,
    "fuente": "noticia"
   },
   {

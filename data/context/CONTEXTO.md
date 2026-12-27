@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-27T21:27:34Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-27T21:31:32Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.01 · tamaño ×0.5 · compras permitidas
 
@@ -13,7 +13,7 @@ Actualizado 2026-12-27T21:27:34Z UTC. Se recalcula cada hora; el calendario y lo
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.342 |
-| Hackean Coinbase y sustraen 86 millones de dólares de fondos corporativos | 2026-12-27 | anti | -0.217 |
+| Coinbase reporta robo de fondos corporativos por explotación de bug | 2026-12-27 | anti | -0.234 |
 | Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.173 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.158 |
 | Minutas de la Fed en el foco ante posible subida de tasas en enero de 2027 | 2026-12-27 | anti | -0.136 |
@@ -28,23 +28,23 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-27T21:27:34Z",
+ "inicio": "2026-12-27T21:31:32Z",
  "onchain": {
   "scanned": [
-   981886,
-   981888
+   981889,
+   981889
   ],
-  "calls": 55,
+  "calls": 16,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 11,
-  "eventos": 0,
-  "urgentes": 0,
+  "titulares": 15,
+  "eventos": 2,
+  "urgentes": 1,
   "metodo": "gemini",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",

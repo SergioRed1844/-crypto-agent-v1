@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T21:27:34Z",
+ "updated_utc": "2026-12-27T21:31:32Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14747,6 +14747,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-27T15:30:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "Exchange Exploit",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
+   "source_url": "https://www.mvariety.com/business/business_news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/article_250f4a9d-2133-4429-9fd0-a3d6211b1fca.html",
+   "source_title": "mvariety.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-coinbase-says-hackers-exploited-bug-to-steal-corpo-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T17:15:00Z"
   }
  ]
 }
