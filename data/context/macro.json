@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-26T23:49:54Z",
+ "generated_utc": "2026-12-27T00:02:41Z",
  "fear_greed": {
-  "value": 15,
+  "value": 16,
   "label": "Extreme Fear",
-  "avg_7d": 13.1,
-  "avg_30d": 9.8
+  "avg_7d": 13.6,
+  "avg_30d": 9.9
  },
  "stablecoins": {
   "total_usd": 278937049721,
