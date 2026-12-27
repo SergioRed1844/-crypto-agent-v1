@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-27T12:35:14Z",
+ "updated_utc": "2026-12-27T13:34:22Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14663,6 +14663,69 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-27T04:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "rate_hike",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Minutas de la Fed en el foco ante posible subida de tasas en enero de 2027",
+   "source_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+   "source_title": "businesstimes.com.sg",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-us-fed-minutes-in-focus-as-wall-street-weighs-anot-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "10:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T10:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "forex_usd",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Dólar estadounidense apunta a su mejor año desde 2022 por expectativas de tasas de la Fed",
+   "source_url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains",
+   "source_title": "businesstimes.com.sg",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-greenback-heads-for-best-year-since-2022-on-fed-ra-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "10:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T10:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "interest_rates",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "La Reserva Federal extiende su lucha contra la inflación hacia 2027",
+   "source_url": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
+   "source_title": "hurriyetdailynews.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-federal-reserve-takes-its-fight-against-inflation-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "12:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T12:00:00Z"
   }
  ]
 }
