@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-27T13:35:22+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-26
+Última corrida: **2026-12-27T13:55:33+00:00 UTC** · 56 activos · contexto v4.2: **DESCONOCIDO** · último resumen: 2026-12-26
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -137,7 +137,7 @@ Ninguno.
 | XRP | sí | 2026-12-27 | caché binance |
 | ^MXX | sí | 2026-12-24 | caché yahoo |
 | ^VIX | sí | 2026-12-24 | caché yahoo |
-| contexto_v42 | sí | 2026-12-27T12:35:14Z | CAUTION |
+| contexto_v42 | NO | — | falló: HTTPStatusError: Server error '503 Backend.max_conn reached' for url 'https://raw.githubusercontent.com/SergioRed1844/-crypto-agent-v1/v4 |
 | fear_greed | sí | 2026-12-27 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-26 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-26 | wikimedia |
