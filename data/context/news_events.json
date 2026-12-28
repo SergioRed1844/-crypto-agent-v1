@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T14:13:28Z",
+ "updated_utc": "2026-12-28T15:12:34Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -15212,6 +15212,27 @@
   },
   {
    "category": "MONETARY_POLICY",
+   "subcategory": "fed_independence",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Trump califica a la Reserva Federal como enemiga de EE. UU.",
+   "source_url": "https://el-balad.com/17080399",
+   "source_title": "el-balad.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-federal-reserve-system-attack-trump-calls-it-u-s-e-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "13:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T13:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
    "subcategory": "BOND_YIELDS",
    "country": "US",
    "crypto_stance": "uncertain",
@@ -15251,6 +15272,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-28T13:30:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "rate_hike_expectation",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Wall Street evalúa subida de tasas de la Fed en enero de 2027",
+   "source_url": "https://www.hellenicshippingnews.com/us-fed-minutes-in-focus-as-wall-street-weighs-another-rate-hike-in-january-2027/",
+   "source_title": "hellenicshippingnews.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-us-fed-minutes-in-focus-as-wall-street-weighs-anot-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "14:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T14:15:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "military_action",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Futuros del Dow Jones caen tras ataque militar de EE. UU. a Cuba",
+   "source_url": "https://www.investors.com:443/market-trend/stock-market-today/dow-jones-futures-trump-us-strike-cuba-amazon-spacex-visa-buy-points/",
+   "source_title": "investors.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-dow-jones-futures-fall-as-trump-launches-precision-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "14:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T14:45:00Z"
   }
  ]
 }
