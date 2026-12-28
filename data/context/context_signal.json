@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T23:26:00Z",
+ "generated_utc": "2026-12-28T00:25:03Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -36,7 +36,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.34,
+   "aporte": -0.339,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.232,
+   "aporte": -0.23,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.17,
+   "aporte": 0.169,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Minutas de la Fed en el foco ante posible subida de tasas en enero de 2027",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.134,
+   "aporte": -0.133,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.084,
+   "aporte": 0.083,
    "fuente": "noticia"
   }
  ],
@@ -112,7 +112,7 @@
   "market": {
    "btc_regime": null,
    "vol_regime": null,
-   "fear_greed": 16
+   "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
   "stablecoins_30d_pct": -0.7
