@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T06:20:11Z",
+ "updated_utc": "2026-12-28T07:19:19Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14831,6 +14831,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-28T05:45:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "EXCHANGE_EXPLOIT",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
+   "source_url": "https://newstodaynet.com/2026/12/28/coinbase-discloses-cyberattack-losses-estimated-at-86-million/",
+   "source_title": "newstodaynet.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-coinbase-discloses-cyberattack-losses-estimated-at-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "06:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T06:45:00Z"
   }
  ]
 }

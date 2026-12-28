@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-28T06:20:11Z",
+ "generated_utc": "2026-12-28T07:19:19Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.346,
- "event_risk": 0.017,
+ "bias": -0.348,
+ "event_risk": 0.018,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.017,
+   "riesgo": 0.018,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -36,16 +36,16 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.333,
+   "aporte": -0.332,
    "fuente": "noticia"
   },
   {
-   "id": "news-coinbase-hit-as-hackers-take-small-amount-of-corpo-2026-12-28",
+   "id": "news-coinbase-discloses-cyberattack-losses-estimated-at-2026-12-28",
    "date": "2026-12-28",
-   "title_es": "Coinbase sufre ataque cibernético donde sustraen fondos corporativos",
+   "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.24,
+   "aporte": -0.254,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.161,
+   "aporte": 0.159,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.141,
+   "aporte": -0.14,
    "fuente": "noticia"
   },
   {

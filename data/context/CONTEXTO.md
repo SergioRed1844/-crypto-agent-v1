@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-28T06:20:11Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-28T07:19:19Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.35 · riesgo de evento 0.02 · tamaño ×0.5 · compras permitidas
 
@@ -8,15 +8,15 @@ Actualizado 2026-12-28T06:20:11Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.017 |
+| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.018 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.333 |
-| Coinbase sufre ataque cibernético donde sustraen fondos corporativos | 2026-12-28 | anti | -0.240 |
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.161 |
+| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.332 |
+| Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares | 2026-12-28 | anti | -0.254 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.159 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.154 |
-| Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas | 2026-12-27 | anti | -0.141 |
+| Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas | 2026-12-27 | anti | -0.140 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.124 |
 | Coinbase reporta robo de fondos corporativos por explotación de bug | 2026-12-27 | anti | -0.111 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.081 |
@@ -28,20 +28,20 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-28T06:20:11Z",
+ "inicio": "2026-12-28T07:19:19Z",
  "onchain": {
   "scanned": [
-   981947,
-   981954
+   981955,
+   981961
   ],
-  "calls": 93,
+  "calls": 116,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 30,
-  "eventos": 9,
+  "titulares": 48,
+  "eventos": 13,
   "urgentes": 2,
   "metodo": "gemini",
   "agregados": 1
