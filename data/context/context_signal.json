@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T01:26:40Z",
+ "generated_utc": "2026-12-28T02:23:30Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -36,7 +36,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.338,
+   "aporte": -0.337,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.229,
+   "aporte": -0.228,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.167,
+   "aporte": 0.166,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.147,
+   "aporte": -0.145,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.127,
+   "aporte": -0.126,
    "fuente": "noticia"
   },
   {
@@ -115,6 +115,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.76
+  "stablecoins_30d_pct": -0.75
  }
 }
