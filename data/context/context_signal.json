@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-28T21:07:39Z",
+ "generated_utc": "2026-12-28T21:13:50Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.375,
+ "bias": -0.376,
  "event_risk": 0.031,
  "extra_confluence": 2,
  "vote": "FLAT",
@@ -40,6 +40,15 @@
    "fuente": "noticia"
   },
   {
+   "id": "news-u-s-two-year-treasury-auction-yield-hits-highest-l-2026-12-28",
+   "date": "2026-12-28",
+   "title_es": "Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.256,
+   "fuente": "noticia"
+  },
+  {
    "id": "news-coinbase-discloses-cyberattack-losses-estimated-at-2026-12-28",
    "date": "2026-12-28",
    "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
@@ -64,15 +73,6 @@
    "category": "GEOPOLITICAL",
    "stance": "anti",
    "aporte": -0.204,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-economists-raise-2027-inflation-interest-rate-fear-2026-12-28",
-   "date": "2026-12-28",
-   "title_es": "Economistas alertan sobre inflación y alzas de tasas para 2027",
-   "category": "MACRO_DATA",
-   "stance": "anti",
-   "aporte": -0.2,
    "fuente": "noticia"
   },
   {
