@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-28T03:22:50Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-28T04:21:43Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.01 · tamaño ×0.5 · compras permitidas
 
@@ -12,13 +12,13 @@ Actualizado 2026-12-28T03:22:50Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.336 |
-| Coinbase reporta robo de fondos corporativos por explotación de bug | 2026-12-27 | anti | -0.226 |
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.165 |
+| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.335 |
+| Coinbase reporta robo de fondos corporativos por explotación de bug | 2026-12-27 | anti | -0.225 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.163 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.155 |
-| Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas | 2026-12-27 | anti | -0.144 |
-| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.126 |
-| Coinbase confirma robo de fondos corporativos por fallo en la plataforma | 2026-12-26 | anti | -0.092 |
+| Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas | 2026-12-27 | anti | -0.143 |
+| Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.125 |
+| Coinbase confirma robo de fondos corporativos por fallo en la plataforma | 2026-12-26 | anti | -0.091 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.082 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -28,17 +28,20 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-28T03:22:50Z",
+ "inicio": "2026-12-28T04:21:43Z",
  "onchain": {
-  "scanned": null,
-  "calls": 1,
+  "scanned": [
+   981931,
+   981937
+  ],
+  "calls": 102,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 17,
-  "eventos": 9,
+  "titulares": 3,
+  "eventos": 0,
   "urgentes": 0,
   "metodo": "gemini",
   "agregados": 0

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T03:22:50Z",
+ "generated_utc": "2026-12-28T04:21:43Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -36,7 +36,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.336,
+   "aporte": -0.335,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.226,
+   "aporte": -0.225,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.165,
+   "aporte": 0.163,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.144,
+   "aporte": -0.143,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.126,
+   "aporte": -0.125,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "Coinbase confirma robo de fondos corporativos por fallo en la plataforma",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.092,
+   "aporte": -0.091,
    "fuente": "noticia"
   },
   {
