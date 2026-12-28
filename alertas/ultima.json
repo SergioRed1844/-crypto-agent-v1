@@ -1,18 +1,19 @@
 {
- "corrida": "2026-12-23 20:40",
- "ultimo_cierre": "2026-12-23",
- "senales_nuevas": 2,
+ "corrida": "2026-12-28 17:04",
+ "ultimo_cierre": "2026-12-28",
+ "senales_nuevas": 3,
  "por_setup": {
-  "CAIDA_GIRO": 2
+  "CAIDA_GIRO": 2,
+  "CATALIZADOR": 1
  },
- "cerradas_hoy": 0,
+ "cerradas_hoy": 3,
  "estudio_pasan": 0,
  "estudio_total": 3,
- "papel_cerradas": 84,
- "papel_abiertas": 26,
- "papel_pendientes": 2,
- "papel_gana": 0.25,
- "papel_neto_medio": -0.055624999999999994,
+ "papel_cerradas": 87,
+ "papel_abiertas": 25,
+ "papel_pendientes": 3,
+ "papel_gana": 0.25287356321839083,
+ "papel_neto_medio": -0.05431821299238215,
  "canales": {
   "correo": false,
   "issue": true,
@@ -20,7 +21,7 @@
  },
  "log": [
   "correo: sin credenciales SMTP",
-  "issue #189 creado (sin SMTP: el correo llega por la notificación de GitHub)",
+  "issue #195 creado (sin SMTP: el correo llega por la notificación de GitHub)",
   "hoja: sin REB_SHEET_URL"
  ]
 }
