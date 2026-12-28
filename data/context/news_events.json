@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T00:25:03Z",
+ "updated_utc": "2026-12-28T01:24:09Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14768,6 +14768,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-27T17:15:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas",
+   "source_url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
+   "source_title": "straitstimes.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-spore-investors-home-owners-can-look-to-upcoming-f-2026-12-27",
+   "date": "2026-12-27",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "22:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-27T22:45:00Z"
   }
  ]
 }
