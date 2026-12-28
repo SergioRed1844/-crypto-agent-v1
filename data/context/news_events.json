@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T19:09:16Z",
+ "updated_utc": "2026-12-28T20:08:24Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -15566,6 +15566,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-28T17:30:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "EXCHANGE_SECURITY",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Coinbase sufrió retiros sospechosos antes de un robo",
+   "source_url": "https://www.bankinfosecurity.com/before-coinbase-theft-trail-tiny-withdrawals-a-33823",
+   "source_title": "bankinfosecurity.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-before-coinbase-theft-a-trail-of-tiny-withdrawals-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "19:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T19:15:00Z"
   }
  ]
 }
