@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T17:16:12Z",
+ "updated_utc": "2026-12-28T18:10:13Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -15503,6 +15503,69 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-28T15:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "INTEREST_RATES",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los activos",
+   "source_url": "https://www.mining.com/web/firm-dollar-and-fed-rate-hike-bets-pressure-gold-prices/",
+   "source_title": "mining.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-firm-dollar-and-fed-rate-hike-bets-pressure-gold-p-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T17:00:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "MILITARY_ACTION",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "El rally de fin de año se frena tras ataques a Cuba y temores por exportaciones de chips",
+   "source_url": "https://www.theepochtimes.com/business/santa-claus-rally-falters-after-cuba-strikes-chip-export-concerns-weigh-on-wall-street-6142051",
+   "source_title": "theepochtimes.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-santa-claus-rally-falters-after-cuba-strikes-chip-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T17:30:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "MILITARY_ACTION",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Wall Street retrocede y el dólar se fortalece tras los ataques de EE.UU. a Cuba",
+   "source_url": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba",
+   "source_title": "euronews.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-wall-street-slips-and-dollar-rises-after-us-strike-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "17:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T17:30:00Z"
   }
  ]
 }

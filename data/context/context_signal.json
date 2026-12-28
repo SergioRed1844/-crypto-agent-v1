@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-28T17:16:12Z",
+ "generated_utc": "2026-12-28T18:10:13Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.376,
- "event_risk": 0.027,
+ "event_risk": 0.028,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 65,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.027,
+   "riesgo": 0.028,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -45,7 +45,7 @@
    "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.239,
+   "aporte": -0.238,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.22,
+   "aporte": -0.219,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "Economistas alertan sobre inflación y alzas de tasas para 2027",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.217,
+   "aporte": -0.213,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.208,
+   "aporte": -0.207,
    "fuente": "noticia"
   },
   {
@@ -85,9 +85,9 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-gold-silver-slide-as-firm-dollar-us-rate-hike-jitt-2026-12-28",
+   "id": "news-firm-dollar-and-fed-rate-hike-bets-pressure-gold-p-2026-12-28",
    "date": "2026-12-28",
-   "title_es": "Oro y plata caen por fortaleza del dólar y temores a subidas de tasas",
+   "title_es": "El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los activos",
    "category": "MONETARY_POLICY",
    "stance": "anti",
    "aporte": -0.148,
@@ -99,7 +99,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.147,
+   "aporte": 0.146,
    "fuente": "noticia"
   }
  ],
