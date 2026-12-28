@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-28T20:08:34+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-28
+Última corrida: **2026-12-28T21:07:36+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-28
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -32,7 +32,7 @@ Ninguno.
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 71% | +0.0% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.0% |
 | Capitulación con miedo extremo | crypto | 7 d | 29 | 40% | 40% | 40% | 84% | +0.0% |
-| Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 40% | 89% | -0.0% |
+| Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 39% | 89% | -0.0% |
 | Capitulación con miedo extremo | crypto | 90 d | 21 | 38% | 43% | 42% | 88% | -0.0% |
 | Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 40% | 59% | +0.2% |
 | Capitulación con miedo extremo | us | 30 d | 42 | 53% | 37% | 41% | 71% | +0.0% |
@@ -137,7 +137,7 @@ Ninguno.
 | XRP | sí | 2026-12-28 | binance |
 | ^MXX | sí | 2026-12-28 | yahoo |
 | ^VIX | sí | 2026-12-28 | yahoo |
-| contexto_v42 | sí | 2026-12-28T19:09:16Z | CAUTION |
+| contexto_v42 | sí | 2026-12-28T20:08:24Z | CAUTION |
 | fear_greed | sí | 2026-12-28 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-27 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-27 | wikimedia |
