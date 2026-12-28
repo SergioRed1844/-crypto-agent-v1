@@ -518,7 +518,6 @@
   }
  },
  "runs": [
-  "2026-12-26T10:57:20+00:00",
   "2026-12-26T11:56:19+00:00",
   "2026-12-26T12:55:26+00:00",
   "2026-12-26T13:54:35+00:00",
@@ -577,9 +576,10 @@
   "2026-12-28T02:23:46+00:00",
   "2026-12-28T03:14:45+00:00",
   "2026-12-28T03:22:52+00:00",
-  "2026-12-28T04:21:57+00:00"
+  "2026-12-28T04:21:57+00:00",
+  "2026-12-28T05:20:58+00:00"
  ],
- "last_scan_utc": "2026-12-28T04:21:57+00:00",
+ "last_scan_utc": "2026-12-28T05:20:58+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -893,7 +893,7 @@
   },
   "wiki_en_Inflation": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_en_Unemployment": {
@@ -903,27 +903,27 @@
   },
   "wiki_en_Bankruptcy": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_en_Financial_crisis": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_es_Recesión": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_es_Crisis_económica": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_es_Inflación": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_es_Devaluación": {
@@ -938,17 +938,17 @@
   },
   "wiki_en_Bitcoin": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_en_Ethereum": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_en_Solana__blockchain_platform_": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_en_Ripple_Labs": {
@@ -958,17 +958,17 @@
   },
   "wiki_en_Dogecoin": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "wiki_en_Cryptocurrency": {
    "ok": true,
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "nota": "wikimedia"
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-28T03:22:50Z",
+   "last": "2026-12-28T04:21:43Z",
    "nota": "CAUTION"
   }
  },
