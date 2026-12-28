@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-28T11:16:11Z",
+ "generated_utc": "2026-12-28T12:15:18Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.366,
- "event_risk": 0.021,
+ "bias": -0.373,
+ "event_risk": 0.022,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.021,
+   "riesgo": 0.022,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -36,7 +36,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.328,
+   "aporte": -0.327,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,16 @@
    "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.248,
+   "aporte": -0.246,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-bitcoin-slips-under-50-000-as-china-chip-curbs-den-2026-12-28",
+   "date": "2026-12-28",
+   "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
+   "category": "TRADE",
+   "stance": "anti",
+   "aporte": -0.23,
    "fuente": "noticia"
   },
   {
@@ -54,7 +63,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.216,
+   "aporte": -0.215,
    "fuente": "noticia"
   },
   {
@@ -63,7 +72,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.154,
+   "aporte": 0.153,
    "fuente": "noticia"
   },
   {
@@ -72,7 +81,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.152,
+   "aporte": -0.151,
    "fuente": "noticia"
   },
   {
@@ -81,7 +90,7 @@
    "title_es": "El oro cae un 1% ante apuestas de subidas de tipos de la Fed y fortaleza del dólar",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.148,
+   "aporte": -0.147,
    "fuente": "noticia"
   },
   {
@@ -90,16 +99,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.122,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-coinbase-says-hackers-exploited-bug-to-steal-corpo-2026-12-27",
-   "date": "2026-12-27",
-   "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
-   "category": "HACK_SECURITY",
-   "stance": "anti",
-   "aporte": -0.108,
+   "aporte": -0.121,
    "fuente": "noticia"
   }
  ],
