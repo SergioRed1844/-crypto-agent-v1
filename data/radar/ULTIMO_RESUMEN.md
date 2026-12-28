@@ -1,6 +1,6 @@
-# 📡 Radar EB — resumen 2026-12-27
+# 📡 Radar EB — resumen 2026-12-28
 
-**Sigo vivo:** 35 corridas en 24 h · última 2026-12-27T14:33:50+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 34 corridas en 24 h · última 2026-12-28T14:13:39+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
@@ -8,7 +8,7 @@ Ningún setup disparó en las últimas 24 h. Eso también es información: no ha
 
 ## Clima de mercado
 
-BTC 49,346 (caída desde máximo de 1 año -49%; Fear&Greed 15) · S&P (SPY) -4.7% vs máximo de 1 año; VIX 14.8 · miedo de hogares (Wikipedia, EUA) z=-2.5 · peso 5 días +0.2% (USD/MXN); IPC vs máximo 1 año -1.7% · contexto v4.2: **CAUTION** (Precaución: sesgo -0.34)
+BTC 49,282 (caída desde máximo de 1 año -49%; Fear&Greed 16) · S&P (SPY) -4.7% vs máximo de 1 año; VIX 14.8 · miedo de hogares (Wikipedia, EUA) z=-2.5 · peso 5 días +0.2% (USD/MXN); IPC vs máximo 1 año -1.7% · contexto v4.2: **CAUTION** (Precaución: sesgo -0.37)
 
 ## Mejor día de compra (día de la semana, encogido)
 
