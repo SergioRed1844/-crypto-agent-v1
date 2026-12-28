@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-28T08:18:23Z",
+ "generated_utc": "2026-12-28T09:17:28Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.347,
- "event_risk": 0.018,
+ "event_risk": 0.019,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.018,
+   "riesgo": 0.019,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -36,7 +36,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.331,
+   "aporte": -0.33,
    "fuente": "noticia"
   },
   {
@@ -45,7 +45,7 @@
    "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.252,
+   "aporte": -0.251,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.158,
+   "aporte": 0.157,
    "fuente": "noticia"
   },
   {
@@ -72,7 +72,7 @@
    "title_es": "Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.138,
+   "aporte": -0.137,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "Coinbase reporta robo de fondos corporativos por explotación de bug",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.11,
+   "aporte": -0.109,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Circle planea abrir oficinas en Brasil para expandir sus stablecoins",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "pro",
-   "aporte": 0.081,
+   "aporte": 0.08,
    "fuente": "noticia"
   }
  ],
