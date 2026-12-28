@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-28T15:12:34Z",
+ "generated_utc": "2026-12-28T16:11:43Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.373,
- "event_risk": 0.024,
+ "event_risk": 0.025,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.024,
+   "riesgo": 0.025,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -45,7 +45,7 @@
    "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.242,
+   "aporte": -0.241,
    "fuente": "noticia"
   },
   {
@@ -54,7 +54,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.224,
+   "aporte": -0.222,
    "fuente": "noticia"
   },
   {
@@ -63,7 +63,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.211,
+   "aporte": -0.21,
    "fuente": "noticia"
   },
   {
@@ -81,7 +81,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.149,
+   "aporte": 0.148,
    "fuente": "noticia"
   },
   {
@@ -90,7 +90,7 @@
    "title_es": "El oro cae un 1% ante apuestas de subidas de tipos de la Fed y fortaleza del dólar",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.144,
+   "aporte": -0.142,
    "fuente": "noticia"
   },
   {
@@ -99,7 +99,7 @@
    "title_es": "Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF",
    "category": "INSTITUTIONAL_ADOPTION",
    "stance": "anti",
-   "aporte": -0.12,
+   "aporte": -0.119,
    "fuente": "noticia"
   }
  ],
@@ -115,6 +115,6 @@
    "fear_greed": 13
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.78
+  "stablecoins_30d_pct": -0.79
  }
 }
