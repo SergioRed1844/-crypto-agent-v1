@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T09:17:28Z",
+ "updated_utc": "2026-12-28T09:22:19Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -14852,6 +14852,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-28T06:45:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "rate_hikes",
+   "country": "JP",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Miembro del BOJ advirtió contra frenar el alza de tasas",
+   "source_url": "https://www.nippon.com/en/articles/-/59617",
+   "source_title": "nippon.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-boj-member-warned-against-holding-off-rate-hike-at-2026-12-28",
+   "date": "2026-12-28",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "07:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-28T07:15:00Z"
   }
  ]
 }

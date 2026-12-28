@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-28T09:17:28Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-28T09:22:19Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.35 · riesgo de evento 0.02 · tamaño ×0.5 · compras permitidas
 
@@ -16,7 +16,7 @@ Actualizado 2026-12-28T09:17:28Z UTC. Se recalcula cada hora; el calendario y lo
 | Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares | 2026-12-28 | anti | -0.251 |
 | Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.157 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.153 |
-| Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas | 2026-12-27 | anti | -0.137 |
+| Miembro del BOJ advirtió contra frenar el alza de tasas | 2026-12-28 | anti | -0.147 |
 | Bitcoin cae por debajo de 46.000 dólares tras salidas de 902 millones de ETF | 2026-12-21 | anti | -0.123 |
 | Coinbase reporta robo de fondos corporativos por explotación de bug | 2026-12-27 | anti | -0.109 |
 | Circle planea abrir oficinas en Brasil para expandir sus stablecoins | 2026-12-14 | pro | +0.080 |
@@ -28,27 +28,27 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-28T09:17:28Z",
+ "inicio": "2026-12-28T09:22:19Z",
  "onchain": {
   "scanned": [
-   981966,
-   981973
+   981974,
+   981981
   ],
-  "calls": 131,
+  "calls": 73,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 0,
-  "eventos": 0,
-  "urgentes": 0,
+  "titulares": 52,
+  "eventos": 15,
+  "urgentes": 4,
   "metodo": "gemini",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
-  "model": null,
-  "ok": 0,
+  "model": "gemini-3.8-flash",
+  "ok": 2,
   "errors": []
  },
  "macro_fuentes_ok": 2

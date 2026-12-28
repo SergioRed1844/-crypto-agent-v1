@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-28T09:17:28Z",
+ "generated_utc": "2026-12-28T09:22:19Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.347,
+ "bias": -0.352,
  "event_risk": 0.019,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 63,
+ "confidence": 64,
  "reasons": [
   "Precaución: sesgo -0.35"
  ],
@@ -67,12 +67,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-spore-investors-home-owners-can-look-to-upcoming-f-2026-12-27",
-   "date": "2026-12-27",
-   "title_es": "Inversores atentos a las próximas minutas de la Fed ante posibles alzas de tasas",
+   "id": "news-boj-member-warned-against-holding-off-rate-hike-at-2026-12-28",
+   "date": "2026-12-28",
+   "title_es": "Miembro del BOJ advirtió contra frenar el alza de tasas",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.137,
+   "aporte": -0.147,
    "fuente": "noticia"
   },
   {
