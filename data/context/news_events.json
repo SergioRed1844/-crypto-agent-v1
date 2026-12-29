@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T06:59:28Z",
+ "updated_utc": "2026-12-29T07:58:30Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16030,6 +16030,27 @@
    "utc": "2026-12-29T02:00:00Z"
   },
   {
+   "category": "CRYPTO_STRUCTURAL",
+   "subcategory": "UPGRADE",
+   "country": "GLOBAL",
+   "crypto_stance": "pro",
+   "prior_tier": 3,
+   "title_es": "Ethereum proyecta actualización de seguridad para 2027",
+   "source_url": "https://investinglive.com/cryptocurrency/ethereum-s-2027-security-upgrade-safer-signatures-first-faster-transactions-later/",
+   "source_title": "investinglive.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-ethereum-2027-security-upgrade-safer-signatures-fi-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "02:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T02:00:00Z"
+  },
+  {
    "category": "GEOPOLITICAL",
    "subcategory": "",
    "country": "US",
@@ -16175,6 +16196,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T04:00:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "EXCHANGE_HACK",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Hacker de Coinbase preparó ataque durante 19 meses según BitOK",
+   "source_url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
+   "source_title": "cointelegraph.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-coinbase-hacker-spent-19-months-preparing-for-atta-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "06:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T06:15:00Z"
   }
  ]
 }

@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-29T06:59:28Z",
+ "generated_utc": "2026-12-29T07:58:30Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.372,
- "event_risk": 0.07,
+ "bias": -0.361,
+ "event_risk": 0.072,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
  "reasons": [
-  "Precaución: sesgo -0.37"
+  "Precaución: sesgo -0.36"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.047,
+   "riesgo": 0.049,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -35,7 +35,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.015,
+   "riesgo": 0.016,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
@@ -64,7 +64,16 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.31,
+   "aporte": -0.309,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-ethereum-2027-security-upgrade-safer-signatures-fi-2026-12-29",
+   "date": "2026-12-29",
+   "title_es": "Ethereum proyecta actualización de seguridad para 2027",
+   "category": "CRYPTO_STRUCTURAL",
+   "stance": "pro",
+   "aporte": 0.294,
    "fuente": "noticia"
   },
   {
@@ -73,7 +82,7 @@
    "title_es": "Coinbase confirma explotación de fallo tras retiros de 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.233,
+   "aporte": -0.232,
    "fuente": "noticia"
   },
   {
@@ -82,7 +91,7 @@
    "title_es": "Trump califica a la Reserva Federal como el mayor y más peligroso enemigo del país",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.228,
+   "aporte": 0.227,
    "fuente": "noticia"
   },
   {
@@ -91,7 +100,7 @@
    "title_es": "Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.209,
+   "aporte": -0.204,
    "fuente": "noticia"
   },
   {
@@ -100,7 +109,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.196,
+   "aporte": -0.195,
    "fuente": "noticia"
   },
   {
@@ -109,7 +118,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.192,
+   "aporte": -0.191,
    "fuente": "noticia"
   },
   {
@@ -119,15 +128,6 @@
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
    "aporte": -0.143,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-firm-dollar-and-fed-rate-hike-bets-pressure-gold-p-2026-12-28",
-   "date": "2026-12-28",
-   "title_es": "El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los activos",
-   "category": "MONETARY_POLICY",
-   "stance": "anti",
-   "aporte": -0.133,
    "fuente": "noticia"
   }
  ],
