@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T12:58:43Z",
+ "updated_utc": "2026-12-29T13:53:37Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16448,6 +16448,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T10:00:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Ataques militares de EE. UU. en Cuba golpean los mercados de divisas",
+   "source_url": "https://www.citizen.co.za/business/us-strike-on-cuba-rand-takes-a-beating/",
+   "source_title": "citizen.co.za",
+   "confidence": 0.95,
+   "origin": "gemini/GDELT",
+   "id": "news-us-strike-on-cuba-rand-takes-a-beating-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "12:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T12:45:00Z"
   }
  ]
 }
