@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T07:58:30Z",
+ "updated_utc": "2026-12-29T08:57:35Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16217,6 +16217,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T06:15:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Bolsas asiáticas suben ante esperanzas de que ataque de EE. UU. a Cuba no escale",
+   "source_url": "https://www.morningstar.com/news/dow-jones/20261229154/dow-jones-top-markets-headlines-at-1-am-et-asian-stocks-rise-amid-hopes-us-attack-on-cuba-wont-escalate-trumps",
+   "source_title": "morningstar.com",
+   "confidence": 0.8,
+   "origin": "gemini/GDELT",
+   "id": "news-dow-jones-top-markets-headlines-at-1-am-et-asian-s-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "08:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T08:00:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "",
+   "country": "KP",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
+   "source_url": "https://www.moneycontrol.com/news/business/north-korea-stole-a-record-6-95-billion-in-crypto-in-2026-this-one-hack-accounted-for-over-90-14112979.html",
+   "source_title": "moneycontrol.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-north-korea-stole-a-record-6-95-billion-in-crypto-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "08:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T08:15:00Z"
   }
  ]
 }
