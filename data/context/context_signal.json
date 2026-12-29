@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T16:50:54Z",
+ "generated_utc": "2026-12-29T16:55:57Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -9,9 +9,9 @@
  "event_risk": 0.104,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 65,
+ "confidence": 64,
  "reasons": [
-  "Precaución: sesgo -0.38"
+  "Precaución: sesgo -0.37"
  ],
  "upcoming": [
   {
@@ -82,7 +82,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.274,
+   "aporte": -0.273,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.206,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {

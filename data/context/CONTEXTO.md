@@ -1,10 +1,10 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-29T16:50:54Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-29T16:55:57Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.38 · riesgo de evento 0.10 · tamaño ×0.5 · compras permitidas
 
-- Precaución: sesgo -0.38
+- Precaución: sesgo -0.37
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
@@ -16,11 +16,11 @@ Actualizado 2026-12-29T16:50:54Z UTC. Se recalcula cada hora; el calendario y lo
 |---|---|---|---|
 | Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.301 |
 | Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.287 |
-| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.274 |
+| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.273 |
 | Futuros caen tras venta masiva de bonos que eleva el rendimiento a 10 años al 5, | 2026-12-29 | anti | -0.255 |
 | Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.236 |
 | Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.233 |
-| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.206 |
+| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.205 |
 | Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.181 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -30,27 +30,24 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-29T16:50:54Z",
+ "inicio": "2026-12-29T16:55:57Z",
  "onchain": {
-  "scanned": [
-   982189,
-   982194
-  ],
-  "calls": 155,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 63,
-  "eventos": 9,
-  "urgentes": 6,
+  "titulares": 23,
+  "eventos": 3,
+  "urgentes": 1,
   "metodo": "gemini",
-  "agregados": 4
+  "agregados": 0
  },
  "gemini": {
   "model": "gemini-3.8-flash",
-  "ok": 2,
+  "ok": 1,
   "errors": []
  },
  "macro_fuentes_ok": 2
