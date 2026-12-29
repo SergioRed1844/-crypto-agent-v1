@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T21:30:15Z",
+ "generated_utc": "2026-12-29T21:46:52Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.374,
- "event_risk": 0.126,
+ "event_risk": 0.127,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.086,
+   "riesgo": 0.087,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -64,7 +64,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.297,
+   "aporte": -0.296,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.283,
+   "aporte": 0.282,
    "fuente": "noticia"
   },
   {
@@ -86,12 +86,12 @@
    "fuente": "noticia"
   },
   {
-   "id": "news-futures-slip-as-global-bond-rout-sends-10y-yield-t-2026-12-29",
+   "id": "news-bitcoin-price-sinks-toward-48k-as-bond-yields-jump-2026-12-29",
    "date": "2026-12-29",
-   "title_es": "Futuros caen tras venta masiva de bonos que eleva el rendimiento a 10 años al 5,10%",
+   "title_es": "Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.231,
+   "aporte": -0.244,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.198,
+   "aporte": -0.197,
    "fuente": "noticia"
   },
   {

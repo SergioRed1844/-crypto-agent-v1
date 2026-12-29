@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T21:30:15Z",
+ "updated_utc": "2026-12-29T21:46:52Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16597,6 +16597,27 @@
    "utc": "2026-12-29T16:00:00Z"
   },
   {
+   "category": "ELECTION",
+   "subcategory": "CONGRESS_CONTROL",
+   "country": "US",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Demócratas toman el control del Congreso de Estados Unidos",
+   "source_url": "https://www.aol.com/articles/democrats-taking-control-congress-means-153913000.html",
+   "source_title": "aol.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-democrats-are-taking-control-of-congress-what-that-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "16:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T16:30:00Z"
+  },
+  {
    "category": "MONETARY_POLICY",
    "subcategory": "rate_expectations",
    "country": "US",
@@ -16637,6 +16658,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T18:00:00Z"
+  },
+  {
+   "category": "MONETARY_POLICY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Rendimiento del bono estadounidense a 10 años toca máximos de un mes",
+   "source_url": "https://www.livemint.com/market/us-10-year-yield-highest-in-nearly-a-month-7-year-note-auction-sees-lukewarm-demand-11798569218318.html",
+   "source_title": "livemint.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-us-10-year-yield-highest-in-nearly-a-month-7-year-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "19:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T19:30:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos",
+   "source_url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+   "source_title": "cointelegraph.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-bitcoin-price-sinks-toward-48k-as-bond-yields-jump-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "20:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T20:15:00Z"
   },
   {
    "category": "HACK_SECURITY",
