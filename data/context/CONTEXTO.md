@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-29T01:08:20Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-29T02:03:43Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.38 · riesgo de evento 0.06 · tamaño ×0.5 · compras permitidas
 
@@ -8,20 +8,20 @@ Actualizado 2026-12-29T01:08:20Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.037 |
+| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.038 |
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.012 |
 | California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.007 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.315 |
-| Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024 | 2026-12-28 | anti | -0.236 |
-| Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares | 2026-12-28 | anti | -0.228 |
-| Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.206 |
-| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.199 |
-| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.146 |
-| El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los acti | 2026-12-28 | anti | -0.140 |
-| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.137 |
+| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.314 |
+| Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024 | 2026-12-28 | anti | -0.231 |
+| Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares | 2026-12-28 | anti | -0.227 |
+| Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.205 |
+| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.198 |
+| Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.145 |
+| El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los acti | 2026-12-28 | anti | -0.139 |
+| Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China | 2026-12-24 | pro | +0.136 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,17 +30,20 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-29T01:08:20Z",
+ "inicio": "2026-12-29T02:03:43Z",
  "onchain": {
-  "scanned": null,
-  "calls": 1,
+  "scanned": [
+   982087,
+   982087
+  ],
+  "calls": 21,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
   "titulares": 12,
-  "eventos": 2,
+  "eventos": 4,
   "urgentes": 1,
   "metodo": "gemini",
   "agregados": 0

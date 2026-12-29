@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T01:08:20Z",
+ "generated_utc": "2026-12-29T02:03:43Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.376,
- "event_risk": 0.055,
+ "event_risk": 0.057,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 65,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.037,
+   "riesgo": 0.038,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -64,7 +64,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.315,
+   "aporte": -0.314,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.236,
+   "aporte": -0.231,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Coinbase revela ciberataque con pérdidas estimadas en 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.228,
+   "aporte": -0.227,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.206,
+   "aporte": -0.205,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.199,
+   "aporte": -0.198,
    "fuente": "noticia"
   },
   {
@@ -109,7 +109,7 @@
    "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.146,
+   "aporte": -0.145,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los activos",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.14,
+   "aporte": -0.139,
    "fuente": "noticia"
   },
   {
@@ -127,7 +127,7 @@
    "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
    "category": "TRADE",
    "stance": "pro",
-   "aporte": 0.137,
+   "aporte": 0.136,
    "fuente": "noticia"
   }
  ],
@@ -143,6 +143,6 @@
    "fear_greed": 12
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.7
+  "stablecoins_30d_pct": -0.71
  }
 }
