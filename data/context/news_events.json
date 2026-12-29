@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T10:56:03Z",
+ "updated_utc": "2026-12-29T11:55:08Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16427,6 +16427,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T08:30:00Z"
+  },
+  {
+   "category": "GEOPOLITICAL",
+   "subcategory": "WAR_CONFLICT",
+   "country": "GLOBAL",
+   "crypto_stance": "uncertain",
+   "prior_tier": 3,
+   "title_es": "Acciones energéticas suben tras ataques a petroleros en Ormuz",
+   "source_url": "https://www.rttnews.com/story.aspx?Id=3725807",
+   "source_title": "rttnews.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-ftse-100-little-changed-energy-stocks-rise-amid-ho-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "10:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T10:00:00Z"
   }
  ]
 }
