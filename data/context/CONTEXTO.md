@@ -1,8 +1,8 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-29T05:01:27Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-29T05:07:18Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.06 · tamaño ×0.5 · compras permitidas
+**Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.07 · tamaño ×0.5 · compras permitidas
 
 - Precaución: sesgo -0.37
 
@@ -18,7 +18,7 @@ Actualizado 2026-12-29T05:01:27Z UTC. Se recalcula cada hora; el calendario y lo
 | Coinbase confirma explotación de fallo tras retiros de 86 millones de dólares | 2026-12-29 | anti | -0.236 |
 | Trump califica a la Reserva Federal como el mayor y más peligroso enemigo del pa | 2026-12-29 | pro | +0.232 |
 | Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024 | 2026-12-28 | anti | -0.217 |
-| Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.200 |
+| Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.199 |
 | Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.194 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.144 |
 | El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los acti | 2026-12-28 | anti | -0.136 |
@@ -30,7 +30,7 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-29T05:01:27Z",
+ "inicio": "2026-12-29T05:07:18Z",
  "onchain": {
   "scanned": null,
   "calls": 1,
@@ -39,11 +39,11 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 15,
-  "eventos": 3,
-  "urgentes": 2,
+  "titulares": 40,
+  "eventos": 15,
+  "urgentes": 14,
   "metodo": "gemini",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",

@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T05:01:27Z",
+ "generated_utc": "2026-12-29T05:07:18Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.373,
- "event_risk": 0.064,
+ "event_risk": 0.065,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -100,7 +100,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.2,
+   "aporte": -0.199,
    "fuente": "noticia"
   },
   {
