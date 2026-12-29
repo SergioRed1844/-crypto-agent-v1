@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T20:47:35Z",
+ "generated_utc": "2026-12-29T20:52:24Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.083,
+   "riesgo": 0.084,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -91,7 +91,7 @@
    "title_es": "Futuros caen tras venta masiva de bonos que eleva el rendimiento a 10 años al 5,10%",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.235,
+   "aporte": -0.234,
    "fuente": "noticia"
   },
   {

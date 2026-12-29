@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T20:47:35Z",
+ "updated_utc": "2026-12-29T20:52:24Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16637,6 +16637,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T18:00:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 4,
+   "title_es": "Bitcoin cae con fuerza tras brecha de seguridad en Coinbase",
+   "source_url": "https://www.naturalnews.com/2026-12-29-bitcoin-falls-after-coinbase-breach-shakes-investor-confidence.html",
+   "source_title": "naturalnews.com",
+   "confidence": 0.75,
+   "origin": "gemini/GDELT",
+   "id": "news-bitcoin-falls-sharply-after-coinbase-breach-shakes-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "20:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T20:30:00Z"
   }
  ]
 }
