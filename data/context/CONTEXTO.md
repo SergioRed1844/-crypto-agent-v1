@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-29T13:53:37Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-29T13:58:03Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.36 · riesgo de evento 0.09 · tamaño ×0.5 · compras permitidas
 
@@ -17,10 +17,10 @@ Actualizado 2026-12-29T13:53:37Z UTC. Se recalcula cada hora; el calendario y lo
 | Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.303 |
 | Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.289 |
 | Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.278 |
-| Trump declara a la Reserva Federal el enemigo más peligroso de EE.UU. | 2026-12-29 | pro | +0.223 |
+| Trump declara a la Reserva Federal el enemigo más peligroso de EE.UU. | 2026-12-29 | pro | +0.222 |
 | Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.185 |
 | Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.184 |
-| Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024 | 2026-12-28 | anti | -0.181 |
+| Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024 | 2026-12-28 | anti | -0.180 |
 | Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad | 2026-12-21 | anti | -0.140 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -30,23 +30,23 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-29T13:53:37Z",
+ "inicio": "2026-12-29T13:58:03Z",
  "onchain": {
   "scanned": [
-   982169,
-   982176
+   982177,
+   982178
   ],
-  "calls": 106,
+  "calls": 35,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
   "titulares": 40,
-  "eventos": 3,
+  "eventos": 4,
   "urgentes": 3,
   "metodo": "gemini",
-  "agregados": 1
+  "agregados": 0
  },
  "gemini": {
   "model": "gemini-3.8-flash",

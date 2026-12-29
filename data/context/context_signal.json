@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T13:53:37Z",
+ "generated_utc": "2026-12-29T13:58:03Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.363,
- "event_risk": 0.092,
+ "event_risk": 0.093,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -91,7 +91,7 @@
    "title_es": "Trump declara a la Reserva Federal el enemigo más peligroso de EE.UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.223,
+   "aporte": 0.222,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.181,
+   "aporte": -0.18,
    "fuente": "noticia"
   },
   {
