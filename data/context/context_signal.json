@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-29T04:01:53Z",
+ "generated_utc": "2026-12-29T04:54:40Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.376,
- "event_risk": 0.062,
+ "bias": -0.373,
+ "event_risk": 0.064,
  "extra_confluence": 2,
  "vote": "FLAT",
- "confidence": 65,
+ "confidence": 64,
  "reasons": [
-  "Precaución: sesgo -0.38"
+  "Precaución: sesgo -0.37"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.042,
+   "riesgo": 0.043,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -73,7 +73,16 @@
    "title_es": "Coinbase confirma explotación de fallo tras retiros de 86 millones de dólares",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.237,
+   "aporte": -0.236,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-trump-fed-reserve-is-nation-biggest-and-most-dange-2026-12-29",
+   "date": "2026-12-29",
+   "title_es": "Trump califica a la Reserva Federal como el mayor y más peligroso enemigo del país",
+   "category": "MONETARY_POLICY",
+   "stance": "pro",
+   "aporte": 0.232,
    "fuente": "noticia"
   },
   {
@@ -82,7 +91,7 @@
    "title_es": "Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.222,
+   "aporte": -0.218,
    "fuente": "noticia"
   },
   {
@@ -91,7 +100,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.201,
+   "aporte": -0.2,
    "fuente": "noticia"
   },
   {
@@ -100,7 +109,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.195,
+   "aporte": -0.194,
    "fuente": "noticia"
   },
   {
@@ -118,16 +127,7 @@
    "title_es": "El dólar firme y las apuestas de subidas de tipos de la Fed presionan a los activos",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.137,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-wall-street-ticks-higher-on-china-trade-truce-exte-2026-12-24",
-   "date": "2026-12-24",
-   "title_es": "Wall Street avanza tras extensión de la tregua comercial entre EE. UU. y China",
-   "category": "TRADE",
-   "stance": "pro",
-   "aporte": 0.134,
+   "aporte": -0.136,
    "fuente": "noticia"
   }
  ],
