@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T14:52:44Z",
+ "updated_utc": "2026-12-29T15:51:46Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16469,6 +16469,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T12:45:00Z"
+  },
+  {
+   "category": "CRYPTO_REGULATION",
+   "subcategory": "LEGISLATION",
+   "country": "IN",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
+   "source_url": "https://www.deccanchronicle.com/nation/india-not-ready-for-comprehensive-crypto-regulation-parliamentary-panel-2018397",
+   "source_title": "deccanchronicle.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-india-not-ready-for-comprehensive-crypto-regulatio-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "14:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T14:00:00Z"
+  },
+  {
+   "category": "MACRO_DATA",
+   "subcategory": "BOND_YIELDS",
+   "country": "US",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Futuros caen tras venta masiva de bonos que eleva el rendimiento a 10 años al 5,10%",
+   "source_url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+   "source_title": "zerohedge.com",
+   "confidence": 0.9,
+   "origin": "gemini/GDELT",
+   "id": "news-futures-slip-as-global-bond-rout-sends-10y-yield-t-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "14:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T14:45:00Z"
   }
  ]
 }

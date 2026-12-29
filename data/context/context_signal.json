@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-29T14:52:44Z",
+ "generated_utc": "2026-12-29T15:51:46Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.362,
- "event_risk": 0.096,
+ "bias": -0.374,
+ "event_risk": 0.1,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
  "reasons": [
-  "Precaución: sesgo -0.36"
+  "Precaución: sesgo -0.37"
  ],
  "upcoming": [
   {
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.065,
+   "riesgo": 0.068,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -35,7 +35,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.021,
+   "riesgo": 0.022,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
@@ -73,7 +73,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.288,
+   "aporte": 0.287,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,25 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.277,
+   "aporte": -0.275,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-futures-slip-as-global-bond-rout-sends-10y-yield-t-2026-12-29",
+   "date": "2026-12-29",
+   "title_es": "Futuros caen tras venta masiva de bonos que eleva el rendimiento a 10 años al 5,10%",
+   "category": "MACRO_DATA",
+   "stance": "anti",
+   "aporte": -0.26,
+   "fuente": "noticia"
+  },
+  {
+   "id": "news-india-not-ready-for-comprehensive-crypto-regulatio-2026-12-29",
+   "date": "2026-12-29",
+   "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
+   "category": "CRYPTO_REGULATION",
+   "stance": "anti",
+   "aporte": -0.234,
    "fuente": "noticia"
   },
   {
@@ -91,16 +109,7 @@
    "title_es": "Trump declara a la Reserva Federal el enemigo más peligroso de EE.UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.221,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-bitcoin-slips-under-50-000-as-china-chip-curbs-den-2026-12-28",
-   "date": "2026-12-28",
-   "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
-   "category": "TRADE",
-   "stance": "anti",
-   "aporte": -0.184,
+   "aporte": 0.219,
    "fuente": "noticia"
   },
   {
@@ -109,25 +118,16 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.183,
+   "aporte": -0.182,
    "fuente": "noticia"
   },
   {
-   "id": "news-u-s-two-year-treasury-auction-yield-hits-highest-l-2026-12-28",
+   "id": "news-bitcoin-slips-under-50-000-as-china-chip-curbs-den-2026-12-28",
    "date": "2026-12-28",
-   "title_es": "Rendimiento de subasta del Tesoro a 2 años de EE. UU. toca máximos desde 2024",
-   "category": "MACRO_DATA",
+   "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
+   "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.177,
-   "fuente": "noticia"
-  },
-  {
-   "id": "news-hong-kong-tells-crypto-brokers-to-halt-withdrawals-2026-12-21",
-   "date": "2026-12-21",
-   "title_es": "Hong Kong exige a brokers cripto suspender retiros sin medidas de seguridad",
-   "category": "CRYPTO_REGULATION",
-   "stance": "anti",
-   "aporte": -0.14,
+   "aporte": -0.182,
    "fuente": "noticia"
   }
  ],
