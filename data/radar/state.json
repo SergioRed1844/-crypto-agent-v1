@@ -522,7 +522,6 @@
   }
  },
  "runs": [
-  "2026-12-27T05:42:28+00:00",
   "2026-12-27T06:28:07+00:00",
   "2026-12-27T06:40:39+00:00",
   "2026-12-27T07:39:48+00:00",
@@ -581,13 +580,14 @@
   "2026-12-28T22:07:30+00:00",
   "2026-12-28T22:56:26+00:00",
   "2026-12-28T23:06:15+00:00",
-  "2026-12-29T00:05:49+00:00"
+  "2026-12-29T00:05:49+00:00",
+  "2026-12-29T01:04:28+00:00"
  ],
- "last_scan_utc": "2026-12-29T00:05:49+00:00",
+ "last_scan_utc": "2026-12-29T01:04:28+00:00",
  "health": {
   "AAPL": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "AC.MX": {
@@ -612,7 +612,7 @@
   },
   "AMZN": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "ASURB.MX": {
@@ -652,7 +652,7 @@
   },
   "DIA": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "DOGE": {
@@ -687,7 +687,7 @@
   },
   "GLD": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "GMEXICOB.MX": {
@@ -697,7 +697,7 @@
   },
   "GOOGL": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "GRUMAB.MX": {
@@ -707,12 +707,12 @@
   },
   "IWM": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "JPM": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "KIMBERA.MX": {
@@ -742,12 +742,12 @@
   },
   "META": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "MSFT": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "MXN=X": {
@@ -762,7 +762,7 @@
   },
   "NVDA": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "OMAB.MX": {
@@ -782,12 +782,12 @@
   },
   "QQQ": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "SMH": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "SOL": {
@@ -797,7 +797,7 @@
   },
   "SPY": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "TRX": {
@@ -807,7 +807,7 @@
   },
   "TSLA": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "WALMEX.MX": {
@@ -817,52 +817,52 @@
   },
   "WMT": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLE": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLF": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLI": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLK": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLP": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLU": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLV": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XLY": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XOM": {
    "ok": true,
-   "last": "2026-12-28",
+   "last": "2026-12-24",
    "nota": "yahoo"
   },
   "XRP": {
@@ -972,29 +972,12 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-28T23:06:06Z",
+   "last": "2026-12-29T00:05:15Z",
    "nota": "CAUTION"
   }
  },
  "skipped": [],
- "last_candidates": [
-  {
-   "sym": "TSLA",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-28",
-   "level": "VIGILANCIA",
-   "why": [
-    "la ventaja no es creíble: cota baja 41% vs día cualquiera 41%",
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.2 pp < 5 pp"
-   ],
-   "p": 0.447,
-   "base": 0.415,
-   "ret": 0.0065,
-   "h": 7
-  }
- ],
+ "last_candidates": [],
  "digest_issue": {
   "2026-10": 5,
   "2026-11": 11,
