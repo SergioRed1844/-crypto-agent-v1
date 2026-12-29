@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-29T17:50:15Z",
+ "generated_utc": "2026-12-29T18:49:23Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.375,
- "event_risk": 0.108,
+ "event_risk": 0.113,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.074,
+   "riesgo": 0.077,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -35,7 +35,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.024,
+   "riesgo": 0.025,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
@@ -64,7 +64,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.3,
+   "aporte": -0.299,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.286,
+   "aporte": 0.285,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.272,
+   "aporte": -0.27,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Futuros caen tras venta masiva de bonos que eleva el rendimiento a 10 años al 5,10%",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.25,
+   "aporte": -0.245,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.235,
+   "aporte": 0.233,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.204,
+   "aporte": -0.202,
    "fuente": "noticia"
   },
   {
@@ -127,7 +127,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.18,
+   "aporte": -0.179,
    "fuente": "noticia"
   }
  ],

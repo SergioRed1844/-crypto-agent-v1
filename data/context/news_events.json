@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-29T17:50:15Z",
+ "updated_utc": "2026-12-29T18:49:23Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16595,6 +16595,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T16:00:00Z"
+  },
+  {
+   "category": "HACK_SECURITY",
+   "subcategory": "",
+   "country": "KR",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "title_es": "Corea del Sur denuncia robo récord de 6.900 millones en cripto por Corea del Norte",
+   "source_url": "https://www.pymnts.com/cybersecurity/2026/south-korea-says-north-korea-stole-record-6-9-billion-in-crypto/",
+   "source_title": "pymnts.com",
+   "confidence": 0.85,
+   "origin": "gemini/GDELT",
+   "id": "news-pymnts-south-korea-says-north-korea-stole-record-6-2026-12-29",
+   "date": "2026-12-29",
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "time_local": "18:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T18:00:00Z"
   }
  ]
 }
