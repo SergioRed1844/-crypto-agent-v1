@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-30T13:33:28Z",
+ "updated_utc": "2026-12-30T14:32:31Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16784,6 +16784,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-30T01:00:00Z"
+  },
+  {
+   "id": "news-gold-prices-fall-1-900-to-one-month-low-of-1-26-90-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Gold Prices Fall ₹1 , 900 To One - Month Low Of ₹1 , 26 , 900 Per 10 Grams , Silver Drops ₹3 , 000 Amid Firm US Dollar And Fed Rate Hike Worries",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.freepressjournal.in/business/gold-prices-fall-1900-to-one-month-low-of-126900-per-10-grams-silver-drops-3000-amid-firm-us-dollar-and-fed-rate-hike-worries",
+   "source_title": "freepressjournal.in",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "13:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T13:45:00Z"
   }
  ]
 }
