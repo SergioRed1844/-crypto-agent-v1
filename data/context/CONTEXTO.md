@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-30T00:44:14Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-30T00:49:04Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.14 · tamaño ×0.5 · compras permitidas
 
@@ -8,7 +8,7 @@ Actualizado 2026-12-30T00:44:14Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.098 |
+| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.099 |
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.032 |
 | California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.018 |
 
@@ -18,7 +18,7 @@ Actualizado 2026-12-30T00:44:14Z UTC. Se recalcula cada hora; el calendario y lo
 | Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.280 |
 | Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.261 |
 | Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos | 2026-12-29 | anti | -0.229 |
-| Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.228 |
+| Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.227 |
 | Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.221 |
 | La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.192 |
 | Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.173 |
@@ -30,13 +30,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-30T00:44:14Z",
+ "inicio": "2026-12-30T00:49:04Z",
  "onchain": {
-  "scanned": [
-   982223,
-   982229
-  ],
-  "calls": 125,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
