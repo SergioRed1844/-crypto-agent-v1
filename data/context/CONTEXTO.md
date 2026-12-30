@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-30T04:40:46Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-30T04:43:41Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.17 · tamaño ×0.5 · compras permitidas
 
@@ -30,13 +30,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-30T04:40:46Z",
+ "inicio": "2026-12-30T04:43:41Z",
  "onchain": {
   "scanned": [
-   982250,
-   982257
+   982258,
+   982260
   ],
-  "calls": 72,
+  "calls": 25,
   "stopped": null,
   "nuevas": 0
  },
