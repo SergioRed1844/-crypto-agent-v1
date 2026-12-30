@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-30T19:28:18Z",
+ "updated_utc": "2026-12-30T20:27:24Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16805,6 +16805,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-30T13:45:00Z"
+  },
+  {
+   "id": "news-fed-minutes-almost-all-participants-see-further-ra-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed minutes : Almost all participants see further rate hikes as appropriate",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
+   "source_title": "investinglive.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "19:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T19:30:00Z"
   }
  ]
 }
