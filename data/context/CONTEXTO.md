@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-30T01:43:35Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-30T02:10:58Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.15 · tamaño ×0.5 · compras permitidas
 
@@ -8,20 +8,20 @@ Actualizado 2026-12-30T01:43:35Z UTC. Se recalcula cada hora; el calendario y lo
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.103 |
-| Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.033 |
+| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.104 |
+| Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.034 |
 | California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.019 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
-| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.293 |
+| Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.292 |
 | Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.279 |
-| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.260 |
+| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.259 |
 | Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.227 |
-| Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos | 2026-12-29 | anti | -0.224 |
-| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.220 |
-| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.191 |
-| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.172 |
+| Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos | 2026-12-29 | anti | -0.222 |
+| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.219 |
+| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.190 |
+| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.171 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,23 +30,23 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-30T01:43:35Z",
+ "inicio": "2026-12-30T02:10:58Z",
  "onchain": {
   "scanned": [
-   982230,
-   982234
+   982235,
+   982239
   ],
-  "calls": 93,
+  "calls": 53,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 36,
-  "eventos": 1,
-  "urgentes": 1,
+  "titulares": 40,
+  "eventos": 2,
+  "urgentes": 2,
   "metodo": "palabras-clave",
-  "agregados": 1
+  "agregados": 2
  },
  "gemini": {
   "model": "gemini-3.8-flash",

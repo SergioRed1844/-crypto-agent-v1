@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-30T01:43:35Z",
+ "updated_utc": "2026-12-30T02:10:58Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16742,6 +16742,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-29T20:30:00Z"
+  },
+  {
+   "id": "news-international-business-fed-snubs-white-house-to-wi-2026-12-29",
+   "date": "2026-12-29",
+   "category": "GEOPOLITICAL",
+   "subcategory": "CONFLICT",
+   "country": "GLOBAL",
+   "title_es": "International Business : Fed snubs White House to win war of independence",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.gdnonline.com:443/Details/1417179",
+   "source_title": "gdnonline.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "21:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-29T21:30:00Z"
+  },
+  {
+   "id": "news-fed-minutes-preview-three-things-to-watch-as-marke-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed minutes preview : three things to watch as markets bet on a January rate hike",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
+   "source_title": "investinglive.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "01:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T01:00:00Z"
   }
  ]
 }
