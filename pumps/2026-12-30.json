@@ -1,0 +1,569 @@
+{
+ "generado": "2026-12-30T08:37:46.105957+00:00",
+ "fecha_cdmx": "2026-12-30",
+ "prueba": false,
+ "n_eventos": 3293,
+ "validacion": {
+  "corto": {
+   "n_train": 1815,
+   "n_test": 1478,
+   "tasa_test": 0.413,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1359,
+     "pred": 0.416,
+     "real": 0.417
+    },
+    "0.5-0.6": {
+     "n": 119,
+     "pred": 0.529,
+     "real": 0.37
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  },
+  "largo": {
+   "n_train": 1815,
+   "n_test": 1478,
+   "tasa_test": 0.376,
+   "cubetas": {
+    "0.0-0.5": {
+     "n": 1420,
+     "pred": 0.408,
+     "real": 0.377
+    },
+    "0.5-0.6": {
+     "n": 58,
+     "pred": 0.543,
+     "real": 0.362
+    },
+    "0.6-0.7": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.7-0.8": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    },
+    "0.8-1.0": {
+     "n": 0,
+     "pred": null,
+     "real": null
+    }
+   }
+  }
+ },
+ "mejores_celdas": {
+  "corto": [
+   {
+    "celda": "35%+ · 8x+ · 0-50%",
+    "n": 134,
+    "tasa": 0.493,
+    "prob": 0.492
+   },
+   {
+    "celda": "35%+ · 8x+ · venía bajando",
+    "n": 169,
+    "tasa": 0.491,
+    "prob": 0.491
+   },
+   {
+    "celda": "35%+ · 8x+ · ya subió 50%+",
+    "n": 59,
+    "tasa": 0.492,
+    "prob": 0.491
+   },
+   {
+    "celda": "20-35% · 8x+ · venía bajando",
+    "n": 172,
+    "tasa": 0.488,
+    "prob": 0.485
+   },
+   {
+    "celda": "20-35% · 4-8x · 0-50%",
+    "n": 79,
+    "tasa": 0.494,
+    "prob": 0.478
+   },
+   {
+    "celda": "12-20% · 4-8x · ya subió 50%+",
+    "n": 62,
+    "tasa": 0.5,
+    "prob": 0.473
+   }
+  ],
+  "largo": [
+   {
+    "celda": "20-35% · 4-8x · ya subió 50%+",
+    "n": 74,
+    "tasa": 0.527,
+    "prob": 0.515
+   },
+   {
+    "celda": "20-35% · 8x+ · ya subió 50%+",
+    "n": 45,
+    "tasa": 0.511,
+    "prob": 0.488
+   },
+   {
+    "celda": "20-35% · 4-8x · venía bajando",
+    "n": 133,
+    "tasa": 0.481,
+    "prob": 0.48
+   },
+   {
+    "celda": "20-35% · 2-4x · 0-50%",
+    "n": 94,
+    "tasa": 0.457,
+    "prob": 0.45
+   },
+   {
+    "celda": "20-35% · 8x+ · 0-50%",
+    "n": 160,
+    "tasa": 0.45,
+    "prob": 0.448
+   },
+   {
+    "celda": "12-20% · 2-4x · 0-50%",
+    "n": 363,
+    "tasa": 0.435,
+    "prob": 0.432
+   }
+  ]
+ },
+ "candidatos": [
+  {
+   "sym": "BANANAUSDT",
+   "base": "BANANA",
+   "nombre": "Banana Gun",
+   "cap_m": 24.9,
+   "precio": 5.226,
+   "sube_24h": 0.7964936404262635,
+   "vol24_m": 34.87,
+   "vol_vs_30d": 91.14,
+   "top3_horas": 0.45,
+   "compras_agresivas": 0.5,
+   "prev30": 0.1966269025092553,
+   "rsi_1h": 64.0,
+   "pares_usd": {
+    "TRY": 16.45,
+    "USDC": 0.72,
+    "FDUSD": 0.7,
+    "BTC": 0.24
+   },
+   "par_no_usdt": 0.34,
+   "libro": {
+    "mid": 5.235,
+    "spread": 0.0011467889908256534,
+    "compras_2pct_usd": 29161,
+    "ventas_2pct_usd": 20256
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "35%+ · 8x+ · 0-50%",
+   "p_corto": 0.49226658521043953,
+   "p_largo": 0.3316914812552142,
+   "n_celda": 134,
+   "n_padre": 364,
+   "senal": null,
+   "noticia": null
+  },
+  {
+   "sym": "YBUSDT",
+   "base": "YB",
+   "nombre": "Yield Basis",
+   "cap_m": 22.7,
+   "precio": 0.0688,
+   "sube_24h": 0.33333333333333326,
+   "vol24_m": 7.78,
+   "vol_vs_30d": 11.2,
+   "top3_horas": 0.46,
+   "compras_agresivas": 0.48,
+   "prev30": -0.12393887945670634,
+   "rsi_1h": 65.9,
+   "pares_usd": {
+    "TRY": 3.83,
+    "USDC": 0.12,
+    "FDUSD": 0.04
+   },
+   "par_no_usdt": 0.34,
+   "libro": {
+    "mid": 0.0687,
+    "spread": 0.00291545189504383,
+    "compras_2pct_usd": 22189,
+    "ventas_2pct_usd": 8069
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.4854831027926685,
+   "p_largo": 0.40463917812380057,
+   "n_celda": 172,
+   "n_padre": 378,
+   "senal": null,
+   "noticia": null
+  },
+  {
+   "sym": "HOMEUSDT",
+   "base": "HOME",
+   "nombre": "HOME",
+   "cap_m": 71.0,
+   "precio": 0.01601,
+   "sube_24h": 0.24882995319812795,
+   "vol24_m": 50.35,
+   "vol_vs_30d": 6.54,
+   "top3_horas": 0.32,
+   "compras_agresivas": 0.5,
+   "prev30": 2.245569620253164,
+   "rsi_1h": 61.3,
+   "pares_usd": {
+    "TRY": 28.28,
+    "USDC": 6.19,
+    "FDUSD": 0.25
+   },
+   "par_no_usdt": 0.41,
+   "libro": {
+    "mid": 0.015995000000000002,
+    "spread": 0.0006253908692932519,
+    "compras_2pct_usd": 56661,
+    "ventas_2pct_usd": 45799
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 4-8x · ya subió 50%+",
+   "p_corto": 0.42936713504070106,
+   "p_largo": 0.514654772870897,
+   "n_celda": 74,
+   "n_padre": 287,
+   "senal": null,
+   "noticia": null
+  },
+  {
+   "sym": "CETUSUSDT",
+   "base": "CETUS",
+   "nombre": "Cetus Protocol",
+   "cap_m": 15.9,
+   "precio": 0.01618,
+   "sube_24h": 0.22575757575757582,
+   "vol24_m": 12.91,
+   "vol_vs_30d": 28.35,
+   "top3_horas": 0.51,
+   "compras_agresivas": 0.48,
+   "prev30": -0.0852390852390853,
+   "rsi_1h": 56.0,
+   "pares_usd": {
+    "TRY": 7.14,
+    "USDC": 0.35
+   },
+   "par_no_usdt": 0.37,
+   "libro": {
+    "mid": 0.01619,
+    "spread": 0.0012360939431397266,
+    "compras_2pct_usd": 31512,
+    "ventas_2pct_usd": 17329
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "20-35% · 8x+ · venía bajando",
+   "p_corto": 0.4854831027926685,
+   "p_largo": 0.40463917812380057,
+   "n_celda": 172,
+   "n_padre": 378,
+   "senal": null,
+   "noticia": null
+  },
+  {
+   "sym": "REDUSDT",
+   "base": "RED",
+   "nombre": "RedStone",
+   "cap_m": 56.4,
+   "precio": 0.09064,
+   "sube_24h": 0.17075691035908025,
+   "vol24_m": 2.56,
+   "vol_vs_30d": 4.83,
+   "top3_horas": 0.94,
+   "compras_agresivas": 0.45,
+   "prev30": -0.1728632478632478,
+   "rsi_1h": 88.7,
+   "pares_usd": {
+    "TRY": 1.06,
+    "FDUSD": 0.13,
+    "BTC": 0.11,
+    "USDC": 0.11
+   },
+   "par_no_usdt": 0.36,
+   "libro": {
+    "mid": 0.090615,
+    "spread": 0.0016567263088138606,
+    "compras_2pct_usd": 14823,
+    "ventas_2pct_usd": 7370
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.35003081523724106,
+   "p_largo": 0.4176251624986882,
+   "n_celda": 285,
+   "n_padre": 584,
+   "senal": null,
+   "noticia": null
+  },
+  {
+   "sym": "DASHUSDT",
+   "base": "DASH",
+   "nombre": "Dash",
+   "cap_m": 420.1,
+   "precio": 33.45,
+   "sube_24h": 0.15146299483648895,
+   "vol24_m": 6.18,
+   "vol_vs_30d": 2.16,
+   "top3_horas": 0.43,
+   "compras_agresivas": 0.54,
+   "prev30": -0.16234140715109568,
+   "rsi_1h": 85.7,
+   "pares_usd": {
+    "TRY": 0.4,
+    "ETH": 0.34,
+    "BTC": 0.32,
+    "USDC": 0.14
+   },
+   "par_no_usdt": 0.16,
+   "libro": {
+    "mid": 33.425,
+    "spread": 0.00029922202274090814,
+    "compras_2pct_usd": 82792,
+    "ventas_2pct_usd": 95022
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3662191569286553,
+   "p_largo": 0.3280056113177338,
+   "n_celda": 448,
+   "n_padre": 947,
+   "senal": null
+  },
+  {
+   "sym": "ZAMAUSDT",
+   "base": "ZAMA",
+   "nombre": "Zama",
+   "cap_m": 85.6,
+   "precio": 0.03431,
+   "sube_24h": 0.1387321606372387,
+   "vol24_m": 4.37,
+   "vol_vs_30d": 2.17,
+   "top3_horas": 0.41,
+   "compras_agresivas": 0.53,
+   "prev30": -0.407589461266221,
+   "rsi_1h": 74.3,
+   "pares_usd": {
+    "TRY": 0.39,
+    "USDC": 0.02
+   },
+   "par_no_usdt": 0.09,
+   "libro": {
+    "mid": 0.034339999999999996,
+    "spread": 0.0005825808330905957,
+    "compras_2pct_usd": 108727,
+    "ventas_2pct_usd": 119844
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3662191569286553,
+   "p_largo": 0.3280056113177338,
+   "n_celda": 448,
+   "n_padre": 947,
+   "senal": null
+  },
+  {
+   "sym": "GENIUSUSDT",
+   "base": "GENIUS",
+   "nombre": "Genius",
+   "cap_m": 73.1,
+   "precio": 0.2195,
+   "sube_24h": 0.13027806385169916,
+   "vol24_m": 1.95,
+   "vol_vs_30d": 3.78,
+   "top3_horas": 0.33,
+   "compras_agresivas": 0.51,
+   "prev30": -0.2244408945686901,
+   "rsi_1h": 63.2,
+   "pares_usd": {
+    "TRY": 1.15,
+    "USDC": 0.03
+   },
+   "par_no_usdt": 0.38,
+   "libro": {
+    "mid": 0.2192,
+    "spread": 0.0018264840182649067,
+    "compras_2pct_usd": 19080,
+    "ventas_2pct_usd": 12886
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3662191569286553,
+   "p_largo": 0.3280056113177338,
+   "n_celda": 448,
+   "n_padre": 947,
+   "senal": null
+  },
+  {
+   "sym": "WIFUSDT",
+   "base": "WIF",
+   "nombre": "dogwifhat",
+   "cap_m": 122.7,
+   "precio": 0.1233,
+   "sube_24h": 0.1280878316559928,
+   "vol24_m": 2.29,
+   "vol_vs_30d": 1.84,
+   "top3_horas": 0.3,
+   "compras_agresivas": 0.49,
+   "prev30": -0.17071320182094085,
+   "rsi_1h": 72.1,
+   "pares_usd": {
+    "FDUSD": 0.86,
+    "TRY": 0.39,
+    "EUR": 0.34,
+    "BTC": 0.29
+   },
+   "par_no_usdt": 0.48,
+   "libro": {
+    "mid": 0.12325,
+    "spread": 0.0008116883116884299,
+    "compras_2pct_usd": 34056,
+    "ventas_2pct_usd": 27125
+   },
+   "concentracion": [
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3662191569286553,
+   "p_largo": 0.3280056113177338,
+   "n_celda": 448,
+   "n_padre": 947,
+   "senal": null
+  },
+  {
+   "sym": "PENGUUSDT",
+   "base": "PENGU",
+   "nombre": "Pudgy Penguins",
+   "cap_m": 213.3,
+   "precio": 0.003659,
+   "sube_24h": 0.12792848335388407,
+   "vol24_m": 8.74,
+   "vol_vs_30d": 3.68,
+   "top3_horas": 0.34,
+   "compras_agresivas": 0.52,
+   "prev30": -0.22168905950095963,
+   "rsi_1h": 75.4,
+   "pares_usd": {
+    "TRY": 2.07,
+    "USDC": 1.18,
+    "FDUSD": 0.11
+   },
+   "par_no_usdt": 0.28,
+   "libro": {
+    "mid": 0.0036595,
+    "spread": 0.0002732987154960842,
+    "compras_2pct_usd": 118496,
+    "ventas_2pct_usd": 115940
+   },
+   "concentracion": [
+    "volumen ≥2x"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 2-4x · venía bajando",
+   "p_corto": 0.3662191569286553,
+   "p_largo": 0.3280056113177338,
+   "n_celda": 448,
+   "n_padre": 947,
+   "senal": null
+  },
+  {
+   "sym": "SAGAUSDT",
+   "base": "SAGA",
+   "nombre": "Saga",
+   "cap_m": 4.8,
+   "precio": 0.01128,
+   "sube_24h": 0.12238805970149258,
+   "vol24_m": 4.98,
+   "vol_vs_30d": 5.47,
+   "top3_horas": 0.46,
+   "compras_agresivas": 0.48,
+   "prev30": -0.2471910112359551,
+   "rsi_1h": 62.6,
+   "pares_usd": {
+    "TRY": 5.62,
+    "BTC": 0.81,
+    "FDUSD": 0.43,
+    "USDC": 0.11
+   },
+   "par_no_usdt": 0.58,
+   "libro": {
+    "mid": 0.01128,
+    "spread": 0.0017746228926351915,
+    "compras_2pct_usd": 23703,
+    "ventas_2pct_usd": 17780
+   },
+   "concentracion": [
+    "volumen ≥2x",
+    "40%+ del volumen en 3 horas",
+    "40%+ fuera de USDT"
+   ],
+   "patron_dodo": true,
+   "celda": "12-20% · 4-8x · venía bajando",
+   "p_corto": 0.35003081523724106,
+   "p_largo": 0.4176251624986882,
+   "n_celda": 285,
+   "n_padre": 584,
+   "senal": null
+  }
+ ],
+ "btc": {
+  "precio": 48753.27,
+  "r24": 0.00109,
+  "r7": 0.0360803616747023
+ }
+}
