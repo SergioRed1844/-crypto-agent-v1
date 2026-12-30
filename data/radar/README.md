@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-30T21:27:03+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-30
+Última corrida: **2026-12-30T22:26:04+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-30
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -8,7 +8,6 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
 |---|---|---|---|---|---|---|---|
-| VIGILANCIA | TSLA | Retroceso dentro de tendencia alcista | 2026-12-28 | 7 d | 45% | 42% | +0.6% |
 | VIGILANCIA | ASURB.MX | Retroceso dentro de tendencia alcista | 2026-12-29 | 7 d | 30% | 24% | -0.2% |
 
 ## Alertas enviadas (últimas 15)
@@ -32,7 +31,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Atención + momentum semanal (cripto) | crypto | 30 d | 24 | 35% | 41% | 40% | 75% | -0.0% |
 | Atención + momentum semanal (cripto) | crypto | 90 d | 24 | 39% | 44% | 43% | 74% | -0.0% |
 | Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 63% | +0.0% |
-| Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 71% | +0.0% |
+| Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 39% | 71% | +0.0% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.0% |
 | Capitulación con miedo extremo | crypto | 7 d | 29 | 40% | 39% | 40% | 84% | +0.0% |
 | Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 39% | 89% | -0.0% |
@@ -140,7 +139,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2026-12-30 | binance |
 | ^MXX | sí | 2026-12-30 | yahoo |
 | ^VIX | sí | 2026-12-30 | yahoo |
-| contexto_v42 | sí | 2026-12-30T20:32:10Z | CAUTION |
+| contexto_v42 | sí | 2026-12-30T21:26:51Z | CAUTION |
 | fear_greed | sí | 2026-12-30 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-29 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-29 | wikimedia |

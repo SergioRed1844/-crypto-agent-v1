@@ -526,7 +526,6 @@
   }
  },
  "runs": [
-  "2026-12-29T02:03:49+00:00",
   "2026-12-29T04:02:07+00:00",
   "2026-12-29T04:55:09+00:00",
   "2026-12-29T05:01:28+00:00",
@@ -585,9 +584,10 @@
   "2026-12-30T19:28:27+00:00",
   "2026-12-30T20:27:31+00:00",
   "2026-12-30T20:28:10+00:00",
-  "2026-12-30T21:27:03+00:00"
+  "2026-12-30T21:27:03+00:00",
+  "2026-12-30T22:26:04+00:00"
  ],
- "last_scan_utc": "2026-12-30T21:27:03+00:00",
+ "last_scan_utc": "2026-12-30T22:26:04+00:00",
  "health": {
   "AAPL": {
    "ok": true,
@@ -976,28 +976,12 @@
   },
   "contexto_v42": {
    "ok": true,
-   "last": "2026-12-30T20:32:10Z",
+   "last": "2026-12-30T21:26:51Z",
    "nota": "CAUTION"
   }
  },
  "skipped": [],
  "last_candidates": [
-  {
-   "sym": "TSLA",
-   "cls": "us",
-   "sid": "PULLBACK_TENDENCIA",
-   "date": "2026-12-28",
-   "level": "VIGILANCIA",
-   "why": [
-    "la ventaja no es creíble: cota baja 41% vs día cualquiera 41%",
-    "neto esperado solo +0.2 pp sobre un día cualquiera (< 1 pp)",
-    "ventaja vs día cualquiera +3.1 pp < 5 pp"
-   ],
-   "p": 0.446,
-   "base": 0.415,
-   "ret": 0.0064,
-   "h": 7
-  },
   {
    "sym": "ASURB.MX",
    "cls": "bmv",
