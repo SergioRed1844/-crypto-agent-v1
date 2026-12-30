@@ -1,27 +1,27 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-30T05:40:09Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-30T06:39:17Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.17 · tamaño ×0.5 · compras permitidas
+**Estado: CAUTION** · sesgo -0.37 · riesgo de evento 0.18 · tamaño ×0.5 · compras permitidas
 
 - Precaución: sesgo -0.37
 
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
-| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.121 |
-| Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.039 |
-| California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.022 |
+| Minutas FOMC (reunión 8-9 dic 2026) | 2026-12-30T19:00:00Z | Política monetaria | 0.164 | 0.126 |
+| Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.041 |
+| California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.023 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.289 |
-| Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.276 |
-| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.254 |
+| Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.275 |
+| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.252 |
 | Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.224 |
-| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.213 |
-| Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos | 2026-12-29 | anti | -0.207 |
-| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.185 |
-| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.168 |
+| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.211 |
+| Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos | 2026-12-29 | anti | -0.203 |
+| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.183 |
+| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.167 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -30,21 +30,21 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-30T05:40:09Z",
+ "inicio": "2026-12-30T06:39:17Z",
  "onchain": {
   "scanned": [
-   982261,
-   982264
+   982265,
+   982270
   ],
-  "calls": 56,
+  "calls": 88,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 64,
-  "eventos": 2,
-  "urgentes": 1,
+  "titulares": 18,
+  "eventos": 1,
+  "urgentes": 0,
   "metodo": "palabras-clave",
   "agregados": 0
  },
@@ -52,7 +52,6 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
   "model": "gemini-3.8-flash",
   "ok": 0,
   "errors": [
-   "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m",
    "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m"
   ]
  },
