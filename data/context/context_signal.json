@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-30T10:35:59Z",
+ "generated_utc": "2026-12-30T11:35:00Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.371,
- "event_risk": 0.212,
+ "event_risk": 0.22,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -21,7 +21,7 @@
    "category": "MONETARY_POLICY",
    "status": "confirmed",
    "magnitud": 0.164,
-   "riesgo": 0.148,
+   "riesgo": 0.155,
    "ventana": [
     "2026-12-30T13:00:00Z",
     "2026-12-30T21:00:00Z"
@@ -35,7 +35,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.048,
+   "riesgo": 0.05,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
@@ -49,7 +49,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.129,
-   "riesgo": 0.027,
+   "riesgo": 0.028,
    "ventana": [
     "2027-01-01T00:00:00Z",
     "2027-01-02T00:00:00Z"
@@ -64,7 +64,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.285,
+   "aporte": -0.284,
    "fuente": "noticia"
   },
   {
@@ -73,7 +73,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.272,
+   "aporte": 0.271,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.246,
+   "aporte": -0.245,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.221,
+   "aporte": -0.22,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.204,
+   "aporte": 0.202,
    "fuente": "noticia"
   },
   {
@@ -109,7 +109,7 @@
    "title_es": "Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.187,
+   "aporte": -0.183,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.177,
+   "aporte": -0.176,
    "fuente": "noticia"
   },
   {
@@ -127,7 +127,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.163,
+   "aporte": -0.162,
    "fuente": "noticia"
   }
  ],
