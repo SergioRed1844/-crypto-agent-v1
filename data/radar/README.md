@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2026-12-29T23:45:21+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-29
+Última corrida: **2026-12-30T00:44:38+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-29
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -34,7 +34,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Capitulación con miedo extremo | bmv | 7 d | 84 | 37% | 25% | 30% | 63% | +0.0% |
 | Capitulación con miedo extremo | bmv | 30 d | 54 | 47% | 35% | 38% | 71% | +0.0% |
 | Capitulación con miedo extremo | bmv | 90 d | 54 | 56% | 44% | 48% | 71% | +0.0% |
-| Capitulación con miedo extremo | crypto | 7 d | 29 | 40% | 40% | 40% | 84% | +0.0% |
+| Capitulación con miedo extremo | crypto | 7 d | 29 | 40% | 39% | 40% | 84% | +0.0% |
 | Capitulación con miedo extremo | crypto | 30 d | 22 | 27% | 41% | 39% | 89% | -0.0% |
 | Capitulación con miedo extremo | crypto | 90 d | 21 | 38% | 43% | 42% | 88% | -0.0% |
 | Capitulación con miedo extremo | us | 7 d | 75 | 54% | 30% | 40% | 59% | +0.2% |
@@ -83,21 +83,21 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 |---|---|---|---|
 | AAPL | sí | 2026-12-29 | yahoo |
 | AC.MX | sí | 2026-12-29 | yahoo |
-| ADA | sí | 2026-12-29 | binance |
+| ADA | sí | 2026-12-30 | binance |
 | ALSEA.MX | sí | 2026-12-29 | yahoo |
 | AMXB.MX | sí | 2026-12-29 | yahoo |
 | AMZN | sí | 2026-12-29 | yahoo |
 | ASURB.MX | sí | 2026-12-29 | yahoo |
-| AVAX | sí | 2026-12-29 | binance |
+| AVAX | sí | 2026-12-30 | binance |
 | BBAJIOO.MX | sí | 2026-12-29 | yahoo |
-| BCH | sí | 2026-12-29 | binance |
+| BCH | sí | 2026-12-30 | binance |
 | BIMBOA.MX | sí | 2026-12-29 | yahoo |
-| BTC | sí | 2026-12-29 | binance |
+| BTC | sí | 2026-12-30 | binance |
 | CEMEXCPO.MX | sí | 2026-12-29 | yahoo |
 | DIA | sí | 2026-12-29 | yahoo |
-| DOGE | sí | 2026-12-29 | binance |
-| DOT | sí | 2026-12-29 | binance |
-| ETH | sí | 2026-12-29 | binance |
+| DOGE | sí | 2026-12-30 | binance |
+| DOT | sí | 2026-12-30 | binance |
+| ETH | sí | 2026-12-30 | binance |
 | FEMSAUBD.MX | sí | 2026-12-29 | yahoo |
 | GAPB.MX | sí | 2026-12-29 | yahoo |
 | GFNORTEO.MX | sí | 2026-12-29 | yahoo |
@@ -109,12 +109,12 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | JPM | sí | 2026-12-29 | yahoo |
 | KIMBERA.MX | sí | 2026-12-29 | yahoo |
 | KOFUBL.MX | sí | 2026-12-29 | yahoo |
-| LINK | sí | 2026-12-29 | binance |
+| LINK | sí | 2026-12-30 | binance |
 | LIVEPOLC-1.MX | sí | 2026-12-29 | yahoo |
-| LTC | sí | 2026-12-29 | binance |
+| LTC | sí | 2026-12-30 | binance |
 | META | sí | 2026-12-29 | yahoo |
 | MSFT | sí | 2026-12-29 | yahoo |
-| MXN=X | sí | 2026-12-29 | yahoo |
+| MXN=X | sí | 2026-12-30 | yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-29 | yahoo |
 | NVDA | sí | 2026-12-29 | yahoo |
 | OMAB.MX | sí | 2026-12-29 | yahoo |
@@ -122,9 +122,9 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | PINFRA.MX | sí | 2026-12-29 | yahoo |
 | QQQ | sí | 2026-12-29 | yahoo |
 | SMH | sí | 2026-12-29 | yahoo |
-| SOL | sí | 2026-12-29 | binance |
+| SOL | sí | 2026-12-30 | binance |
 | SPY | sí | 2026-12-29 | yahoo |
-| TRX | sí | 2026-12-29 | binance |
+| TRX | sí | 2026-12-30 | binance |
 | TSLA | sí | 2026-12-29 | yahoo |
 | WALMEX.MX | sí | 2026-12-29 | yahoo |
 | WMT | sí | 2026-12-29 | yahoo |
@@ -137,11 +137,11 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XLV | sí | 2026-12-29 | yahoo |
 | XLY | sí | 2026-12-29 | yahoo |
 | XOM | sí | 2026-12-29 | yahoo |
-| XRP | sí | 2026-12-29 | binance |
+| XRP | sí | 2026-12-30 | binance |
 | ^MXX | sí | 2026-12-29 | yahoo |
 | ^VIX | sí | 2026-12-29 | yahoo |
-| contexto_v42 | sí | 2026-12-29T22:45:59Z | CAUTION |
-| fear_greed | sí | 2026-12-29 | alternative.me |
+| contexto_v42 | sí | 2026-12-29T23:45:07Z | CAUTION |
+| fear_greed | sí | 2026-12-30 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-28 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-28 | wikimedia |
 | wiki_en_Cryptocurrency | sí | 2026-12-28 | wikimedia |
