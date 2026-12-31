@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-30T23:58:48Z",
+ "generated_utc": "2026-12-31T00:24:03Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.366,
- "event_risk": 0.128,
+ "event_risk": 0.14,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -21,7 +21,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.085,
+   "riesgo": 0.086,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
@@ -35,10 +35,24 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.129,
-   "riesgo": 0.047,
+   "riesgo": 0.048,
    "ventana": [
     "2027-01-01T00:00:00Z",
     "2027-01-02T00:00:00Z"
+   ],
+   "en_ventana": false
+  },
+  {
+   "id": "us-congress-convenes-2027",
+   "utc": "2027-01-03T12:00:00Z",
+   "title_es": "EE.UU.: instalación del 120º Congreso",
+   "category": "GOV_TRANSITION",
+   "status": "confirmed",
+   "magnitud": 0.137,
+   "riesgo": 0.011,
+   "ventana": [
+    "2027-01-02T12:00:00Z",
+    "2027-01-04T06:00:00Z"
    ],
    "en_ventana": false
   }
@@ -95,7 +109,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.159,
+   "aporte": -0.158,
    "fuente": "noticia"
   },
   {
@@ -113,7 +127,7 @@
    "title_es": "Bitcoin cae hacia 48.000 dólares ante aumento de rendimientos de bonos",
    "category": "MACRO_DATA",
    "stance": "anti",
-   "aporte": -0.141,
+   "aporte": -0.14,
    "fuente": "noticia"
   }
  ],
