@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T11:15:19Z",
+ "updated_utc": "2026-12-31T12:14:07Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17057,6 +17057,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T07:00:00Z"
+  },
+  {
+   "id": "news-rand-crosses-r18-barrier-as-most-fed-officials-see-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Rand crosses R18 / $ barrier as most Fed officials see the need for 2027 rate hikes",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.news24.com/business/markets/currencies/rand-crosses-r18-barrier-as-most-fed-officials-see-the-need-for-further-rate-hikes-in-2027-20261231/",
+   "source_title": "news24.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "10:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T10:30:00Z"
   }
  ]
 }
