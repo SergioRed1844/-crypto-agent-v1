@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T18:09:07Z",
+ "updated_utc": "2026-12-31T19:08:13Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17162,6 +17162,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T16:15:00Z"
+  },
+  {
+   "id": "news-precious-metals-rally-as-u-s-jobless-claims-rise-c-2026-12-31",
+   "date": "2026-12-31",
+   "category": "TRADE",
+   "subcategory": "TARIFF",
+   "country": "GLOBAL",
+   "title_es": "Precious metals rally as U . S . jobless claims rise , copper surges on new import tariffs – Kitco AM Report",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+   "source_title": "kitco.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "18:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T18:00:00Z"
   }
  ]
 }
