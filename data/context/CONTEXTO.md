@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-31T22:05:42Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-31T22:09:36Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.36 · riesgo de evento 0.29 · tamaño ×0.5 · compras permitidas
 
@@ -31,28 +31,29 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-31T22:05:42Z",
+ "inicio": "2026-12-31T22:09:36Z",
  "onchain": {
   "scanned": [
-   982516,
-   982522
+   982523,
+   982523
   ],
-  "calls": 102,
+  "calls": 40,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 31,
-  "eventos": 1,
-  "urgentes": 1,
+  "titulares": 71,
+  "eventos": 5,
+  "urgentes": 5,
   "metodo": "palabras-clave",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",
   "ok": 0,
   "errors": [
+   "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m",
    "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m"
   ]
  },

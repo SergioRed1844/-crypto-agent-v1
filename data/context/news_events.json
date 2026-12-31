@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T22:05:42Z",
+ "updated_utc": "2026-12-31T22:09:36Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17225,6 +17225,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T19:30:00Z"
+  },
+  {
+   "id": "news-fed-rate-hike-fears-drag-gold-towards-worst-annual-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed rate hike fears drag gold towards worst annual loss since 2013",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.livemint.com/market/fed-rate-hike-fears-drag-gold-towards-worst-annual-loss-since-2013-11798743723087.html",
+   "source_title": "livemint.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "21:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T21:00:00Z"
   }
  ]
 }
