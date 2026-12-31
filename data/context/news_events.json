@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T16:10:40Z",
+ "updated_utc": "2026-12-31T16:14:15Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17120,6 +17120,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T14:15:00Z"
+  },
+  {
+   "id": "news-reuters-investors-brace-for-2027-risks-from-cybera-2026-12-31",
+   "date": "2026-12-31",
+   "category": "GEOPOLITICAL",
+   "subcategory": "CONFLICT",
+   "country": "GLOBAL",
+   "title_es": "Reuters : Investors brace for 2027 risks from cyberattacks , AI rivalry , war - Shafaqna English",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://en.shafaqna.com/504067/geopolitical-risks-2027-markets/",
+   "source_title": "en.shafaqna.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "15:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T15:30:00Z"
   }
  ]
 }

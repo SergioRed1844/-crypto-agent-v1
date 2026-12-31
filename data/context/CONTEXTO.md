@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2026-12-31T16:10:40Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2026-12-31T16:14:15Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.36 · riesgo de evento 0.24 · tamaño ×0.5 · compras permitidas
 
@@ -19,7 +19,7 @@ Actualizado 2026-12-31T16:10:40Z UTC. Se recalcula cada hora; el calendario y lo
 | Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.206 |
 | Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.202 |
 | Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.159 |
-| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.139 |
+| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.138 |
 | Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.137 |
 | Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.122 |
 
@@ -30,28 +30,26 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2026-12-31T16:10:40Z",
+ "inicio": "2026-12-31T16:14:15Z",
  "onchain": {
-  "scanned": [
-   982480,
-   982481
-  ],
-  "calls": 72,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 40,
-  "eventos": 3,
-  "urgentes": 3,
+  "titulares": 80,
+  "eventos": 4,
+  "urgentes": 4,
   "metodo": "palabras-clave",
-  "agregados": 0
+  "agregados": 1
  },
  "gemini": {
   "model": "gemini-3.8-flash",
   "ok": 0,
   "errors": [
+   "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m",
    "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m"
   ]
  },
