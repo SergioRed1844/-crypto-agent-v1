@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-31T15:41:53Z",
+ "generated_utc": "2026-12-31T16:10:40Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.36,
- "event_risk": 0.235,
+ "event_risk": 0.237,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -35,7 +35,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.129,
-   "riesgo": 0.091,
+   "riesgo": 0.093,
    "ventana": [
     "2027-01-01T00:00:00Z",
     "2027-01-02T00:00:00Z"
@@ -64,7 +64,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.262,
+   "aporte": -0.261,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.207,
+   "aporte": -0.206,
    "fuente": "noticia"
   },
   {
@@ -91,7 +91,7 @@
    "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.203,
+   "aporte": -0.202,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.16,
+   "aporte": 0.159,
    "fuente": "noticia"
   },
   {
