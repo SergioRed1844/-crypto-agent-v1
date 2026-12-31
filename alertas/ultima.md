@@ -1,20 +1,12 @@
-# Rebotes — corrida 2026-12-28 17:04
+# Rebotes — corrida 2026-12-30 20:39
 
 Señales del estudio, no recomendación de compra. Solo papel.
 
 - Estudio: 0/3 setups pasan la compuerta (2019→2026, costos GBM).
-- Señales nuevas al cierre del 2026-12-28: 3
+- Señales nuevas al cierre del 2026-12-30: 0
 - Bitácora en papel: 87 cerradas, 25 abiertas, 3 por entrar; gana 25%, neto medio -5.4% (base del estudio: neto medio 0.1%)
 
 Niveles: los reales salen del open de mañana (stop = open × 0.85, toma = open × 1.30); los de abajo son referencia desde el cierre de la señal. Salida por tiempo al cierre de la vela 21.
-
-## Señales nuevas
-
-| setup | ticker | cierre | caída 252d | stop ref. | toma ref. | salida por tiempo | P(+30%) hist. | P(−20%) hist. | neto hist. | dictamen |
-|---|---|---|---|---|---|---|---|---|---|---|
-| CAIDA_GIRO | ALOY | 5.05 | -80.5% | 4.29 | 6.57 | cierre ~2027-01-26 (aprox.) | 18.8% | 29.1% | -0.2% | Sin ventaja demostrada en el estudio — solo papel |
-| CAIDA_GIRO | DKNG | 17.93 | -50.5% | 15.24 | 23.31 | cierre ~2027-01-26 (aprox.) | 18.8% | 29.1% | -0.2% | Sin ventaja demostrada en el estudio — solo papel |
-| CATALIZADOR | CRML | 3.51 | -83.0% | 2.98 | 4.56 | cierre ~2027-01-26 (aprox.) | 28.3% | 48.6% | -2.2% | Sin ventaja demostrada en el estudio — solo papel |
 
 ## Abiertas (papel)
 
@@ -41,17 +33,9 @@ Niveles: los reales salen del open de mañana (stop = open × 0.85, toma = open 
 | CATALIZADOR | XENE | 2026-12-17 @ 54.42 | 46.26 | 70.75 | 53.00 | 7/21 | -3.4% |
 | CAIDA_GIRO | MUX | 2026-12-22 @ 10.30 | 8.76 | 13.39 | 10.60 | 4/21 | 2.1% |
 | CAIDA_GIRO | AEHR | 2026-12-22 @ 53.34 | 45.34 | 69.34 | 50.23 | 4/21 | -6.6% |
-| CAIDA_GIRO | RKLB | 2026-12-22 @ 59.83 | 50.85 | 77.77 | 54.21 | 4/21 | -10.1% |
+| CAIDA_GIRO | RKLB | 2026-12-22 @ 59.83 | 50.85 | 77.77 | 53.46 | 6/21 | -11.3% |
 | CAPITULACION | ZGN | 2026-12-22 @ 9.88 | 8.40 | 12.84 | 9.74 | 4/21 | -2.2% |
 | CAIDA_GIRO | UUUU | 2026-12-24 @ 6.20 | 5.27 | 8.06 | 7.14 | 2/21 | 14.3% |
 | CAIDA_GIRO | EMBJ | 2026-12-24 @ 20.49 | 17.42 | 26.64 | 20.14 | 2/21 | -2.5% |
-
-## Cerradas desde la corrida anterior
-
-| setup | ticker | entrada | salida | motivo | neto |
-|---|---|---|---|---|---|
-| CAPITULACION | ABX | 2026-12-01 @ 6.34 | 2026-12-28 @ 5.32 | stop | -16.7% |
-| CAIDA_GIRO | QMCO | 2026-12-17 @ 16.56 | 2026-12-24 @ 21.53 | toma | 29.0% |
-| CAIDA_GIRO | ASTS | 2026-12-22 @ 32.56 | 2026-12-28 @ 27.05 | stop | -17.6% |
 
 Método y compuerta: docs/REBOTES.md (rama rebotes). Bitácora completa: alertas/ledger.csv (rama rebotes-data).
