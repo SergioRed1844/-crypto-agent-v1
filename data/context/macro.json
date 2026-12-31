@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T22:12:25Z",
+ "generated_utc": "2026-12-31T23:08:22Z",
  "fear_greed": {
   "value": 19,
   "label": "Extreme Fear",
@@ -7,9 +7,9 @@
   "avg_30d": 10.0
  },
  "stablecoins": {
-  "total_usd": 278600195510,
-  "chg_7d_pct": 0.14,
-  "chg_30d_pct": -0.28
+  "total_usd": 278606325390,
+  "chg_7d_pct": 0.15,
+  "chg_30d_pct": -0.27
  },
  "fred": {
   "status": "sin FRED_API_KEY"
