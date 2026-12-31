@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T02:22:43Z",
+ "updated_utc": "2026-12-31T03:21:29Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16904,6 +16904,27 @@
    "surprise": "surprise",
    "source_url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
    "source_title": "theguardian.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "22:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T22:45:00Z"
+  },
+  {
+   "id": "news-rosengren-wants-three-fed-hikes-and-ai-data-center-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Rosengren wants three Fed hikes , and AI data center spending is in his sights",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://247wallst.com/cards/a-former-fed-president-arguing-for-three-hikes-puts-ai-capex-tsla-podcast-episode-01mb4fkpqj4cfm18qx6xcj8bwg",
+   "source_title": "247wallst.com",
    "confidence": 0.3,
    "origin": "palabras-clave/GDELT",
    "time_local": "22:45",
