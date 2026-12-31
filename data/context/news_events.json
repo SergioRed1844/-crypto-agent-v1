@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T06:19:19Z",
+ "updated_utc": "2026-12-31T07:15:28Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16973,6 +16973,69 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T04:00:00Z"
+  },
+  {
+   "id": "news-fed-december-meeting-minutes-show-strong-lean-to-m-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed December meeting minutes show strong lean to more rate hikes - Economy",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "http://www.thejakartapost.com/business/2026/12/31/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes",
+   "source_title": "thejakartapost.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "05:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T05:45:00Z"
+  },
+  {
+   "id": "news-federal-reserve-december-meeting-minutes-show-stro-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Federal Reserve December meeting minutes show strong lean to more rate hikes , heightened inflation concern",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation",
+   "source_title": "businesstimes.com.sg",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "05:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T05:45:00Z"
+  },
+  {
+   "id": "news-fed-officials-see-further-rate-hikes-warn-larger-i-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed officials see further rate hikes , warn larger increases possible if inflation persists",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "http://www.europesun.com/news/279534890/fed-officials-see-further-rate-hikes-warn-larger-increases-possible-if-inflation-persists",
+   "source_title": "europesun.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "06:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T06:45:00Z"
   }
  ]
 }
