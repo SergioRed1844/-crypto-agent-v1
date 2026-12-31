@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T01:23:18Z",
+ "updated_utc": "2026-12-31T02:22:43Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16849,6 +16849,27 @@
    "utc": "2026-12-30T21:15:00Z"
   },
   {
+   "id": "news-fed-expects-more-rate-hikes-as-inflation-concerns-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed Expects More Rate Hikes as Inflation Concerns Persist",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.theepochtimes.com/business/fed-expects-more-rate-hikes-as-inflation-concerns-persist-6142972",
+   "source_title": "theepochtimes.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T21:15:00Z"
+  },
+  {
    "id": "news-us-federal-reserve-interest-rate-prediction-after-2026-12-30",
    "date": "2026-12-30",
    "category": "MONETARY_POLICY",
@@ -16868,6 +16889,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-30T21:45:00Z"
+  },
+  {
+   "id": "news-fed-officials-see-further-rate-hikes-amid-us-infla-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed officials see further rate hikes amid US inflation concern , minutes show",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "source_title": "theguardian.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "22:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T22:45:00Z"
+  },
+  {
+   "id": "news-fomc-minutes-show-fed-sees-more-hikes-needed-in-20-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "FOMC minutes show Fed sees more hikes needed in 2027 , two voters favored 50 - bps hike in December",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "http://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps",
+   "source_title": "kitco.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "23:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T23:30:00Z"
   }
  ]
 }
