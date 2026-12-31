@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T07:15:28Z",
+ "generated_utc": "2026-12-31T07:19:07Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.114,
+   "riesgo": 0.115,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
