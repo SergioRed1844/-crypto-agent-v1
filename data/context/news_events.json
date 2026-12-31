@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T15:11:52Z",
+ "updated_utc": "2026-12-31T15:41:53Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17078,6 +17078,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T10:30:00Z"
+  },
+  {
+   "id": "news-fed-minutes-signal-more-rate-hikes-as-inflation-pr-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed Minutes Signal More Rate Hikes as Inflation Progress Stalls",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://econotimes.com/Fed-Minutes-Signal-More-Rate-Hikes-as-Inflation-Progress-Stalls-1791100",
+   "source_title": "econotimes.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "13:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T13:00:00Z"
+  },
+  {
+   "id": "news-muted-end-to-2026-marked-by-war-and-tech-turmoil-2026-12-31",
+   "date": "2026-12-31",
+   "category": "GEOPOLITICAL",
+   "subcategory": "CONFLICT",
+   "country": "GLOBAL",
+   "title_es": "Muted end to 2026 marked by war and tech turmoil",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.aol.co.uk/articles/muted-end-2026-marked-war-133355000.html",
+   "source_title": "aol.co.uk",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "14:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T14:15:00Z"
   }
  ]
 }
