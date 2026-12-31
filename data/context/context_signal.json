@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-31T13:13:25Z",
+ "generated_utc": "2026-12-31T14:12:26Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.361,
- "event_risk": 0.226,
+ "event_risk": 0.229,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -35,7 +35,7 @@
    "category": "TECH_AI_REGULATION",
    "status": "confirmed",
    "magnitud": 0.129,
-   "riesgo": 0.082,
+   "riesgo": 0.086,
    "ventana": [
     "2027-01-01T00:00:00Z",
     "2027-01-02T00:00:00Z"
@@ -49,7 +49,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.019,
+   "riesgo": 0.02,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"
@@ -73,7 +73,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.251,
+   "aporte": 0.25,
    "fuente": "noticia"
   },
   {
@@ -82,7 +82,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.21,
+   "aporte": -0.209,
    "fuente": "noticia"
   },
   {
@@ -100,7 +100,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.163,
+   "aporte": 0.162,
    "fuente": "noticia"
   },
   {
@@ -109,7 +109,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.142,
+   "aporte": -0.141,
    "fuente": "noticia"
   },
   {
@@ -118,7 +118,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.139,
+   "aporte": -0.138,
    "fuente": "noticia"
   },
   {
@@ -127,7 +127,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.125,
+   "aporte": -0.124,
    "fuente": "noticia"
   }
  ],
