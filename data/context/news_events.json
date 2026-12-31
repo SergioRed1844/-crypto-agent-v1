@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-30T23:25:04Z",
+ "updated_utc": "2026-12-30T23:58:48Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16826,6 +16826,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-30T19:30:00Z"
+  },
+  {
+   "id": "news-fed-minutes-reveal-almost-all-participants-favor-f-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Fed Minutes Reveal Almost All Participants Favor Further Rate Hikes",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.finanzen.ch/nachrichten/zinsen/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes-1036856876",
+   "source_title": "finanzen.ch",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "21:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T21:15:00Z"
+  },
+  {
+   "id": "news-us-federal-reserve-interest-rate-prediction-after-2026-12-30",
+   "date": "2026-12-30",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "US Federal Reserve interest rate prediction after fed minutes today : Traders project multiple hikes in 2027 , details here",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://economictimes.indiatimes.com/world/business/us-federal-reserve-interest-rate-prediction-after-fed-minutes-today-traders-project-multiple-hikes-in-2027-details-here/articleshow/137182261.cms",
+   "source_title": "economictimes.indiatimes.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "21:45",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-30T21:45:00Z"
   }
  ]
 }
