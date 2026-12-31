@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T17:10:01Z",
+ "updated_utc": "2026-12-31T18:09:07Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17141,6 +17141,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T15:30:00Z"
+  },
+  {
+   "id": "news-crypto-hacks-got-80-smaller-in-2026-but-binance-he-2026-12-31",
+   "date": "2026-12-31",
+   "category": "HACK_SECURITY",
+   "subcategory": "HACK",
+   "country": "GLOBAL",
+   "title_es": "Crypto hacks got 80 % smaller in 2026 but Binance heist pushed losses to a record $9 billion",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html",
+   "source_title": "livemint.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "16:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T16:15:00Z"
   }
  ]
 }
