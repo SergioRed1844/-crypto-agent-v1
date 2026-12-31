@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T04:20:49Z",
+ "generated_utc": "2026-12-31T04:25:12Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -21,7 +21,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "proposed",
    "magnitud": 0.279,
-   "riesgo": 0.101,
+   "riesgo": 0.102,
    "ventana": [
     "2026-12-31T12:00:00Z",
     "2027-01-02T06:00:00Z"
@@ -127,7 +127,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.135,
+   "aporte": -0.134,
    "fuente": "noticia"
   }
  ],

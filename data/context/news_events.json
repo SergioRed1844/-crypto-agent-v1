@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T04:20:49Z",
+ "updated_utc": "2026-12-31T04:25:12Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -16952,6 +16952,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-30T23:30:00Z"
+  },
+  {
+   "id": "news-crypto-hack-losses-hit-record-high-in-2026-with-ov-2026-12-31",
+   "date": "2026-12-31",
+   "category": "HACK_SECURITY",
+   "subcategory": "HACK",
+   "country": "GLOBAL",
+   "title_es": "Crypto hack losses hit record high in 2026 with overall theft at $10 billion",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "source_title": "cnbc.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "04:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T04:00:00Z"
   }
  ]
 }
