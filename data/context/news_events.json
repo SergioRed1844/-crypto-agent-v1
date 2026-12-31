@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-31T20:07:19Z",
+ "updated_utc": "2026-12-31T20:11:05Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17183,6 +17183,48 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T18:00:00Z"
+  },
+  {
+   "id": "news-traders-expect-three-fed-rate-hikes-by-june-as-inf-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.aol.com/articles/traders-expect-three-fed-rate-182316000.html",
+   "source_title": "aol.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "19:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T19:30:00Z"
+  },
+  {
+   "id": "news-all-officials-at-the-us-fed-backed-hike-minutes-sh-2026-12-31",
+   "date": "2026-12-31",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "All officials at the US Fed backed hike , minutes show",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870409",
+   "source_title": "taipeitimes.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "19:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T19:30:00Z"
   }
  ]
 }
