@@ -1,8 +1,8 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-01T04:59:42Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-01T05:58:48Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
-**Estado: CAUTION** · sesgo -0.36 · riesgo de evento 0.31 · tamaño ×0.5 · compras permitidas
+**Estado: CAUTION** · sesgo -0.36 · riesgo de evento 0.32 · tamaño ×0.5 · compras permitidas
 
 - Precaución: sesgo -0.36
 
@@ -10,19 +10,19 @@ Actualizado 2027-01-01T04:59:42Z UTC. Se recalcula cada hora; el calendario y lo
 |---|---|---|---|---|
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.14 |
 | California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.129 |
-| Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.048 |
-| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.038 |
+| Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.05 |
+| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.039 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
 | Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertid | 2026-12-25 | anti | -0.251 |
-| Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.240 |
-| Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.195 |
-| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.191 |
-| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.143 |
-| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.127 |
-| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.125 |
-| Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.110 |
+| Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.239 |
+| Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.194 |
+| Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.190 |
+| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.142 |
+| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.126 |
+| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.123 |
+| Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.109 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
 
@@ -31,13 +31,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-01T04:59:42Z",
+ "inicio": "2027-01-01T05:58:48Z",
  "onchain": {
   "scanned": [
-   982569,
-   982576
+   982577,
+   982583
   ],
-  "calls": 93,
+  "calls": 91,
   "stopped": null,
   "nuevas": 0
  },
