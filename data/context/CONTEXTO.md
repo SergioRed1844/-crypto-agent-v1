@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-01T20:26:47Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-01T20:45:48Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.37 · tamaño ×0.5 · compras permitidas
 
@@ -10,8 +10,8 @@ Actualizado 2027-01-01T20:26:47Z UTC. Se recalcula cada hora; el calendario y lo
 |---|---|---|---|---|
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.14 |
 | California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.129 |
-| Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.091 |
-| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.071 |
+| Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.092 |
+| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.072 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
@@ -31,13 +31,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-01T20:26:47Z",
+ "inicio": "2027-01-01T20:45:48Z",
  "onchain": {
   "scanned": [
-   982660,
-   982663
+   982664,
+   982665
   ],
-  "calls": 28,
+  "calls": 19,
   "stopped": null,
   "nuevas": 0
  },
