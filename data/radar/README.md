@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2027-01-01T05:59:03+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-31
+Última corrida: **2027-01-01T06:58:01+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2026-12-31
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -8,7 +8,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. |
 |---|---|---|---|---|---|---|---|
-| VIGILANCIA | GAPB.MX | Retroceso dentro de tendencia alcista | 2026-12-31 | 7 d | 36% | 30% | +0.1% |
+| VIGILANCIA | ASURB.MX | Retroceso dentro de tendencia alcista | 2026-12-29 | 7 d | 30% | 24% | -0.2% |
 
 ## Alertas enviadas (últimas 15)
 
@@ -81,51 +81,51 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | Serie | OK | Último | Nota |
 |---|---|---|---|
 | AAPL | sí | 2026-12-31 | yahoo |
-| AC.MX | sí | 2026-12-31 | yahoo |
+| AC.MX | sí | 2026-12-30 | yahoo |
 | ADA | sí | 2027-01-01 | binance |
-| ALSEA.MX | sí | 2026-12-31 | yahoo |
-| AMXB.MX | sí | 2026-12-31 | yahoo |
+| ALSEA.MX | sí | 2026-12-30 | yahoo |
+| AMXB.MX | sí | 2026-12-30 | yahoo |
 | AMZN | sí | 2026-12-31 | yahoo |
-| ASURB.MX | sí | 2026-12-31 | yahoo |
+| ASURB.MX | sí | 2026-12-30 | yahoo |
 | AVAX | sí | 2027-01-01 | binance |
-| BBAJIOO.MX | sí | 2026-12-31 | yahoo |
+| BBAJIOO.MX | sí | 2026-12-30 | yahoo |
 | BCH | sí | 2027-01-01 | binance |
-| BIMBOA.MX | sí | 2026-12-31 | yahoo |
+| BIMBOA.MX | sí | 2026-12-30 | yahoo |
 | BTC | sí | 2027-01-01 | binance |
-| CEMEXCPO.MX | sí | 2026-12-31 | yahoo |
+| CEMEXCPO.MX | sí | 2026-12-30 | yahoo |
 | DIA | sí | 2026-12-31 | yahoo |
 | DOGE | sí | 2027-01-01 | binance |
 | DOT | sí | 2027-01-01 | binance |
 | ETH | sí | 2027-01-01 | binance |
-| FEMSAUBD.MX | sí | 2026-12-31 | yahoo |
-| GAPB.MX | sí | 2026-12-31 | yahoo |
-| GFNORTEO.MX | sí | 2026-12-31 | yahoo |
+| FEMSAUBD.MX | sí | 2026-12-30 | yahoo |
+| GAPB.MX | sí | 2026-12-30 | yahoo |
+| GFNORTEO.MX | sí | 2026-12-30 | yahoo |
 | GLD | sí | 2026-12-31 | yahoo |
-| GMEXICOB.MX | sí | 2026-12-31 | yahoo |
+| GMEXICOB.MX | sí | 2026-12-30 | yahoo |
 | GOOGL | sí | 2026-12-31 | yahoo |
-| GRUMAB.MX | sí | 2026-12-31 | yahoo |
+| GRUMAB.MX | sí | 2026-12-30 | yahoo |
 | IWM | sí | 2026-12-31 | yahoo |
 | JPM | sí | 2026-12-31 | yahoo |
-| KIMBERA.MX | sí | 2026-12-31 | yahoo |
-| KOFUBL.MX | sí | 2026-12-31 | yahoo |
+| KIMBERA.MX | sí | 2026-12-30 | yahoo |
+| KOFUBL.MX | sí | 2026-12-30 | yahoo |
 | LINK | sí | 2027-01-01 | binance |
-| LIVEPOLC-1.MX | sí | 2026-12-31 | yahoo |
+| LIVEPOLC-1.MX | sí | 2026-12-30 | yahoo |
 | LTC | sí | 2027-01-01 | binance |
 | META | sí | 2026-12-31 | yahoo |
 | MSFT | sí | 2026-12-31 | yahoo |
 | MXN=X | sí | 2027-01-01 | yahoo |
 | NAFTRACISHRS.MX | sí | 2026-12-31 | yahoo |
 | NVDA | sí | 2026-12-31 | yahoo |
-| OMAB.MX | sí | 2026-12-31 | yahoo |
-| ORBIA.MX | sí | 2026-12-31 | yahoo |
-| PINFRA.MX | sí | 2026-12-31 | yahoo |
+| OMAB.MX | sí | 2026-12-30 | yahoo |
+| ORBIA.MX | sí | 2026-12-30 | yahoo |
+| PINFRA.MX | sí | 2026-12-30 | yahoo |
 | QQQ | sí | 2026-12-31 | yahoo |
 | SMH | sí | 2026-12-31 | yahoo |
 | SOL | sí | 2027-01-01 | binance |
 | SPY | sí | 2026-12-31 | yahoo |
 | TRX | sí | 2027-01-01 | binance |
 | TSLA | sí | 2026-12-31 | yahoo |
-| WALMEX.MX | sí | 2026-12-31 | yahoo |
+| WALMEX.MX | sí | 2026-12-30 | yahoo |
 | WMT | sí | 2026-12-31 | yahoo |
 | XLE | sí | 2026-12-31 | yahoo |
 | XLF | sí | 2026-12-31 | yahoo |
@@ -139,7 +139,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2027-01-01 | binance |
 | ^MXX | sí | 2026-12-31 | yahoo |
 | ^VIX | sí | 2026-12-31 | yahoo |
-| contexto_v42 | sí | 2027-01-01T04:59:42Z | CAUTION |
+| contexto_v42 | sí | 2027-01-01T05:58:48Z | CAUTION |
 | fear_greed | sí | 2027-01-01 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2026-12-31 | wikimedia |
 | wiki_en_Bitcoin | sí | 2026-12-31 | wikimedia |
