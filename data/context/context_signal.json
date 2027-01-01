@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-01T03:01:21Z",
+ "generated_utc": "2027-01-01T03:11:03Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.358,
- "event_risk": 0.308,
+ "event_risk": 0.309,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -105,7 +105,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.194,
+   "aporte": -0.193,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.146,
+   "aporte": 0.145,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.127,
+   "aporte": -0.126,
    "fuente": "noticia"
   },
   {
@@ -157,6 +157,6 @@
    "fear_greed": 19
   },
   "fred": "sin FRED_API_KEY",
-  "stablecoins_30d_pct": -0.87
+  "stablecoins_30d_pct": -0.86
  }
 }
