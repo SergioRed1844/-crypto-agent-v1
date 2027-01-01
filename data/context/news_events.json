@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T08:56:13Z",
+ "updated_utc": "2027-01-01T09:55:40Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17351,6 +17351,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2027-01-01T08:15:00Z"
+  },
+  {
+   "id": "news-markets-fall-for-2nd-day-amid-bank-stock-sell-off-2027-01-01",
+   "date": "2027-01-01",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Markets fall for 2nd day amid bank stock sell - off , US Fed rate hike fears ; Sensex down 635 points",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.orissapost.com/markets-fall-for-2nd-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/",
+   "source_title": "orissapost.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "09:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2027-01-01T09:15:00Z"
   }
  ]
 }
