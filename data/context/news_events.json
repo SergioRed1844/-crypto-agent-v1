@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T16:49:16Z",
+ "updated_utc": "2027-01-01T17:48:26Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17372,6 +17372,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2027-01-01T09:15:00Z"
+  },
+  {
+   "id": "news-if-the-fed-hikes-again-in-january-here-what-histor-2027-01-01",
+   "date": "2027-01-01",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "If the Fed Hikes Again in January , Here What History Says Is Coming for the Stock Market",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.aol.com/articles/fed-hikes-again-january-heres-153502000.html",
+   "source_title": "aol.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "16:30",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2027-01-01T16:30:00Z"
   }
  ]
 }
