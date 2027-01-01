@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T08:00:26Z",
+ "updated_utc": "2027-01-01T08:56:13Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17330,6 +17330,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2027-01-01T01:00:00Z"
+  },
+  {
+   "id": "news-trump-raises-tariffs-on-canadian-vehicles-auto-par-2027-01-01",
+   "date": "2027-01-01",
+   "category": "TRADE",
+   "subcategory": "TARIFF",
+   "country": "GLOBAL",
+   "title_es": "Trump raises tariffs on Canadian vehicles , auto parts to 35pc",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://pakobserver.net/trump-raises-tariffs-on-canadian-vehicles-auto-parts-to-35pc/",
+   "source_title": "pakobserver.net",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "08:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2027-01-01T08:15:00Z"
   }
  ]
 }
