@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-01T11:57:20Z",
+ "generated_utc": "2027-01-01T12:52:44Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.355,
- "event_risk": 0.334,
+ "bias": -0.354,
+ "event_risk": 0.337,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -49,7 +49,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "confirmed",
    "magnitud": 0.354,
-   "riesgo": 0.064,
+   "riesgo": 0.067,
    "ventana": [
     "2027-01-03T05:00:00Z",
     "2027-01-03T23:00:00Z"
@@ -63,7 +63,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.05,
+   "riesgo": 0.052,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"
@@ -87,7 +87,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.235,
+   "aporte": 0.234,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.191,
+   "aporte": -0.19,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.184,
+   "aporte": -0.183,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.135,
+   "aporte": 0.134,
    "fuente": "noticia"
   },
   {
