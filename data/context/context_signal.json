@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-01T19:54:04Z",
+ "generated_utc": "2027-01-01T20:26:47Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
- "bias": -0.345,
- "event_risk": 0.365,
+ "bias": -0.344,
+ "event_risk": 0.367,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -49,7 +49,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "confirmed",
    "magnitud": 0.354,
-   "riesgo": 0.089,
+   "riesgo": 0.091,
    "ventana": [
     "2027-01-03T05:00:00Z",
     "2027-01-03T23:00:00Z"
@@ -63,7 +63,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.07,
+   "riesgo": 0.071,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"
@@ -105,7 +105,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.175,
+   "aporte": -0.174,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.127,
+   "aporte": 0.126,
    "fuente": "noticia"
   },
   {
@@ -123,7 +123,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.116,
+   "aporte": -0.115,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.11,
+   "aporte": -0.109,
    "fuente": "noticia"
   },
   {
@@ -141,7 +141,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.097,
+   "aporte": -0.096,
    "fuente": "noticia"
   }
  ],
