@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T17:48:26Z",
+ "updated_utc": "2027-01-01T18:47:26Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17393,6 +17393,27 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2027-01-01T16:30:00Z"
+  },
+  {
+   "id": "news-us-stocks-log-worst-final-trading-day-in-over-a-de-2027-01-01",
+   "date": "2027-01-01",
+   "category": "TRADE",
+   "subcategory": "TARIFF",
+   "country": "GLOBAL",
+   "title_es": "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15 % Copper Tariff Hit Wall Street",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.ibtimes.co.uk/us-stocks-worst-year-end-session-oil-copper-tariff-1842319",
+   "source_title": "ibtimes.co.uk",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "18:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2027-01-01T18:15:00Z"
   }
  ]
 }
