@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-01T19:46:33Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-01T19:49:26Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.35 · riesgo de evento 0.36 · tamaño ×0.5 · compras permitidas
 
@@ -11,7 +11,7 @@ Actualizado 2027-01-01T19:46:33Z UTC. Se recalcula cada hora; el calendario y lo
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.14 |
 | California (CPPA): empieza el cumplimiento obligatorio de las reglas de tecnolog | 2027-01-01T12:00:00Z | Regulación tecnología / IA | 0.129 | 0.129 |
 | Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.089 |
-| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.069 |
+| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.07 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
 |---|---|---|---|
@@ -31,21 +31,21 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-01T19:46:33Z",
+ "inicio": "2027-01-01T19:49:26Z",
  "onchain": {
   "scanned": [
-   982648,
-   982655
+   982656,
+   982656
   ],
-  "calls": 67,
+  "calls": 3,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 72,
-  "eventos": 3,
-  "urgentes": 2,
+  "titulares": 32,
+  "eventos": 1,
+  "urgentes": 0,
   "metodo": "palabras-clave",
   "agregados": 0
  },
@@ -53,7 +53,6 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
   "model": "gemini-3.8-flash",
   "ok": 0,
   "errors": [
-   "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m",
    "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m"
   ]
  },
