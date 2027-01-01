@@ -1,16 +1,16 @@
-# 📡 Radar EB — resumen 2026-12-31
+# 📡 Radar EB — resumen 2027-01-01
 
-**Sigo vivo:** 34 corridas en 24 h · última 2026-12-31T14:12:38+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
+**Sigo vivo:** 35 corridas en 24 h · última 2027-01-01T14:51:08+00:00 UTC · 56 activos vigilados · modelo ajustado con 48 especificaciones.
 
 ## Alertas y candidatos (últimas 24 h)
 
 | Nivel | Activo | Setup | Disparo | H | P | Día cualquiera | Neto esp. | Motivo |
 |---|---|---|---|---|---|---|---|---|
-| VIGILANCIA | ASURB.MX | Retroceso dentro de tendencia alcista | 2026-12-29 | 7 d | 29% | 24% | -0.2% | neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp) |
+| VIGILANCIA | GAPB.MX | Retroceso dentro de tendencia alcista | 2026-12-31 | 7 d | 37% | 31% | +0.1% | neto esperado solo +0.3 pp sobre un día cualquiera (< 1 pp) |
 
 ## Clima de mercado
 
-BTC 50,000 (caída desde máximo de 1 año -48%; Fear&Greed 10) · S&P (SPY) -6.0% vs máximo de 1 año; VIX 16.8 · miedo de hogares (Wikipedia, EUA) z=-2.1 · peso 5 días -1.1% (USD/MXN); IPC vs máximo 1 año -2.0% · contexto v4.2: **CAUTION** (Precaución: sesgo -0.36)
+BTC 49,383 (caída desde máximo de 1 año -49%; Fear&Greed 19) · S&P (SPY) -6.8% vs máximo de 1 año; VIX 17.7 · miedo de hogares (Wikipedia, EUA) z=-1.8 · peso 5 días -0.2% (USD/MXN); IPC vs máximo 1 año -2.1% · contexto v4.2: **CAUTION** (Precaución: sesgo -0.35)
 
 ## Mejor día de compra (día de la semana, encogido)
 
