@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-01T23:43:24Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-01T23:48:22Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.38 · tamaño ×0.5 · compras permitidas
 
@@ -19,9 +19,9 @@ Actualizado 2027-01-01T23:43:24Z UTC. Se recalcula cada hora; el calendario y lo
 | Ethereum proyecta actualización de seguridad para 2027 | 2026-12-29 | pro | +0.227 |
 | Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.184 |
 | Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.171 |
-| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.123 |
+| Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.122 |
 | Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.113 |
-| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.107 |
+| La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.106 |
 | Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.094 |
 
 Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENTOS.md) · Datos: `context_signal.json`, `calendar.json`, `weights.json`, `alerts_onchain.json`
@@ -31,13 +31,10 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-01T23:43:24Z",
+ "inicio": "2027-01-01T23:48:22Z",
  "onchain": {
-  "scanned": [
-   982677,
-   982682
-  ],
-  "calls": 81,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
