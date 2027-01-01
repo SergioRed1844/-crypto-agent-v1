@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T03:11:03Z",
+ "updated_utc": "2027-01-01T04:00:24Z",
  "events": [
   {
    "id": "news-canada-coat-makers-hunker-down-to-endure-chilly-tr-2026-09-27",
@@ -17267,6 +17267,69 @@
    "tz": "UTC",
    "date_precision": "exact",
    "utc": "2026-12-31T23:00:00Z"
+  },
+  {
+   "id": "news-u-s-copper-tariffs-ignite-fresh-inflation-fears-cr-2026-12-31",
+   "date": "2026-12-31",
+   "category": "TRADE",
+   "subcategory": "TARIFF",
+   "country": "GLOBAL",
+   "title_es": "U . S . copper tariffs ignite fresh inflation fears , creating another headwind for gold in 2027",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "http://www.kitco.com/news/article/2026-12-31/us-copper-tariffs-ignite-fresh-inflation-fears-creating-another-headwind",
+   "source_title": "kitco.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "23:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2026-12-31T23:00:00Z"
+  },
+  {
+   "id": "news-traders-put-a-march-fed-hike-at-72-5-2027-01-01",
+   "date": "2027-01-01",
+   "category": "MONETARY_POLICY",
+   "subcategory": "FOMC",
+   "country": "GLOBAL",
+   "title_es": "Traders Put a March Fed Hike at 72 . 5 %",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.riotimesonline.com/fed-march-hike-odds-jump-to-72-5-percent/",
+   "source_title": "riotimesonline.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "00:15",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2027-01-01T00:15:00Z"
+  },
+  {
+   "id": "news-us-raises-tariffs-on-canadian-autos-from-25-to-35-2027-01-01",
+   "date": "2027-01-01",
+   "category": "TRADE",
+   "subcategory": "TARIFF",
+   "country": "GLOBAL",
+   "title_es": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "crypto_stance": "anti",
+   "prior_tier": 3,
+   "status": "happened",
+   "scheduled": false,
+   "surprise": "surprise",
+   "source_url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "source_title": "aljazeera.com",
+   "confidence": 0.3,
+   "origin": "palabras-clave/GDELT",
+   "time_local": "01:00",
+   "tz": "UTC",
+   "date_precision": "exact",
+   "utc": "2027-01-01T01:00:00Z"
   }
  ]
 }
