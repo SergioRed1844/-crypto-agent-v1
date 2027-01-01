@@ -1,6 +1,6 @@
 # Calendario de contexto — 3 años
 
-Generado 2026-12-15 23:57 (Monterrey). 325 eventos a futuro (confirmado 194, esperado 37, especulativo 5, propuesto (revisar) 10, estimado 77). Horas en Monterrey; 'mes' = fecha aún no publicada (estimado por regla).
+Generado 2027-01-01 13:54 (Monterrey). 316 eventos a futuro (confirmado 186, propuesto (revisar) 9, estimado 77, esperado 36, especulativo 4). Horas en Monterrey; 'mes' = fecha aún no publicada (estimado por regla).
 
 Importancia: ★ 1 (mínimo) … ★★★★★ 5 (crítico). Los pesos los recalibra el estudio de eventos (`weights.json`); la importancia aquí es la a priori de la investigación.
 
@@ -33,22 +33,6 @@ Importancia: ★ 1 (mínimo) … ★★★★★ 5 (crítico). Los pesos los rec
 | 2027-09-14 06:30 | [IPC/CPI EE.UU. (ago-2027)](https://www.bls.gov/schedule/news_release/cpi.htm) | Dato macro | US | confirmado | ★★★★ |
 | 2027-09-15 12:00 | [Decisión FOMC (14-15 sep) + SEP/dot plot; conferencia de Warsh 14:30](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) | Política monetaria | US | confirmado | ★★★★★ |
 | 2027-10-08 06:30 | [Empleo EE.UU./NFP (sep-2027)](https://www.bls.gov/schedule/news_release/empsit.htm) | Dato macro | US | confirmado | ★★★★ |
-
-## 2026-12
-
-| Fecha (MTY) | Evento | Categoría | País | Estado | ★ | Por qué importa |
-|---|---|---|---|---|---|---|
-| 2026-12 (quarter) | [Ethereum Glamsterdam (ePBS EIP-7732, BALs EIP-7928, repricing de gas) en mainnet: estimado dic-2026 a 1T-2027; Sepolia se activó el 6-oct-2026 y Hoodi/mainnet aún sin fecha (Fusaka tardó ~7 semanas de Sepolia a mainnet)](https://blog.ethereum.org/2026/09/17/glamsterdam-testnet-announcement) | Estructura cripto (halving, ETF, upgrades) | GLOBAL | especulativo | ★★★ | Los upgrades grandes de ETH suelen generar narrativa y volatilidad en ETH y L2s antes y después de la activación. |
-| 2026-12 (mes) | [Euro digital: meta de acuerdo en trílogos antes del fin de la presidencia irlandesa (31-dic-2026); trílogos iniciaron el 13-jul-2026 (Parlamento votó 416-143 el 23-jun)](https://www.licentium.io/post/eu-digital-euro-enters-trilogue-negotiations-parliament-council-july-2026) | Regulación cripto | EU | esperado | ★★ | Un CBDC europeo con límites de tenencia compite con las stablecoins en euros y marca un tono menos favorable al dinero privado on-chain en la UE. |
-| 2026-12-17 06:00 | [Decisión del MPC del Banco de Inglaterra](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates) | Política monetaria | GB | confirmado | ★ | Impacto limitado en cripto; relevante solo si sorprende y mueve GBP/DXY o el apetito global por riesgo. |
-| 2026-12-17 07:15 | [Decisión de política monetaria del BCE (con proyecciones del staff)](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html) | Política monetaria | EU | confirmado | ★★ | Mueve EUR/USD y el DXY; un BCE más dovish que la Fed debilita el euro y fortalece el dólar, presionando a BTC (efecto secundario). |
-| 2026-12-17 13:00 | [Anuncio de política monetaria de Banxico (tasa objetivo 6.50% tras sep-2026)](https://www.banxico.org.mx/monetary-policy/d/%7B0C35369C-BF8F-E5A8-7710-FD5A6716474F%7D.pdf) | Política monetaria | MX | confirmado | ★ | Impacto directo en BTC casi nulo; relevante para el par USD/MXN y la demanda local de cripto/stablecoins en México. |
-| 2026-12-18 | [Reunión de política monetaria del BoJ (17-18 dic)](https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm) | Política monetaria | JP | confirmado | ★★ | Una subida sorpresa del BoJ fortalece el yen y puede deshacer el carry trade, como en ago-2024 cuando BTC cayó fuerte; hora de anuncio variable (mediodía JST ap |
-| 2026-12-23 07:30 | [Ingreso y gasto personal / PCE EE.UU. (nov-2026)](https://www.bea.gov/news/schedule) | Dato macro | US | confirmado | ★★★ | El PCE subyacente es la métrica de inflación preferida de la Fed; suele estar anticipado por el CPI, así que mueve menos salvo sorpresa. |
-| 2026-12-23 07:30 | [PIB EE.UU. 3T-2026 (estimación tercera)](https://www.bea.gov/news/schedule) | Dato macro | US | confirmado | ★★ | Revisión del PIB; rara vez mueve a cripto salvo cambios grandes vs. la estimación previa. |
-| 2026-12-25 02:00 | [Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit)](https://www.deribit.com) | Vencimiento de derivados | GLOBAL | confirmado | ★★★ | Concentra open interest: el precio tiende a 'pegarse' al max pain antes y a moverse fuerte después del vencimiento. |
-| 2026-12-25 10:00 | [Vencimiento mensual de futuros de BTC en CME](https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.contractSpecs.html) | Vencimiento de derivados | US | confirmado | ★ | Rollover institucional; puede dejar 'gaps' de fin de semana. |
-| 2026-12-30 13:00 | [Minutas FOMC (reunión 8-9 dic 2026)](https://www.federalreserve.gov/newsevents/2026-december.htm) | Política monetaria | US | confirmado | ★★ | Detalle del debate detrás del dot plot de diciembre; con liquidez baja de fin de año puede amplificar movimientos en BTC. |
 
 ## 2027-01
 
@@ -543,3 +527,5 @@ Importancia: ★ 1 (mínimo) … ★★★★★ 5 (crítico). Los pesos los rec
 | 2029-12-07 | [Empleo EE.UU. / NFP (estimado 2029-12-07)](https://www.bls.gov/schedule/news_release/empsit.htm) | Dato macro | US | estimado | ★★★ | Empleo vs consenso: cambia la probabilidad de recortes/alzas de la Fed. |
 | 2029-12 (mes) | [CPI EE.UU. (fecha por confirmar, 2029-12)](https://www.bls.gov/schedule/news_release/cpi.htm) | Dato macro | US | estimado | ★★★ | Inflación vs consenso: mueve la expectativa de tasas en minutos. |
 | 2029-12 (mes) | [FOMC (fecha por confirmar, 2029-12)](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) | Política monetaria | US | estimado | ★★★★ | Decisión de tasas de la Fed: reprecia liquidez global; la Fed publica el calendario del año siguiente a mediados de año. |
+| 2029-12-28 02:00 | [Vencimiento TRIMESTRAL de opciones BTC/ETH (Deribit)](https://www.deribit.com) | Vencimiento de derivados | GLOBAL | confirmado | ★★★ | Concentra open interest: el precio tiende a 'pegarse' al max pain antes y a moverse fuerte después del vencimiento. |
+| 2029-12-28 10:00 | [Vencimiento mensual de futuros de BTC en CME](https://www.cmegroup.com/markets/cryptocurrencies/bitcoin/bitcoin.contractSpecs.html) | Vencimiento de derivados | US | confirmado | ★ | Rollover institucional; puede dejar 'gaps' de fin de semana. |
