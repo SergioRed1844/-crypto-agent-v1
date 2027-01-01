@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-01T11:53:28Z",
+ "generated_utc": "2027-01-01T11:57:20Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.355,
- "event_risk": 0.333,
+ "event_risk": 0.334,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 64,
@@ -123,7 +123,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.122,
+   "aporte": -0.121,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.118,
+   "aporte": -0.117,
    "fuente": "noticia"
   },
   {
