@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T07:56:58Z",
+ "generated_utc": "2027-01-01T08:00:26Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
@@ -63,7 +63,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.042,
+   "riesgo": 0.043,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"
@@ -87,7 +87,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.238,
+   "aporte": 0.237,
    "fuente": "noticia"
   },
   {
