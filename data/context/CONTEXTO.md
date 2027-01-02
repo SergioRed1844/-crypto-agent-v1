@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-02T01:35:41Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-02T01:41:46Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.31 · tamaño ×0.5 · compras permitidas
 
@@ -10,7 +10,7 @@ Actualizado 2027-01-02T01:35:41Z UTC. Se recalcula cada hora; el calendario y lo
 |---|---|---|---|---|
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.14 |
 | Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.113 |
-| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.088 |
+| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.089 |
 | Brasil: toma de posesión presidencial (5 de enero, no 1 de enero) | 2027-01-05T12:00:00Z | Cambio de gobierno | 0.137 | 0.012 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
@@ -31,13 +31,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-02T01:35:41Z",
+ "inicio": "2027-01-02T01:41:46Z",
  "onchain": {
   "scanned": [
-   982691,
-   982694
+   982695,
+   982695
   ],
-  "calls": 51,
+  "calls": 9,
   "stopped": null,
   "nuevas": 0
  },
