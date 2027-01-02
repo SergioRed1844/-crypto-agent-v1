@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-02T05:38:33Z",
+ "generated_utc": "2027-01-02T06:38:00Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.338,
- "event_risk": 0.342,
+ "event_risk": 0.245,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -15,27 +15,13 @@
  ],
  "upcoming": [
   {
-   "id": "prop-entrada-en-vigor-del-marco-carf-de-la-ocde-en-segu-2027-01-01",
-   "utc": "2027-01-01T12:00:00Z",
-   "title_es": "Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones",
-   "category": "CRYPTO_REGULATION",
-   "status": "proposed",
-   "magnitud": 0.279,
-   "riesgo": 0.14,
-   "ventana": [
-    "2026-12-31T12:00:00Z",
-    "2027-01-02T06:00:00Z"
-   ],
-   "en_ventana": true
-  },
-  {
    "id": "us-congress-119-end-2027-01-03",
    "utc": "2027-01-03T17:00:00Z",
    "title_es": "Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de reserva de bitcoin ARMA (H.R. 8957, aprobada en comité 28-21 el 16-sep-2026) caducan y deben reintroducirse",
    "category": "CRYPTO_REGULATION",
    "status": "confirmed",
    "magnitud": 0.354,
-   "riesgo": 0.134,
+   "riesgo": 0.139,
    "ventana": [
     "2027-01-03T05:00:00Z",
     "2027-01-03T23:00:00Z"
@@ -49,7 +35,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.105,
+   "riesgo": 0.109,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"
@@ -63,7 +49,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.014,
+   "riesgo": 0.015,
    "ventana": [
     "2027-01-04T12:00:00Z",
     "2027-01-06T06:00:00Z"
@@ -78,7 +64,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.234,
+   "aporte": -0.233,
    "fuente": "noticia"
   },
   {
@@ -87,7 +73,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.223,
+   "aporte": 0.222,
    "fuente": "noticia"
   },
   {
@@ -96,7 +82,7 @@
    "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.181,
+   "aporte": -0.18,
    "fuente": "noticia"
   },
   {
@@ -105,7 +91,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.165,
+   "aporte": -0.164,
    "fuente": "noticia"
   },
   {
@@ -114,7 +100,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.117,
+   "aporte": 0.116,
    "fuente": "noticia"
   },
   {
@@ -141,7 +127,7 @@
    "title_es": "Bitcoin cae bajo 50.000 dólares por restricciones de chips a China",
    "category": "TRADE",
    "stance": "anti",
-   "aporte": -0.089,
+   "aporte": -0.088,
    "fuente": "noticia"
   }
  ],
