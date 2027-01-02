@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-02T02:40:52Z",
+ "generated_utc": "2027-01-02T03:39:53Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.34,
- "event_risk": 0.32,
+ "event_risk": 0.327,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -35,7 +35,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "confirmed",
    "magnitud": 0.354,
-   "riesgo": 0.118,
+   "riesgo": 0.123,
    "ventana": [
     "2027-01-03T05:00:00Z",
     "2027-01-03T23:00:00Z"
@@ -49,7 +49,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.093,
+   "riesgo": 0.096,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"
@@ -78,7 +78,7 @@
    "title_es": "Fitch advierte aumento de riesgos crediticios globales en 2027 por IA e incertidumbre geopolítica",
    "category": "FINANCIAL_CRISIS",
    "stance": "anti",
-   "aporte": -0.236,
+   "aporte": -0.235,
    "fuente": "noticia"
   },
   {
@@ -87,7 +87,7 @@
    "title_es": "Ethereum proyecta actualización de seguridad para 2027",
    "category": "CRYPTO_STRUCTURAL",
    "stance": "pro",
-   "aporte": 0.225,
+   "aporte": 0.224,
    "fuente": "noticia"
   },
   {
@@ -96,7 +96,7 @@
    "title_es": "Comité parlamentario afirma que India no está lista para una regulación integral de criptomonedas",
    "category": "CRYPTO_REGULATION",
    "stance": "anti",
-   "aporte": -0.183,
+   "aporte": -0.182,
    "fuente": "noticia"
   },
   {
@@ -105,7 +105,7 @@
    "title_es": "Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026",
    "category": "HACK_SECURITY",
    "stance": "anti",
-   "aporte": -0.168,
+   "aporte": -0.167,
    "fuente": "noticia"
   },
   {
@@ -114,7 +114,7 @@
    "title_es": "Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU.",
    "category": "MONETARY_POLICY",
    "stance": "pro",
-   "aporte": 0.12,
+   "aporte": 0.119,
    "fuente": "noticia"
   },
   {
@@ -132,7 +132,7 @@
    "title_es": "La Reserva Federal sube las tasas de interés para contener la inflación",
    "category": "MONETARY_POLICY",
    "stance": "anti",
-   "aporte": -0.104,
+   "aporte": -0.103,
    "fuente": "noticia"
   },
   {
