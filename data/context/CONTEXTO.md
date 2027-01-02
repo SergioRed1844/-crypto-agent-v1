@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-02T08:29:14Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-02T08:36:04Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.26 · tamaño ×0.5 · compras permitidas
 
@@ -19,7 +19,7 @@ Actualizado 2027-01-02T08:29:14Z UTC. Se recalcula cada hora; el calendario y lo
 | Comité parlamentario afirma que India no está lista para una regulación integral | 2026-12-29 | anti | -0.179 |
 | Corea del Norte robó un récord de 6.950 millones de dólares en cripto en 2026 | 2026-12-29 | anti | -0.162 |
 | Trump califica a la Reserva Federal como el enemigo más peligroso de EE. UU. | 2026-12-29 | pro | +0.114 |
-| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.108 |
+| Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba | 2026-12-28 | anti | -0.107 |
 | La Reserva Federal sube las tasas de interés para contener la inflación | 2026-12-29 | anti | -0.099 |
 | Bitcoin cae bajo 50.000 dólares por restricciones de chips a China | 2026-12-28 | anti | -0.087 |
 
@@ -30,13 +30,13 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-02T08:29:14Z",
+ "inicio": "2027-01-02T08:36:04Z",
  "onchain": {
   "scanned": [
-   982731,
-   982738
+   982739,
+   982742
   ],
-  "calls": 71,
+  "calls": 22,
   "stopped": null,
   "nuevas": 0
  },

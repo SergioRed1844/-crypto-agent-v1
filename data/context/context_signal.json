@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-02T08:29:14Z",
+ "generated_utc": "2027-01-02T08:36:04Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.336,
- "event_risk": 0.263,
+ "event_risk": 0.264,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -109,7 +109,7 @@
    "title_es": "Bitcoin cae por debajo de 50.000$ tras ataque militar de EE.UU. a Cuba",
    "category": "GEOPOLITICAL",
    "stance": "anti",
-   "aporte": -0.108,
+   "aporte": -0.107,
    "fuente": "noticia"
   },
   {
