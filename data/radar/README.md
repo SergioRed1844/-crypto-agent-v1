@@ -1,6 +1,6 @@
 # 📡 Radar EB — tablero
 
-Última corrida: **2027-01-02T04:39:37+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2027-01-01
+Última corrida: **2027-01-02T05:38:40+00:00 UTC** · 56 activos · contexto v4.2: **CAUTION** · último resumen: 2027-01-01
 
 Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del corpus de microcomportamientos. Detalle del método: `docs/RADAR_EB.md` · validación: `data/radar/BACKTEST.md`.
 
@@ -139,7 +139,7 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | XRP | sí | 2027-01-02 | binance |
 | ^MXX | sí | 2026-12-31 | yahoo |
 | ^VIX | sí | 2026-12-31 | yahoo |
-| contexto_v42 | sí | 2027-01-02T03:44:27Z | CAUTION |
+| contexto_v42 | sí | 2027-01-02T04:39:29Z | CAUTION |
 | fear_greed | sí | 2027-01-02 | alternative.me |
 | wiki_en_Bankruptcy | sí | 2027-01-01 | wikimedia |
 | wiki_en_Bitcoin | sí | 2027-01-01 | wikimedia |
@@ -157,6 +157,6 @@ Agente 2: **solo alertas**, no opera. Modelo de Bayes empírico sobre setups del
 | wiki_es_Desempleo | sí | 2027-01-01 | wikimedia |
 | wiki_es_Devaluación | sí | 2027-01-01 | wikimedia |
 | wiki_es_Inflación | sí | 2027-01-01 | wikimedia |
-| wiki_es_Recesión | sí | 2026-12-31 | wikimedia |
+| wiki_es_Recesión | sí | 2027-01-01 | wikimedia |
 
 _Señal estadística para que TÚ la revises. No es asesoría financiera ni una orden; el Radar no opera y no tiene llaves de ningún exchange. Probabilidades históricas encogidas, no garantías._
