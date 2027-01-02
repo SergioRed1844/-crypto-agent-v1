@@ -1,12 +1,12 @@
 {
- "generated_utc": "2027-01-02T03:39:53Z",
+ "generated_utc": "2027-01-02T03:44:27Z",
  "state": "CAUTION",
  "veto_entries": false,
  "exit_all": false,
  "exit_alert_ids": [],
  "size_mult": 0.5,
  "bias": -0.34,
- "event_risk": 0.327,
+ "event_risk": 0.328,
  "extra_confluence": 2,
  "vote": "FLAT",
  "confidence": 63,
@@ -35,7 +35,7 @@
    "category": "CRYPTO_REGULATION",
    "status": "confirmed",
    "magnitud": 0.354,
-   "riesgo": 0.123,
+   "riesgo": 0.124,
    "ventana": [
     "2027-01-03T05:00:00Z",
     "2027-01-03T23:00:00Z"
@@ -49,7 +49,7 @@
    "category": "GOV_TRANSITION",
    "status": "confirmed",
    "magnitud": 0.137,
-   "riesgo": 0.096,
+   "riesgo": 0.097,
    "ventana": [
     "2027-01-02T12:00:00Z",
     "2027-01-04T06:00:00Z"

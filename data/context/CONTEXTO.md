@@ -1,6 +1,6 @@
 # Contexto actual — CryptoAgent v4.2
 
-Actualizado 2027-01-02T03:39:53Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
+Actualizado 2027-01-02T03:44:27Z UTC. Se recalcula cada hora; el calendario y los pesos cada 15 días.
 
 **Estado: CAUTION** · sesgo -0.34 · riesgo de evento 0.33 · tamaño ×0.5 · compras permitidas
 
@@ -9,8 +9,8 @@ Actualizado 2027-01-02T03:39:53Z UTC. Se recalcula cada hora; el calendario y lo
 | Próximo evento | UTC | Categoría | Magnitud | Riesgo |
 |---|---|---|---|---|
 | Entrada en vigor del marco CARF de la OCDE en segunda oleada de jurisdicciones | 2027-01-01T12:00:00Z | Regulación cripto | 0.279 | 0.14 |
-| Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.123 |
-| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.096 |
+| Fin del 119.º Congreso: si no se aprueban antes, CLARITY (H.R. 3633) y la ley de | 2027-01-03T17:00:00Z | Regulación cripto | 0.354 | 0.124 |
+| EE.UU.: instalación del 120º Congreso | 2027-01-03T12:00:00Z | Cambio de gobierno | 0.137 | 0.097 |
 | Brasil: toma de posesión presidencial (5 de enero, no 1 de enero) | 2027-01-05T12:00:00Z | Cambio de gobierno | 0.137 | 0.013 |
 
 | Evento reciente | Fecha | Postura | Aporte al sesgo |
@@ -31,30 +31,25 @@ Calendario completo: [CALENDARIO.md](CALENDARIO.md) · Pesos: [EVENTOS.md](EVENT
 ```json
 {
  "modo": "watch",
- "inicio": "2027-01-02T03:39:53Z",
+ "inicio": "2027-01-02T03:44:27Z",
  "onchain": {
-  "scanned": [
-   982702,
-   982707
-  ],
-  "calls": 79,
+  "scanned": null,
+  "calls": 1,
   "stopped": null,
   "nuevas": 0
  },
  "noticias": {
   "cryptopanic": "sin CRYPTOPANIC_API_KEY",
-  "titulares": 15,
+  "titulares": 0,
   "eventos": 0,
   "urgentes": 0,
-  "metodo": "palabras-clave",
+  "metodo": "gemini",
   "agregados": 0
  },
  "gemini": {
-  "model": "gemini-3.8-flash",
+  "model": null,
   "ok": 0,
-  "errors": [
-   "HTTP 402 RESOURCE_EXHAUSTED: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also m"
-  ]
+  "errors": []
  },
  "macro_fuentes_ok": 2
 }
